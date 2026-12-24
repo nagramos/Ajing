@@ -1,0 +1,31 @@
+{
+  "id": "monsoon",
+  "tipo": "worms",
+  "ordem": 23,
+  "nome": "MONSOON",
+  "nomeJa": "モンスーン",
+  "linhaProduto": null,
+  "material": "Nicho",
+  "foco": "Padrão larva *noresore*.",
+  "links": [
+    {
+      "rotulo": "Ficha",
+      "url": "https://www.turigu.co.jp/item-bbeel.html",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Rakuten Okabayashi",
+      "url": "https://item.rakuten.co.jp/tsuriguno-okabayashi/4580200070233/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "�ڳ�ŷ�Ծ�ۡڥ�󥹡���(Monsoon)��BB������ 2.7 MB-G13 ������������ ������� ��ࡧ�Ĥꤰ�β��� ��ŷ�Ծ�Ź",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "BB-EEL 2.7\".",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

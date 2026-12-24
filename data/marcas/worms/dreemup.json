@@ -1,0 +1,55 @@
+{
+  "id": "dreemup",
+  "tipo": "worms",
+  "ordem": 15,
+  "nome": "DreemUp",
+  "nomeJa": "ドリームアップ",
+  "linhaProduto": null,
+  "material": "*Hand-Poured* + PVC firme",
+  "foco": "Shaku Aji / Micro Wind (*Dart*).",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://dreem-up.com/item/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "maccam",
+      "url": "https://dreem-up.com/item/maccam/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "DEKA maccam",
+      "url": "https://dreem-up.com/item/deka-maccam/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "GLILIN",
+      "url": "https://dreem-up.com/item/glilin/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "DART8",
+      "url": "https://dreem-up.com/item/dart8/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "maccam, DEKA maccam, GLILIN, DART8/DD8, Petit SHAD, Pixy SHAD, Lean SHAD.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

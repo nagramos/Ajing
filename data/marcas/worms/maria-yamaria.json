@@ -1,0 +1,16 @@
+{
+  "id": "maria-yamaria",
+  "tipo": "worms",
+  "ordem": 25,
+  "nome": "Maria / YAMARIA",
+  "nomeJa": "マリア",
+  "linhaProduto": null,
+  "material": "Descontinuado/estoque",
+  "foco": "Referência histórica.",
+  "links": [],
+  "modelos": "Mama Worm / Soft (*Aji Flutter*, *Slim Crawler*, *Shirauo*, *Action Fish*, *Fish 1.5\"*).",
+  "observacoes": [
+    "URL oficial de linha descontinuada não fornecida."
+  ],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

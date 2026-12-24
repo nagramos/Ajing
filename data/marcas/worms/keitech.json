@@ -1,0 +1,55 @@
+{
+  "id": "keitech",
+  "tipo": "worms",
+  "ordem": 20,
+  "nome": "KEITECH",
+  "nomeJa": "ケイテック",
+  "linhaProduto": null,
+  "material": "PVC sem sal c/ lula",
+  "foco": "Ajing / Mebaring.",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://keitech.co.jp/pages/466/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Easy Shaker",
+      "url": "https://keitech.co.jp/pages/549/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Swing Impact",
+      "url": "https://keitech.co.jp/pages/39/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Crazy Flapper",
+      "url": "https://keitech.co.jp/pages/381/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Little Spider",
+      "url": "https://keitech.co.jp/pages/455/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Easy Shaker, Swing Impact, Easy Shiner, Crazy Flapper, Little Spider.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

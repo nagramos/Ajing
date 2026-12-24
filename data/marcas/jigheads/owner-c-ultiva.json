@@ -1,0 +1,79 @@
+{
+  "id": "owner-c-ultiva",
+  "tipo": "jigheads",
+  "ordem": 1,
+  "nome": "OWNER / C'ultiva",
+  "nomeJa": "オーナー",
+  "linhaProduto": null,
+  "material": "Chumbo.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://www.owner.co.jp/search/category/cultiva/list/?c=491",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "JH-84",
+      "url": "https://www.owner.co.jp/search/874/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "JH-87",
+      "url": "https://www.owner.co.jp/search/889/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "JH-83",
+      "url": "https://www.owner.co.jp/search/758/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "JH-85",
+      "url": "https://www.owner.co.jp/search/782/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "JH-88",
+      "url": "https://www.owner.co.jp/search/856/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "JH-80",
+      "url": "https://www.owner.co.jp/search/778/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "JH-12",
+      "url": "https://www.owner.co.jp/search/26391/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "`JH-84` Aji Dangan, `JH-87` Mame Aji Dangan, `JH-83` Mebaru Dangan, `JH-85` Nagare Dangan, `JH-88` Balancer Head, `JH-86` Cross Head, `JH-82` Mebaru Shot, `JH-80` Bottom Shot, `JH-78` Bachikon Power Head, `JH-12` Range Roller, `JH-70` Wangan Pro Head, `JH-89/90` Mushi Head / Power.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

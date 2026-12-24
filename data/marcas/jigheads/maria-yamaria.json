@@ -1,0 +1,16 @@
+{
+  "id": "maria-yamaria",
+  "tipo": "jigheads",
+  "ordem": 23,
+  "nome": "Maria / YAMARIA",
+  "nomeJa": "マリア",
+  "linhaProduto": null,
+  "material": "Estanho + Chumbo (descontinuado/estoque).",
+  "foco": null,
+  "links": [],
+  "modelos": "Submarine Head, Beak Head.",
+  "observacoes": [
+    "URL oficial de linha descontinuada não fornecida."
+  ],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "odz-dohitomi",
+  "tipo": "jigheads",
+  "ordem": 16,
+  "nome": "odz / Dohitomi",
+  "nomeJa": "土肥富",
+  "linhaProduto": null,
+  "material": "Chumbo.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://dohitomi.com/category/item/itemcategory/itemcat-odz",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "ZH-38",
+      "url": "https://dohitomi.com/297",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "ZH-39",
+      "url": "https://dohitomi.com/296",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "ZH-44",
+      "url": "https://dohitomi.com/295",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "`ZH-38` Range Cross Head / `ZH-38HW` GIGA, `ZH-39` Flow Drive Head, `ZH-44` Rush Head, `ZH-68` Range Shoot Head.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

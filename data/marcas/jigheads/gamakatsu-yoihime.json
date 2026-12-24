@@ -1,0 +1,63 @@
+{
+  "id": "gamakatsu-yoihime",
+  "tipo": "jigheads",
+  "ordem": 15,
+  "nome": "Gamakatsu / Yoihime",
+  "nomeJa": "がまかつ・宵姫",
+  "linhaProduto": null,
+  "material": "Chumbo + Tungstênio.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "AJ Custom",
+      "url": "https://www.gamakatsu.co.jp/products/68-759/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "宵姫 AJカスタム | がまかつ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "AJ Custom TG Round",
+      "url": "https://www.gamakatsu.co.jp/products/80-719/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "宵姫 AJカスタムTG ラウンドタイプ | がまかつ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Cobra",
+      "url": "https://www.gamakatsu.co.jp/products/68-585/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "宵姫 コブラ | がまかつ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Round",
+      "url": "https://www.gamakatsu.co.jp/products/68-593/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "宵姫 ラウンド | がまかつ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Stealth Glide",
+      "url": "https://www.gamakatsu.co.jp/products/69-034/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "宵姫 ステルスグライド | がまかつ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Jig 29",
+      "url": "https://www.gamakatsu.co.jp/products/67-635/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "ジグ 29 | がまかつ",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Yoihime AJ Custom (`68-759`), AJ Custom TG Round (`80-719`), Cobra (`68-585`), Round (`68-593`), Stealth Glide (`69-034`).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "aqua-wave",
+  "tipo": "jigheads",
+  "ordem": 21,
+  "nome": "Aqua Wave",
+  "nomeJa": "アクアウェーブ",
+  "linhaProduto": null,
+  "material": "Chumbo.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://vivanet.co.jp/aquawave/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "AquaWave | Vivanet",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Lock Head",
+      "url": "https://vivanet.co.jp/aquawave/aw-lock-head/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "A.W. LOCK HEAD | Vivanet",
+      "h1": "スイムバランスに優れたヘッド形状で幅広い種類のワームに対応。",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Swim Head",
+      "url": "https://vivanet.co.jp/aquawave/aw-swim-head/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "A.W. SWIM HEAD | Vivanet",
+      "h1": "スタンダードな使用感で幅広いワーム、リグにぴったりフィット！",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Nanban Head",
+      "url": "https://vivanet.co.jp/aquawave/nanban-head/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "Nanban HEAD | Vivanet",
+      "h1": "豆に本気（マジ）？！ 豆アジフリークに待望の最強ウエポン誕生！",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "A.W. LOCK HEAD, A.W. SWIM HEAD, Nanban HEAD.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "issei-umitaro",
+  "tipo": "jigheads",
+  "ordem": 2,
+  "nome": "issei Umitaro",
+  "nomeJa": "一誠・海太郎",
+  "linhaProduto": null,
+  "material": "Chumbo + Liga alta densidade.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://issei.tv/umitaro/lure",
+      "verificado": true,
+      "status": 200,
+      "titulo": "ルアー | issei [一誠]",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Leveling Head",
+      "url": "https://issei.tv/umitaro/568.html",
+      "verificado": true,
+      "status": 200,
+      "titulo": "海太郎 レベリングヘッド | issei [一誠]",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Futojiku Kinbari",
+      "url": "https://issei.tv/umitaro/540.html",
+      "verificado": true,
+      "status": 200,
+      "titulo": "海太郎 レベリングヘッド太軸金鈎 | issei [一誠]",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Hayagake",
+      "url": "https://issei.tv/umitaro/69577.html",
+      "verificado": true,
+      "status": 200,
+      "titulo": "海太郎 レベリングヘッド早掛 | issei [一誠]",
+      "h1": "オープンゲイプでとにかく掛かる！",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Hane Ebi Head",
+      "url": "https://issei.tv/umitaro/531.html",
+      "verificado": true,
+      "status": 200,
+      "titulo": "海太郎 ハネエビヘッド 金鈎 | issei [一誠]",
+      "h1": "誰でも簡単キレッキレダートアクション！！",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Micro Hane Ebi",
+      "url": "https://issei.tv/umitaro/527.html",
+      "verificado": true,
+      "status": 200,
+      "titulo": "海太郎 マイクロハネエビヘッド小鈎 | issei [一誠]",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Neuo Dama L.G. Football",
+      "url": "https://issei.tv/umitaro/71009.html",
+      "verificado": true,
+      "status": 200,
+      "titulo": "海太郎 根魚玉 L.G.フットボールヘッド | issei [一誠]",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Leveling Head (padrão, *Futojiku Kinbari*, *Kobari*, *Hayagake*, *Power*), Hane Ebi Head Kinbari, Micro Hane Ebi Head Kobari, Neuo Dama (padrão, *Kobari*, *L.G. Football Head*, *Swimming*, *Spin*).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

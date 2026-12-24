@@ -1,0 +1,31 @@
+{
+  "id": "ecogear",
+  "tipo": "jigheads",
+  "ordem": 10,
+  "nome": "ECOGEAR",
+  "nomeJa": "エコギア",
+  "linhaProduto": null,
+  "material": "Chumbo.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Referência",
+      "url": "https://ecogear.jp/ecogear/shirasu_head/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Jighead",
+      "url": "https://ecogear.jp/ecogear/ecogear_jig_head/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Aji Chon Head, Shirasu Head, Shirasu Head Fine, Ecogear Jighead, Iwashi Head, 3D Jighead, Power Dart Head.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

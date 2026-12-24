@@ -1,0 +1,56 @@
+{
+  "id": "xesta",
+  "tipo": "worms",
+  "ordem": 24,
+  "nome": "XESTA",
+  "nomeJa": "ゼスタ",
+  "linhaProduto": null,
+  "material": "Light Game",
+  "foco": "Ajing / Mebaring / Dart / Light Rock.",
+  "links": [
+    {
+      "rotulo": "Portal",
+      "url": "https://xesta.jp/xesta-light-game/",
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-24",
+      "titulo": "XESTA LIGHT GAME ゼスタライトゲーム - XESTAゼスタ公式ウェブサイト"
+    },
+    {
+      "rotulo": "Rigs",
+      "url": "https://xesta.jp/xesta-rig/",
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-24",
+      "titulo": "XESTA RIG リグ - XESTAゼスタ公式ウェブサイト",
+      "h1": "XESTA RIG リグ"
+    },
+    {
+      "rotulo": "Velvet Star",
+      "url": "https://xesta.jp/velvet-star-2022/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "VELVET STAR 2022 - XESTAゼスタ公式ウェブサイト",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Ajing Crawler",
+      "url": "https://xesta.jp/ajing-crawler/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "AJI CRAWLER - XESTAゼスタ公式ウェブサイト",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Abare Iwashi",
+      "url": "https://xesta.jp/abare-iwashi/",
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-24",
+      "titulo": "ABARE IWASHI - XESTAゼスタ公式ウェブサイト"
+    }
+  ],
+  "modelos": "Velvet Star, Ajing Needle, Aji Crawler, Ikura Mushi, Abare Iwashi, Shad Star / Slim, Creepy Hog.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

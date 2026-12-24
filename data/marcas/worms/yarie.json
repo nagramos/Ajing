@@ -1,0 +1,23 @@
+{
+  "id": "yarie",
+  "tipo": "worms",
+  "ordem": 19,
+  "nome": "YARIE",
+  "nomeJa": "ヤリエ",
+  "linhaProduto": null,
+  "material": "PVC c/ UV",
+  "foco": "Micro-plâncton / Ajing fino.",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://yarie.net/jp/products_SALT.html",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Ajibaku Worm (1.8\", 2.0\", 2.8\"), AmiBaits (0.9\").",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

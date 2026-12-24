@@ -1,0 +1,48 @@
+{
+  "id": "major-craft",
+  "tipo": "jigheads",
+  "ordem": 13,
+  "nome": "Major Craft",
+  "nomeJa": "メジャークラフト",
+  "linhaProduto": null,
+  "material": "Chumbo + Tungstênio.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://www.majorcraft.co.jp/lure/?lure_cate=jig-head",
+      "verificado": true,
+      "status": 200,
+      "titulo": "ルアー &#8211; メジャークラフト｜Major Craft Web",
+      "h1": "LURE LURE ITEMS JIG・HEAD",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Aji-Do Head",
+      "url": "https://www.majorcraft.co.jp/lure/ad-head/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "鯵道ヘッド &#8211; メジャークラフト｜Major Craft Web",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Gekisasu Head",
+      "url": "https://www.majorcraft.co.jp/lure/gshead/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "ロックライバー ゲキサスヘッド &#8211; メジャークラフト｜Major Craft Web",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Ultra Head",
+      "url": "https://www.majorcraft.co.jp/lure/uthead/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "ウルトラヘッド &#8211; メジャークラフト｜Major Craft Web",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Aji-Do Head, Aji-Do Head Mame Aji, Aji-Do Bachikon Head, Gekisasu Head, Gekisasu Head TG, Ultra Head.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

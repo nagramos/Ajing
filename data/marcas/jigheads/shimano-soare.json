@@ -1,0 +1,51 @@
+{
+  "id": "shimano-soare",
+  "tipo": "jigheads",
+  "ordem": 17,
+  "nome": "Shimano Soare",
+  "nomeJa": "シマノ・ソアレ",
+  "linhaProduto": null,
+  "material": "Chumbo + Tungstênio.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Portal",
+      "url": "https://fish.shimano.com/ja-JP/content/special_contents/bland/soare/index.html",
+      "verificado": false,
+      "status": 403,
+      "titulo": "Access Denied",
+      "motivo": "bloqueado pelo site (403/429/503); não contornado",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Catálogo",
+      "url": "https://fish.shimano.com/ja-JP/product/lure/lightgame/worm_jighead.html",
+      "verificado": false,
+      "status": 403,
+      "titulo": "Access Denied",
+      "motivo": "bloqueado pelo site (403/429/503); não contornado",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Kakegami",
+      "url": "https://fish.shimano.com/ja-JP/product/lure/lightgame/worm_jighead/a155f00000c5cylqav_p.html",
+      "verificado": false,
+      "status": 403,
+      "titulo": "Access Denied",
+      "motivo": "bloqueado pelo site (403/429/503); não contornado",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "TG Fine Head",
+      "url": "https://fish.shimano.com/ja-JP/product/lure/lightgame/worm_jighead/a155f00000drzneqab.html",
+      "verificado": false,
+      "status": 403,
+      "titulo": "Access Denied",
+      "motivo": "bloqueado pelo site (403/429/503); não contornado",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Kakegami (+ *TG*, *Day Edition*), TG Fine Head, Skip Head, Drag Head (*Sfera Head* histórico).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

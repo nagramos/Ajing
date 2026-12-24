@@ -1,0 +1,25 @@
+{
+  "id": "tict",
+  "tipo": "worms",
+  "ordem": 7,
+  "nome": "TICT",
+  "nomeJa": "ティクト",
+  "linhaProduto": "U.S.B Worm",
+  "material": "PVC técnico",
+  "foco": "Ajing técnico / Giga Aji.",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://www.tict-net.com/product/index.html",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TICT -ティクト-",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Brilliant (1.2\"–3.0\"), Metabo Brilliant (1.5\"), Gyopin (1.7\"), Ajibokko (1.5\"/2.5\"), Bomb Shad (1.5\"), Peek-a-Boo (2.2\"), Fizit Nude (2.7\"/3.7\"), Ikashiteru! *(pendente de inclusão no banco; URLs individuais não verificadas).*",
+  "observacoes": [
+    "URL individual por produto não verificada na auditoria do relatório."
+  ],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

@@ -8,12 +8,19 @@
 - Fichas técnicas, fotos de produto/embalagem, vídeos, link para o fabricante e buscas em japonês (Amazon JP, Rakuten, Yahoo! Shopping, YouTube).
 - Expansão futura: micro metal jigs, plugs de light game, micro metal vibes/blades e rigs de arremesso longo.
 
+## Decisões de 24/12/2026 (Nik)
+- **Endereço:** `ajing.jigpedia.com`, Custom domain exato no `wrangler.jsonc` deste projeto (nunca rota `*.jigpedia.com/*`).
+- **Objetivo:** educar, informar e ajudar a achar os produtos à venda no Japão.
+- **Fotos:** uma foto do produto (cor principal) e, quando houver, a embalagem. Não mostrar todas as cores: para ver as outras, o link "Ver no fabricante". Fonte preferida: página oficial do fabricante; API só se faltar foto e depois de conferir os termos de uso.
+- **Hospedagem das fotos:** bucket R2 próprio, com endereço de um nível só (por exemplo `fotos-ajing.jigpedia.com`); R2 não conta no limite de arquivos do site.
+- **Para que serve:** cada ficha traz alvo (aji, mebaru, light rock etc.), situação de uso e pareamento jighead + worm, **sempre com fonte**; sem fonte, "não informado".
+- **À venda no Japão:** primeiro, botões de busca em japonês (Rakuten, Amazon JP, Yahoo! Shopping, YouTube) montados a partir do nome em japonês; sem API, sem afiliado, sem preços. Depois, se o Nik quiser, busca ao vivo reaproveitando `src/lib/garimpo-core.js` do Jigpedia.
+
 ## Pontos em aberto (decidir com o Nik antes de construir)
-1. Nome e endereço (subdomínio) do painel; o nome "Ajing Lab" já é do jogo.
+1. Nome de exibição do painel (o endereço está decidido; "Ajing Lab" já é o nome do jogo).
 2. Tecnologia (a sugestão é a mesma do Jigpedia: Astro estático em Cloudflare Workers, dados em JSON).
-3. Preços e compra: o relatório fala em API da Rakuten e afiliado. Decidir se o painel só aponta para buscas, sem afiliado, como o Jigpedia.
-4. Fotos: hospedar no R2 (bucket e domínio próprios) ou só linkar a fonte? Direitos de imagem a conferir marca a marca.
-5. Idiomas: PT, EN e JA como no Jigpedia, ou só PT e EN no começo.
+3. Direitos de imagem das fotos oficiais, a conferir marca a marca.
+4. Idiomas: PT, EN e JA como no Jigpedia, ou só PT e EN no começo.
 
 ## Etapas propostas
 1. **Dados:** transformar o inventário do relatório em JSON (`data/marcas/`, `data/produtos/`), com campo `fonte` e `verificado` em cada URL. Verificar cada URL por HTTP e por conteúdo (páginas de erro com status 200).

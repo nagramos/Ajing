@@ -1,0 +1,26 @@
+{
+  "id": "daiwa",
+  "tipo": "worms",
+  "ordem": 2,
+  "nome": "DAIWA",
+  "nomeJa": "ダイワ",
+  "linhaProduto": "Gekkabijin / Hunter",
+  "material": "Elastômero (alta resistência) + PVC",
+  "foco": "Ajing / Mebaring / Durabilidade.",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://www.daiwa.com/jp/product/productlist?category1=%E3%83%AB%E3%82%A2%E3%83%BC&category2=%E3%83%A9%E3%82%A4%E3%83%88SW%E3%83%AB%E3%82%A2%E3%83%BC(%E3%83%A1%E3%83%90%E3%83%AB%E3%83%BB%E3%82%A2%E3%82%B8%EF%BC%89&category3=%E3%83%AF%E3%83%BC%E3%83%A0&search=1&page=1",
+      "verificado": true,
+      "status": 200,
+      "titulo": "ルアー ライトSWルアー(メバル・アジ） 製品一覧｜DAIWA(ダイワ)",
+      "h1": "ルアーライトSWルアー(メバル・アジ）ワーム｜製品一覧Products",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Ajing Beam (+ *Kiwami*, *FAT*, *Bachikon Custom/MID/Strong* em PVC); Beam Stick (+ *Kiwami*); Bibibi Beam (+ *Kiwami*); Beam Fish; Shirasu Beam; Sword Beam; Pin Beam; Dual Beam; Move Beam; Breakin' Beam; Level Beam (elastômero c/ sal p/ drift); Hedge; linha Chibi (*Dart*, *Roll*, *Shad*, *Uo 42*); Aji Hunter (*Ring*, *Shirasu*); Mebaru Hunter Shad. *(URLs individuais por SKU: não verificadas na auditoria).*",
+  "observacoes": [
+    "URL individual por produto não verificada na auditoria do relatório."
+  ],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

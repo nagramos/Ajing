@@ -1,0 +1,40 @@
+{
+  "id": "major-craft",
+  "tipo": "worms",
+  "ordem": 18,
+  "nome": "Major Craft",
+  "nomeJa": "メジャークラフト",
+  "linhaProduto": null,
+  "material": "PVC + Quitosana (*Bio Bait*)",
+  "foco": "Ajing / Custo-benefício.",
+  "links": [
+    {
+      "rotulo": "Aji-Do",
+      "url": "https://www.majorcraft.co.jp/lure/adw-zr/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "鯵道ワーム ゼロレジスト &#8211; メジャークラフト｜Major Craft Web",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Bio Bait",
+      "url": "https://www.majorcraft.co.jp/lure/baio-ai2/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "バイオベイト アイテール &#8211; メジャークラフト｜Major Craft Web",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Histórico ParaWorm",
+      "url": "https://www.majorcraft.co.jp/lure/pw/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "【廃盤】パラワーム &#8211; メジャークラフト｜Major Craft Web",
+      "h1": "【廃盤】パラワーム",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Aji-Do Worm Zero Resist, Bio Bait Ai-Tail; ParaWorm (descontinuado/estoque).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

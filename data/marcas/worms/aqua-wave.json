@@ -1,0 +1,32 @@
+{
+  "id": "aqua-wave",
+  "tipo": "worms",
+  "ordem": 4,
+  "nome": "Aqua Wave",
+  "nomeJa": "アクアウェーブ",
+  "linhaProduto": null,
+  "material": "PVC + Elastômero (*Spark*)",
+  "foco": "Mebaring / Dart / Ajing.",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://vivanet.co.jp/aquawave/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "AquaWave | Vivanet",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Spark 40",
+      "url": "https://vivanet.co.jp/aquawave/spark40/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "Spark40 | Vivanet",
+      "h1": "マイクロ・ワインド専用高機能タフネスワーム下穴つきでフックが刺しやすい！",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Dual Flow (2.2\" twin-paddle), Spark 40/55 (elastômero p/ dart), Wriggle Shad, Aji PinPin, Aji PenPen, Super Jaco, Flap EEL, Muscle BUG, Moebi CB, Pila Pila Pilarin.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

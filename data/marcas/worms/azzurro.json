@@ -1,0 +1,24 @@
+{
+  "id": "azzurro",
+  "tipo": "worms",
+  "ordem": 8,
+  "nome": "AZZURRO",
+  "nomeJa": "アズーロ",
+  "linhaProduto": null,
+  "material": "PVC econômico",
+  "foco": "Econômico / Uso geral.",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://www.fishingmax-webshop.jp/collections/azzurro/%E3%83%A9%E3%82%A4%E3%83%88%E3%82%B2%E3%83%BC%E3%83%A0",
+      "verificado": true,
+      "status": 200,
+      "titulo": "アズーロ｜AZZURRO &ndash; tagged \"ライトゲーム\" &ndash; フィッシングマックス WEBSHOP",
+      "h1": "アズーロ｜AZZURRO",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Tetsuwan Light Game Worm (`AZW-D`, `G`, `H`, `I`, `J`, `L`, `N`).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

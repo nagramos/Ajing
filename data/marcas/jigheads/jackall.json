@@ -1,0 +1,60 @@
+{
+  "id": "jackall",
+  "tipo": "jigheads",
+  "ordem": 18,
+  "nome": "JACKALL",
+  "nomeJa": "ジャッカル",
+  "linhaProduto": null,
+  "material": "Chumbo + Tungstênio + Zinco.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "LG Swim",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/lghead-type-swim/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "LG HEAD Type SWIM - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Futojiku",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/lghead-type-swim_thick-shaft/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "LG HEAD Type SWIM 太軸 - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Dart",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/lghead-type-dart/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "LG HEAD Type DART - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "TG",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/lghead-type-tg/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "LG HEAD Type TG - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Ajimame Micro",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/ajimamemicro_jh/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "AJIMAMEMICRO JIGHEAD - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "LG HEAD Type SWIM, Futojiku, DART, TG, AJIMAMEMICRO JIGHEAD (*SuiSui Swim* e *Kibikibi Dart* históricos).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

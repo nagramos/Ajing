@@ -1,0 +1,47 @@
+{
+  "id": "clearblue",
+  "tipo": "worms",
+  "ordem": 10,
+  "nome": "ClearBlue",
+  "nomeJa": "クリアブルー",
+  "linhaProduto": null,
+  "material": "*Hand-Poured* + PVC técnico",
+  "foco": "Ajing extremo / Micro-freio.",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://clearbluejp.com/products",
+      "verificado": true,
+      "status": 200,
+      "titulo": "PRODUCT | アジング - ClearBlue -",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Ajeel 2.0\"",
+      "url": "https://clearbluejp.com/products/ajeel2-0inch",
+      "verificado": true,
+      "status": 200,
+      "titulo": "Ajeel（アジール）2.0inch | アジング - ClearBlue -",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Fuwari 1.8\"",
+      "url": "https://clearbluejp.com/products/fuwari-1-8inch",
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-24",
+      "titulo": "フワリー1.8inch"
+    },
+    {
+      "rotulo": "Rexy 2.0\"",
+      "url": "https://clearbluejp.com/products/rexy2-0inch",
+      "verificado": true,
+      "status": 200,
+      "titulo": "Rexy（レクシー）2.0inch | アジング - ClearBlue -",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Ring Bonbon, Sexy-B, Sexy-B Fine, Ajeel, Fuwari, Rexy, Cutter, Decajiru, Piny, Gyarup.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

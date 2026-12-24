@@ -1,0 +1,95 @@
+{
+  "id": "duo",
+  "tipo": "worms",
+  "ordem": 11,
+  "nome": "DUO",
+  "nomeJa": "デュオ",
+  "linhaProduto": "Tetra Works",
+  "material": "PVC tático",
+  "foco": "Ajing / Mebaring / Light Rock / Dart.",
+  "links": [
+    {
+      "rotulo": "Chop",
+      "url": "https://www.duo-inc.co.jp/product/13",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRA WORKS Chop - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Burny",
+      "url": "https://www.duo-inc.co.jp/product/14",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRA WORKS Burny - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Pipin",
+      "url": "https://www.duo-inc.co.jp/product/15",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRA WORKS Pipin - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Deliy",
+      "url": "https://www.duo-inc.co.jp/product/16",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRA WORKS Deliy - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "MOVVY",
+      "url": "https://www.duo-inc.co.jp/product/17",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRA WORKS MOVVY - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "GRAPPER",
+      "url": "https://www.duo-inc.co.jp/product/18",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRA WORKS GRAPPER - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "UBER",
+      "url": "https://www.duo-inc.co.jp/product/19",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRA WORKS UBER - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "BOKEBOKE",
+      "url": "https://www.duo-inc.co.jp/product/20",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRA WORKS BOKEBOKE - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Jam",
+      "url": "https://www.duo-inc.co.jp/product/161",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRAWORKS Jam - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Fuse",
+      "url": "https://www.duo-inc.co.jp/product/162",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRAWORKS Fuse - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Chop, Burny (+ *Chibi Burny*), Pipin, Deliy, Jam, Fuse (*dart*), MOVVY, GRAPPER, UBER, BOKEBOKE.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

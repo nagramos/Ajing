@@ -1,0 +1,31 @@
+{
+  "id": "issei-umitaro",
+  "tipo": "worms",
+  "ordem": 13,
+  "nome": "issei Umitaro",
+  "nomeJa": "一誠・海太郎",
+  "linhaProduto": null,
+  "material": "PVC hidrodinâmico",
+  "foco": "Ajing / Dart / Light Rock.",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://issei.tv/umitaro/lure",
+      "verificado": true,
+      "status": 200,
+      "titulo": "ルアー | issei [一誠]",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Spatula",
+      "url": "https://issei.tv/umitaro/1098.html",
+      "verificado": true,
+      "status": 200,
+      "titulo": "海太郎 スパテラ | issei [一誠]",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Spatula, Bulky Spatula, Hane Ebi (+ *Micro/Deka*), Katakuchi Worm, Silky Shad, Han-Han Trailer, Jaco Bug, Neuo Mushi Heavy Salt.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

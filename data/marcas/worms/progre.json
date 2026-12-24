@@ -1,0 +1,23 @@
+{
+  "id": "progre",
+  "tipo": "worms",
+  "ordem": 12,
+  "nome": "PROGRE",
+  "nomeJa": "プログレ",
+  "linhaProduto": null,
+  "material": "HD-PVC c/ marcação de corte",
+  "foco": "Match the Bait / Custo-benefício.",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://progre.ltd/ajimilk/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Aji Milk (*Squid 15*, *Microbait 17*, *Streamer 20*, *Bachi 25*, *Shirasu 30*) e Mega Milk.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

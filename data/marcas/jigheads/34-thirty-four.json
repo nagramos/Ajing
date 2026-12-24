@@ -1,0 +1,39 @@
+{
+  "id": "34-thirty-four",
+  "tipo": "jigheads",
+  "ordem": 8,
+  "nome": "34 / Thirty Four",
+  "nomeJa": "サーティーフォー",
+  "linhaProduto": null,
+  "material": "Chumbo + Resina s/ chumbo.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Ajing",
+      "url": "https://34net.jp/products/ajing-jighead/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Mebaring",
+      "url": "https://34net.jp/products/mebaring-jighead/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "ZeroGra",
+      "url": "https://34net.jp/products/ajing-jighead/zerogra-head/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Stream Head, Diamond Head, ZeroGra Head, The Mame, Azuki-chan, Glitter Head, B.K Head, Driver Head (Mebaring).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

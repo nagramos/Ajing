@@ -1,0 +1,31 @@
+{
+  "id": "mizar",
+  "tipo": "jigheads",
+  "ordem": 22,
+  "nome": "MIZAR",
+  "nomeJa": "ミザール",
+  "linhaProduto": null,
+  "material": "Chumbo.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Loja",
+      "url": "https://mizar1091.shop/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "TERNS HEAD",
+      "url": "https://mizar1091.shop/products/terns-head",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "TERNS HEAD (S e M) + anzol Ajisashi.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

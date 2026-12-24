@@ -1,0 +1,78 @@
+{
+  "id": "jackall",
+  "tipo": "worms",
+  "ordem": 9,
+  "nome": "JACKALL",
+  "nomeJa": "ジャッカル",
+  "linhaProduto": null,
+  "material": "PVC + Glow/UV",
+  "foco": "Ajing noturno / Mebaring.",
+  "links": [
+    {
+      "rotulo": "Pekering",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/pekering/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "PEKERING - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Tide MAX",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/pekering_tidemax/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "PEKERING TIDE MAX - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Peketail Tidepepper 2\"",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/peketail-tidepepper-2/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "PEKETAIL TIDEPEPPER 2&quot; - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "AmiAmi",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/amiami/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "AMIAMI - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Tide Beat",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/tidebeat/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TIDEBEAT - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Tide Curly",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/tidecurly/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TIDE CURLY - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Kibikibi Nago",
+      "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/kibikibinago/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "キビキビナ～ゴ2&quot; - SALT WATER 海釣り｜JACKALL｜ジャッカル｜ルアー",
+      "h1": "SALT SHORE",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Pekering, Pekering Tide MAX, Peketail Tidepepper 2\", PekePeke, AmiAmi, Tide Beat, Tide Curly, Kibikibi Nago, DEKA Kibikibi Nago.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

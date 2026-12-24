@@ -1,0 +1,23 @@
+{
+  "id": "bait-breath",
+  "tipo": "worms",
+  "ordem": 14,
+  "nome": "Bait Breath",
+  "nomeJa": "ベイトブレス",
+  "linhaProduto": null,
+  "material": "PVC + atrativo *BYS-MIX*",
+  "foco": "Ajing / Mebaring / Light Rock.",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "http://www.baitbreath.net/saltwater.html",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 6): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Needle, Fish Tail, Fish Tail Ringer, AJ-R, Ikachu, ST-R, Laggy (+ *Bugsy*, *Getter Bug*, *Rockin' Crab*, *Rush Craw*, *Betanko* em Rock).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

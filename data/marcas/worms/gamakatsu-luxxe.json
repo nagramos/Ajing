@@ -1,0 +1,63 @@
+{
+  "id": "gamakatsu-luxxe",
+  "tipo": "worms",
+  "ordem": 26,
+  "nome": "Gamakatsu / LUXXE",
+  "nomeJa": "がまかつ・宵姫",
+  "linhaProduto": null,
+  "material": "Elastômero + PVC c/ *Q.S.S.*",
+  "foco": "Ajing / Mebaring.",
+  "links": [
+    {
+      "rotulo": "Noresore 1.8\"",
+      "url": "https://www.gamakatsu.co.jp/products/19241/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "宵姫 ノレソレ 1.8インチ | がまかつ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Noresore 3.0\"",
+      "url": "https://www.gamakatsu.co.jp/products/19327/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "宵姫 ノレソレ 3インチ | がまかつ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Tremolo AJ 2.0\"",
+      "url": "https://www.gamakatsu.co.jp/products/19261/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "宵姫 トレモロAJ 2インチ | がまかつ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Tremolo AJ 2.6\"",
+      "url": "https://www.gamakatsu.co.jp/products/19306/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "宵姫 トレモロAJ 2.6インチ | がまかつ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Ekubo 2.2\"",
+      "url": "https://www.gamakatsu.co.jp/products/19-347/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "宵姫 エクボ 2.2インチ | がまかつ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Ami Shad (hist.)",
+      "url": "https://www.gamakatsu.co.jp/products/19240/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "宵姫 アーミーシャッド 1.8インチ | がまかつ",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Noresore (1.8\" elastômero / 3.0\" PVC), Tremolo AJ (2.0\" / 2.6\"), Ekubo (2.2\"); Ami Shad (descontinuado).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

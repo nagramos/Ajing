@@ -1,0 +1,16 @@
+{
+  "id": "bg-backlash",
+  "tipo": "worms",
+  "ordem": 21,
+  "nome": "BG / BackLash",
+  "nomeJa": null,
+  "linhaProduto": null,
+  "material": "PVC econômico",
+  "foco": "Referência de baixo custo em lojas Rakuten.",
+  "links": [],
+  "modelos": "BG Light Salt Worm (*Grub 2\"*, *Micro Shad 1.5\"*).",
+  "observacoes": [
+    "URL oficial não fornecida (referência de loja Rakuten BackLash)."
+  ],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

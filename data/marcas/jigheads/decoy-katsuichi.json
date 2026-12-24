@@ -1,0 +1,71 @@
+{
+  "id": "decoy-katsuichi",
+  "tipo": "jigheads",
+  "ordem": 3,
+  "nome": "DECOY / Katsuichi",
+  "nomeJa": "デコイ",
+  "linhaProduto": null,
+  "material": "Chumbo.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://www.katsuichi.co.jp/decoy/decoy-list/jigheads/for-light-game",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "SV-56",
+      "url": "https://www.katsuichi.co.jp/decoy/decoy-list/jigheads/for-light-game/557-sv-56",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "SV-70",
+      "url": "https://www.katsuichi.co.jp/decoy/decoy-list/jigheads/for-light-game/811-sv-70",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "SV-52",
+      "url": "https://www.katsuichi.co.jp/decoy/decoy-list/jigheads/for-light-game/555-sv-52",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "SV-51",
+      "url": "https://www.katsuichi.co.jp/decoy/decoy-list/jigheads/for-light-game/395-sv-51",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "SV-51H",
+      "url": "https://www.katsuichi.co.jp/decoy/decoy-list/jigheads/for-light-game/554-sv-51h",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "SV-57",
+      "url": "https://www.katsuichi.co.jp/decoy/decoy-list/jigheads/for-light-game/561-sv-57",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "`SV-55` Aji Drive, `SV-56` Mini Drive, `SV-58` Aji-Caro Head, `SV-70` Rocket Magic, `SV-52` Round Magic, `SV-51/51H` Delta Magic / Heavy, `SV-45` Slide Bomb, `SV-46` Slidin' Head, `SV-57` Rock Bomb, `SV-38` Violence Jighead; `SV-69` Rocket Plus (descontinuado).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

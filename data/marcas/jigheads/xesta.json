@@ -1,0 +1,48 @@
+{
+  "id": "xesta",
+  "tipo": "jigheads",
+  "ordem": 11,
+  "nome": "XESTA",
+  "nomeJa": "ゼスタ",
+  "linhaProduto": null,
+  "material": "Chumbo + Tungstênio.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Portal",
+      "url": "https://xesta.jp/xesta-light-game/",
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-24",
+      "titulo": "XESTA LIGHT GAME ゼスタライトゲーム - XESTAゼスタ公式ウェブサイト"
+    },
+    {
+      "rotulo": "Rigs",
+      "url": "https://xesta.jp/xesta-rig/",
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-24",
+      "titulo": "XESTA RIG リグ - XESTAゼスタ公式ウェブサイト",
+      "h1": "XESTA RIG リグ"
+    },
+    {
+      "rotulo": "Bullet Rib TG",
+      "url": "https://xesta.jp/bullet-rib-head-tg/",
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-24",
+      "titulo": "BULLET RIB HEAD TG - XESTAゼスタ公式ウェブサイト"
+    },
+    {
+      "rotulo": "Star Head Touch Down",
+      "url": "https://xesta.jp/star-head-touch-down/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 35): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Bullet Rib Head TG, Bullet Rib Head, Star Head Touch Down, Diver Down, Diver Down EX, Slow Down (+ *Hyper Head*, *Magnum*, *Touch Down Strong*).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "clearblue",
+  "tipo": "jigheads",
+  "ordem": 4,
+  "nome": "ClearBlue",
+  "nomeJa": "クリアブルー",
+  "linhaProduto": null,
+  "material": "Chumbo + Tungstênio.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://clearbluejp.com/products",
+      "verificado": true,
+      "status": 200,
+      "titulo": "PRODUCT | アジング - ClearBlue -",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Saikoro",
+      "url": "https://clearbluejp.com/products/sikorohead",
+      "verificado": true,
+      "status": 200,
+      "titulo": "サイコロヘッド | 製品 | アジング - ClearBlue -",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "SOKU",
+      "url": "https://clearbluejp.com/products/sikorohead_soku",
+      "verificado": true,
+      "status": 200,
+      "titulo": "サイコロヘッドSOKU | 製品 | アジング - ClearBlue -",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Jr.",
+      "url": "https://clearbluejp.com/products/saikorohead_jr",
+      "verificado": true,
+      "status": 200,
+      "titulo": "サイコロヘッドJr（ジュニア） | アジング - ClearBlue -",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Jr-TG",
+      "url": "https://clearbluejp.com/products/saikorohead_jr-tg",
+      "verificado": true,
+      "status": 200,
+      "titulo": "サイコロヘッドJr-TG",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Tough",
+      "url": "https://clearbluejp.com/products/saikorohead_tough",
+      "verificado": true,
+      "status": 200,
+      "titulo": "サイコロヘッドTough | 製品 | アジング - ClearBlue -",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "ACE-EX",
+      "url": "https://clearbluejp.com/products/saikorohead_aceex",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 35): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Saikoro Head (Normal, `SOKU`, `mini`, `Jr.`, `Jr-TG`, `Fine`, `FineTG`, `Tough`, `Tough-TG`, `ACE-EX`, `ACE TG EX`).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

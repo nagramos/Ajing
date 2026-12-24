@@ -1,0 +1,25 @@
+{
+  "id": "magbite",
+  "tipo": "worms",
+  "ordem": 6,
+  "nome": "MAGBITE",
+  "nomeJa": "マグバイト",
+  "linhaProduto": null,
+  "material": "PVC + *Hand-Poured*",
+  "foco": "Ajing / Mebaring / Light Rock.",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://magbite.jp/category/item/itemgenre/worm",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "`MBW05` Booty Shake, `MBW07` Vacuum Ring, `MBW08` Booty Boost, `MBW09` Aminomushi, `MBW10/24/25` Chucky / MD / Rock, `MBW11/18` Tairaba Booty Boost / Tairabamushi, `MBW19/23` Hand Poured Booty / Vacuum, `MBW22` Jamming, `MBW04/06` Snatch Bite Shad/Shrimp, `MBW15/17` Takoashi Ippon, `MBW16/26` Pull Grab. *(URLs individuais por SKU: não verificadas na auditoria).*",
+  "observacoes": [
+    "URL individual por produto não verificada na auditoria do relatório."
+  ],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

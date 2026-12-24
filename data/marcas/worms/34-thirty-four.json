@@ -1,0 +1,47 @@
+{
+  "id": "34-thirty-four",
+  "tipo": "worms",
+  "ordem": 5,
+  "nome": "34 / Thirty Four",
+  "nomeJa": "サーティーフォー",
+  "linhaProduto": null,
+  "material": "PVC elástico (*mochi-mochi*)",
+  "foco": "Ajing técnico (queda/sucção).",
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://34net.jp/products/worm/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Jr.",
+      "url": "https://34net.jp/products/worm/jr/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Puffnake",
+      "url": "https://34net.jp/products/worm/puffnake/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Tadpole",
+      "url": "https://34net.jp/products/worm/tadpole/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Octopus (1.8\"), Jr. (1.3\"), Plancton (1.8\"), Chimera Bait (2.0\"), Turple (1.6\"), Oval (2.0\"), Orbee (1.6\"), Puffnake (2.2\"), Tadpole (1.6\"), Fishlike (1.5\"), Meduza (2.8\"), Sea Dragon (3.0\").",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

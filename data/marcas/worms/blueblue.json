@@ -1,0 +1,31 @@
+{
+  "id": "blueblue",
+  "tipo": "worms",
+  "ordem": 22,
+  "nome": "BlueBlue",
+  "nomeJa": "ブルーブルー",
+  "linhaProduto": null,
+  "material": "PVC firme c/ *ball-tail* + tentáculos",
+  "foco": "Mebaring / Ajing / Dart.",
+  "links": [
+    {
+      "rotulo": "Ficha Qrilun",
+      "url": "https://www.bluebluefishing.com/item/detail/006524/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "クリルン | ジグヘッドリグ | 製品 | BlueBlue（ブルーブルー株式会社）| ソルトルアー総合メーカー公式サイト",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Categoria Jighead Rig",
+      "url": "https://www.bluebluefishing.com/item/category/001013/",
+      "verificado": true,
+      "status": 200,
+      "titulo": "ジグヘッドリグ製品 | BlueBlue（ブルーブルー株式会社）| ソルトルアー総合メーカー公式サイト",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Qrilun 1.7\".",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

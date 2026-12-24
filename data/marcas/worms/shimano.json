@@ -1,0 +1,24 @@
+{
+  "id": "shimano",
+  "tipo": "worms",
+  "ordem": 17,
+  "nome": "Shimano",
+  "nomeJa": "シマノ",
+  "linhaProduto": "Soare",
+  "material": "Elastômero / freio hidrodinâmico",
+  "foco": "Ajing / Mebaring.",
+  "links": [
+    {
+      "rotulo": "Portal",
+      "url": "https://fish.shimano.com/ja-JP/content/special_contents/bland/soare/index.html",
+      "verificado": false,
+      "status": 403,
+      "titulo": "Access Denied",
+      "motivo": "bloqueado pelo site (403/429/503); não contornado",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Momo Aji, Cup Ring, Slow Diver (*Paddle Kunen* histórico/estoque).",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

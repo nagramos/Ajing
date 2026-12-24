@@ -1,0 +1,55 @@
+{
+  "id": "dreemup",
+  "tipo": "jigheads",
+  "ordem": 14,
+  "nome": "DreemUp",
+  "nomeJa": "ドリームアップ",
+  "linhaProduto": null,
+  "material": "Chumbo.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://dreem-up.com/item/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Peaky-Head",
+      "url": "https://dreem-up.com/item/peaky-head/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Mosa-Head Dart",
+      "url": "https://dreem-up.com/item/masa-head-dart/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Mosa-Head Pro",
+      "url": "https://dreem-up.com/item/mosa-head-pro/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Buriburi-Head",
+      "url": "https://dreem-up.com/item/buriburi-head/",
+      "verificado": false,
+      "status": 0,
+      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "PEAKY-HEAD, MOSA-HEAD/DART, MOSA-HEAD/PRO, MOSA-HEAD/GIGA, DD-HEAD25, BURIBURI-HEAD.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

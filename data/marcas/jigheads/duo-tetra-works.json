@@ -1,0 +1,39 @@
+{
+  "id": "duo-tetra-works",
+  "tipo": "jigheads",
+  "ordem": 20,
+  "nome": "DUO Tetra Works",
+  "nomeJa": "デュオ",
+  "linhaProduto": null,
+  "material": "Chumbo + Tungstênio.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "SnipHead",
+      "url": "https://www.duo-inc.co.jp/product/21",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRA WORKS SnipHead - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "PeasHead",
+      "url": "https://www.duo-inc.co.jp/product/22",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRA WORKS PeasHead - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "SnipHead TG",
+      "url": "https://www.duo-inc.co.jp/product/166",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TETRA WORKS SnipHead TG - SALT｜製品情報｜DUO International &#x2F; ルアーメーカー デュオ",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "SnipHead, SnipHead TG, PeasHead.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

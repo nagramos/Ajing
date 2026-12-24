@@ -1,0 +1,39 @@
+{
+  "id": "tict",
+  "tipo": "jigheads",
+  "ordem": 19,
+  "nome": "TICT",
+  "nomeJa": "ティクト",
+  "linhaProduto": null,
+  "material": "Chumbo + Tungstênio.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://www.tict-net.com/product/index.html",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TICT -ティクト-",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Bull Head",
+      "url": "https://tict-net.com/product/bullhead.html",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TICT�@-�e�B�N�g-",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Mebasta!",
+      "url": "https://tict-net.com/product/mebasuta.html",
+      "verificado": true,
+      "status": 200,
+      "titulo": "TICT�@-�e�B�N�g-",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Azista!, Azista! TG, Bull Head (+ *Futojiku*), Mebasta! (+ *Bachikon*), Caro Kabura.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}

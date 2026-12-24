@@ -1,0 +1,51 @@
+{
+  "id": "daiwa",
+  "tipo": "jigheads",
+  "ordem": 7,
+  "nome": "DAIWA",
+  "nomeJa": "ダイワ",
+  "linhaProduto": "Gekkabijin",
+  "material": "Chumbo + Tungstênio + Estanho.",
+  "foco": null,
+  "links": [
+    {
+      "rotulo": "Catálogo",
+      "url": "https://www.daiwa.com/jp/product/productlist?category1=%E3%83%AB%E3%82%A2%E3%83%BC%E3%83%95%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B8%E3%82%B0%E3%83%98%E3%83%83%E3%83%89%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%BC%E7%94%A8%E5%B0%8F%E7%89%A9&category2=%E3%83%AB%E3%82%A2%E3%83%BC%E7%94%A8%E3%83%95%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B8%E3%82%B0%E3%83%98%E3%83%83%E3%83%89&search=1&page=1",
+      "verificado": true,
+      "status": 200,
+      "titulo": "ルアーフック・ジグヘッド・ルアー用小物 ルアー用フック・ジグヘッド 製品一覧｜DAIWA(ダイワ)",
+      "h1": "ルアーフック・ジグヘッド・ルアー用小物ルアー用フック・ジグヘッド｜製品一覧Products",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "SS Rei",
+      "url": "https://www.daiwa.com/jp/product/ctgo6m8",
+      "verificado": true,
+      "status": 200,
+      "titulo": "月下美人ジグヘッドSS麗(ルアーフック・ジグヘッド・ルアー用小物)｜DAIWA",
+      "h1": "月下美人ジグヘッドSS麗GEKKABIJIN JIGHEAD SS REI",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "SS",
+      "url": "https://www.daiwa.com/jp/product/jxjwn2o",
+      "verificado": true,
+      "status": 200,
+      "titulo": "月下美人ジグヘッドSS(ルアーフック・ジグヘッド・ルアー用小物)｜DAIWA",
+      "h1": "月下美人ジグヘッドSSGEKKABIJIN JIGHEAD SS",
+      "verificadoEm": "2026-12-24"
+    },
+    {
+      "rotulo": "Bachikon",
+      "url": "https://www.daiwa.com/jp/product/1snef2h",
+      "verificado": true,
+      "status": 200,
+      "titulo": "月下美人バチコンジグヘッド(ルアーフック・ジグヘッド・ルアー用小物)｜DAIWA",
+      "h1": "月下美人バチコンジグヘッドGEKKABIJIN VERTICON JIGHEAD",
+      "verificadoEm": "2026-12-24"
+    }
+  ],
+  "modelos": "Ajing Jighead TG, Jighead SS TG, Ajing Jighead, Jighead SS Rei, SW Light Jighead SS, Ajing Jighead X, Jighead SS, Verticon/Bachikon Jighead.",
+  "observacoes": [],
+  "fonte": "docs/relatorio-inicial-painel-light-game.md"
+}
