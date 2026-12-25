@@ -126,6 +126,19 @@ def tict():
         out.append(dict(chave='tict/'+i, id='t_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo=alvo, alvoJa=alvoJa, preco=pr, spec=spec, pt=None,
                         ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/t_{i}.webp", marcaNome='TICT', busca='ティクト '+p['nomeJa']))
     return out
+def trintaquatro():
+    out=[]
+    for p in json.load(open('data/produtos/34-thirty-four.json')):
+        r=p['resumo']; i=p['id']; spec=[]
+        if r['tamanho']: spec.append(('Tamanho', r['tamanho'][0]+' pol.'))
+        if r['pesoG']: spec.append(('Pesos', f"{r['pesoG'][0]} a {r['pesoG'][-1]} g"))
+        if r['pecas']: spec.append(('Na embalagem', r['pecas'][0]+' unid.'))
+        pr=f"¥{r['precoMin']:,}" if r['precoMin'] else 'preço aberto'
+        alvo,alvoJa=(('Mebaru','メバル') if i=='driver-head' else ('Aji','アジ') if i in ('the-mame','komame') else ('Aji e Mebaru','アジ・メバル'))
+        shutil.copy(f"fotos/34-thirty-four/{i}.webp", f"prototipo/img/q_{i}.webp")
+        out.append(dict(chave='34-thirty-four/'+i, id='q_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo=alvo, alvoJa=alvoJa, preco=pr, spec=spec, pt=None,
+                        ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/q_{i}.webp", marcaNome='34', busca='34 サーティフォー '+p['nomeJa']))
+    return out
 itens = []
 for o in d:
     b = o['nomeCompleto']
@@ -143,7 +156,7 @@ for o in d:
         preco=o['preco'], spec=spec, pt=PT.get(o['id']), ja=o['descricaoJa'].replace('\n',' ')[:260], url=o['url'],
         foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks', chave='duo-tetraworks/'+str(o['id']), marcaNome='DUO · TETRA WORKS', busca='デュオ テトラワークス '+ja.replace('テトラワークス ','')))
 json.dump(itens, open('data/produtos/duo-tetraworks.json','w'), ensure_ascii=False, indent=1)
-itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict()
+itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro()
 TR=json.load(open('data/traducoes.json'))
 for it in itens:
     k=it.get('chave')

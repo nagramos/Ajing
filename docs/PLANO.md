@@ -45,3 +45,6 @@
 - **Home do Jigpedia:** não mexer agora. O link no menu só entra quando o Nik achar o site pronto.
 - **Imagens e textos:** qualquer imagem serve; traduções em português feitas por Claude (a revisar). Imagens públicas em `fotos-ajing.jigpedia.com`.
 - **Falta:** home da seção Light Game (prévia antes de construir), Worker `ajing`, Custom domain exato `ajing.jigpedia.com`, conexão do repositório à Cloudflare (feita pelo Nik no painel; o token da sessão não tem permissão para domínios nem para builds).
+
+## Rotina automática de marcas (25/12/2026, decisão do Nik)
+Marca concluída: relatório curto e **segue direto para a próxima, sem pedir confirmação**, até acabar a lista. Só parar se algo bloquear (site com 403, captcha, marca estrangeira, dúvida de dados). Por marca: coletar páginas oficiais, extrair, baixar fotos (coletar-fotos.py), traduzir (data/traducoes.json), subir ao R2, atualizar a prévia (montar-prototipo.py), publicar a prévia com as imagens novas, commit e push na main. Só marcas japonesas (JDM). Lista restante: 34 Thirty-Four, Dream-Up, Clear Blue, Issei Umitaro, Yarie, Aqua Wave, Gamakatsu Luxxe, Azzurro, Bait Breath, BG Backlash, BlueBlue, Magbite, Maria, Monsoon, Progre, Reins, Owner; bloqueadas (aguardam o Antigravity): Shimano, Decoy/Katsuichi.

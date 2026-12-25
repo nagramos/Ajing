@@ -1584,5 +1584,278 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/tict/carokabura.webp"
+ },
+ "34-thirty-four/jr": {
+  "produto": "Jr",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/jr01.png",
+  "paginaFabricante": "https://34net.jp/products/worm/jr",
+  "sha256Original": "9d4b3d5123c0523644afebcfdf2c79841ea32c3bbf26edc6316c4e9796e1d5f0",
+  "bytesOriginal": 125017,
+  "larguraAltura": [
+   700,
+   150
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/jr.webp"
+ },
+ "34-thirty-four/octpus": {
+  "produto": "Octpus",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/octpus01.png",
+  "paginaFabricante": "https://34net.jp/products/worm/octpus",
+  "sha256Original": "9abb3ceb32b0fd427689d357d9ef7ebebf050299736f7f3a0803f45d6a3bdb21",
+  "bytesOriginal": 126902,
+  "larguraAltura": [
+   700,
+   150
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/octpus.webp"
+ },
+ "34-thirty-four/octpus30": {
+  "produto": "Octpus3.0",
+  "origem": "https://34net.jp/wp-content/uploads/2026/07/octpus3in01.jpg",
+  "paginaFabricante": "https://34net.jp/products/worm/octpus30",
+  "sha256Original": "74c722f6ab59a1d8c4326ecc337d82e4b6c6014478eb661c73e0e52cd7f376d0",
+  "bytesOriginal": 265789,
+  "larguraAltura": [
+   900,
+   322
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/octpus30.webp"
+ },
+ "34-thirty-four/plankton": {
+  "produto": "PLANKTON",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/plankton01.jpg",
+  "paginaFabricante": "https://34net.jp/products/worm/plankton",
+  "sha256Original": "86705ab48cea16d4fdd53fab3f5a54cedf13c77794d94698d14417699b11a5cd",
+  "bytesOriginal": 7068,
+  "larguraAltura": [
+   700,
+   467
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/plankton.webp"
+ },
+ "34-thirty-four/chimerabait": {
+  "produto": "Chimerabait",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/chimerabait01.jpg",
+  "paginaFabricante": "https://34net.jp/products/worm/chimerabait",
+  "sha256Original": "a78ef6f22b3ff60d4ed82c28c1004565c26a3a104f5ba8a7692bbc9d47a41c34",
+  "bytesOriginal": 104708,
+  "larguraAltura": [
+   700,
+   250
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/chimerabait.webp"
+ },
+ "34-thirty-four/oval-2": {
+  "produto": "オーバル",
+  "origem": "https://34net.jp/wp-content/uploads/2022/06/oval-main1.jpg",
+  "paginaFabricante": "https://34net.jp/products/worm/oval-2",
+  "sha256Original": "3247c9b0b0ebffab4f65a42437c8b99de1c27460b1ee61d54fd99add4792fd46",
+  "bytesOriginal": 350603,
+  "larguraAltura": [
+   900,
+   534
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/oval-2.webp"
+ },
+ "34-thirty-four/orbee": {
+  "produto": "Orbee",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/orbee01.jpg",
+  "paginaFabricante": "https://34net.jp/products/worm/orbee",
+  "sha256Original": "96e5914154699e3a943133153cecbc9ccb9a6b6057dafaa6d192f17c4b32a625",
+  "bytesOriginal": 71677,
+  "larguraAltura": [
+   700,
+   250
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/orbee.webp"
+ },
+ "34-thirty-four/puffnake": {
+  "produto": "PUFFNAKE",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/puffnake-top.jpg",
+  "paginaFabricante": "https://34net.jp/products/worm/puffnake",
+  "sha256Original": "fa200a819eba0c701107924a0cb0a831be2a610fba5f4e7d03a97217598ee153",
+  "bytesOriginal": 140357,
+  "larguraAltura": [
+   800,
+   418
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/puffnake.webp"
+ },
+ "34-thirty-four/tadpole": {
+  "produto": "TADPOLE",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/tadpole01.jpg",
+  "paginaFabricante": "https://34net.jp/products/worm/tadpole",
+  "sha256Original": "90d612b483cff5eba429eda54cae6dc4a63c6dbbbf1fe2faefe91b8fb2f5dd94",
+  "bytesOriginal": 125191,
+  "larguraAltura": [
+   700,
+   250
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/tadpole.webp"
+ },
+ "34-thirty-four/fishlike": {
+  "produto": "FISHLIKE",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/fishlike01.jpg",
+  "paginaFabricante": "https://34net.jp/products/worm/fishlike",
+  "sha256Original": "5459c1417f57ef5eef91853940d38973f1bfefa2d0e4e3e9ea817501436e8595",
+  "bytesOriginal": 87658,
+  "larguraAltura": [
+   700,
+   250
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/fishlike.webp"
+ },
+ "34-thirty-four/medusa": {
+  "produto": "MEDUSA",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/medusa01.png",
+  "paginaFabricante": "https://34net.jp/products/worm/medusa",
+  "sha256Original": "ca72664f62a99d081782ebbfad992d47591a7933abfe1808e25ec964f0d93796",
+  "bytesOriginal": 161977,
+  "larguraAltura": [
+   700,
+   150
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/medusa.webp"
+ },
+ "34-thirty-four/seadragon": {
+  "produto": "シードラゴン",
+  "origem": "https://34net.jp/wp-content/uploads/2021/06/seadragon-top1.jpg",
+  "paginaFabricante": "https://34net.jp/products/worm/seadragon",
+  "sha256Original": "f733aae31eebac907b36141127fa3ce93623ab2dc224fb51407bc75dc6e53ee2",
+  "bytesOriginal": 124612,
+  "larguraAltura": [
+   900,
+   299
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/seadragon.webp"
+ },
+ "34-thirty-four/beady": {
+  "produto": "ビーディー",
+  "origem": "https://34net.jp/wp-content/uploads/2023/03/08995e236cd1e1e372c0f25356c8f69c.png",
+  "paginaFabricante": "https://34net.jp/products/worm/beady",
+  "sha256Original": "7a42c60f6f866a13b52bf0b08a95dd0459a1dadf8735ee184a438a50013f3262",
+  "bytesOriginal": 1391059,
+  "larguraAltura": [
+   900,
+   290
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/beady.webp"
+ },
+ "34-thirty-four/stream-head": {
+  "produto": "STREAM HEAD",
+  "origem": "https://34net.jp/wp-content/uploads/2020/12/sh_2.jpg",
+  "paginaFabricante": "https://34net.jp/products/ajing-head/stream-head",
+  "sha256Original": "15590b2993f872717a0fe739c691dc2268987c2a09b9e484e6307b9191e7b75d",
+  "bytesOriginal": 44323,
+  "larguraAltura": [
+   900,
+   610
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/stream-head.webp"
+ },
+ "34-thirty-four/diamond-head": {
+  "produto": "Diamond Head",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/dh_1.jpg",
+  "paginaFabricante": "https://34net.jp/products/ajing-head/diamond-head",
+  "sha256Original": "79c59258904b44574130f48927ba8820e72977ed947d89d8396ed764da0c85c6",
+  "bytesOriginal": 151183,
+  "larguraAltura": [
+   800,
+   451
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/diamond-head.webp"
+ },
+ "34-thirty-four/zerogra-head": {
+  "produto": "ZEROGRA HEAD",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/zerogura_1.jpg",
+  "paginaFabricante": "https://34net.jp/products/ajing-head/zerogra-head",
+  "sha256Original": "d40c40606a0f8d8278c8b28e1f929f392160bd8b57cab522d8b386ae8f640aa1",
+  "bytesOriginal": 84449,
+  "larguraAltura": [
+   800,
+   533
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/zerogra-head.webp"
+ },
+ "34-thirty-four/the-mame": {
+  "produto": "ザ豆",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/mame_1.jpg",
+  "paginaFabricante": "https://34net.jp/products/ajing-head/the-mame",
+  "sha256Original": "54b1cf3e7c429aa3d1b3b6f0cfddb887e82e52ee3d5ae1c0fa959e6bfecfd01a",
+  "bytesOriginal": 150627,
+  "larguraAltura": [
+   800,
+   450
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/the-mame.webp"
+ },
+ "34-thirty-four/komame": {
+  "produto": "小豆（こまめ）ちゃん",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/komame_1.jpg",
+  "paginaFabricante": "https://34net.jp/products/ajing-head/komame",
+  "sha256Original": "391b9c91a5acaf74e6f2e02f4c968fc7d32ae6a88a22b92704f83cb2a9824a7d",
+  "bytesOriginal": 49182,
+  "larguraAltura": [
+   900,
+   276
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/komame.webp"
+ },
+ "34-thirty-four/gritterhead": {
+  "produto": "グリッターヘッド(ライトウエイ/ヘビーウエイト)",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/gritterhead_1.jpg",
+  "paginaFabricante": "https://34net.jp/products/ajing-head/gritterhead",
+  "sha256Original": "d89737debaf6ad37ddbd0a002a7b27d71cd34b8df44a76803704a5e96664717d",
+  "bytesOriginal": 1136475,
+  "larguraAltura": [
+   900,
+   600
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/gritterhead.webp"
+ },
+ "34-thirty-four/bkhead": {
+  "produto": "B.Kヘッド",
+  "origem": "https://34net.jp/wp-content/uploads/2023/09/bkhead.jpg",
+  "paginaFabricante": "https://34net.jp/products/ajing-head/bkhead",
+  "sha256Original": "7fb99e1479963b059b423b8e53aca2d66e4b85d8be87467cc4851e5c6cf099c9",
+  "bytesOriginal": 64245,
+  "larguraAltura": [
+   900,
+   200
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/bkhead.webp"
+ },
+ "34-thirty-four/driver-head": {
+  "produto": "Driver Head",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/mjighead.jpg",
+  "paginaFabricante": "https://34net.jp/products/mebaring-jighead/",
+  "sha256Original": "110687cd7529b7b8cf7b83fcf6331d4c6a9a89f57727c11b3b0eca757d6616d2",
+  "bytesOriginal": 101054,
+  "larguraAltura": [
+   800,
+   450
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/driver-head.webp"
  }
 }
