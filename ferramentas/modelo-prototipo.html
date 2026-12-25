@@ -107,7 +107,7 @@ q('#ficha').innerHTML=`<div class="ficha"><div class="f1"><img src="${p.foto}" a
 <div class="f2"><div><p class="mk" style="margin:0">${esc(p.marcaNome)} · ${p.tipo==='worm'?'Worm':'Jighead'}</p><h2>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h2></div>
 <div class="serve"><small>Para que serve</small><strong>${esc(p.alvo)}</strong><em>Segundo o fabricante (categoria 「${esc(p.alvoJa)}」)</em></div>
 <dl class="spec">${p.spec.map(s=>`<dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd>`).join('')}${p.preco?`<dt>Preço de lista</dt><dd>${esc(p.preco)} (c/ imposto, no Japão)</dd>`:''}</dl>
-<div class="txt">${p.pt?`<p>${esc(p.pt)}</p><p class="fonte">Resumo do texto do fabricante, tradução livre.</p>`:`<p class="fonte">Resumo em português ainda não feito.</p>`}<p class="orig lang-ja" lang="ja">${esc(p.ja)}…</p></div>
+<div class="txt">${p.pt?`<p>${esc(p.pt)}</p><p class="fonte">Resumo do texto do fabricante, tradução livre (a revisar).</p>`:`<p class="fonte">Resumo em português ainda não feito.</p>`}<p class="orig lang-ja" lang="ja">${esc(p.ja)}…</p></div>
 <div class="btns"><a class="btn" href="${p.url}" target="_blank" rel="noopener">Ver no fabricante</a></div>
 <div class="jpvenda"><h4>Achar à venda no Japão (busca em japonês)</h4><div class="btns">${lojas.map(l=>`<a class="btn" href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join('')}</div><small>Abre a busca na loja. O Ajing não vende e não mostra preços de lojas.</small></div></div></div>`;
 q('#dlg').showModal();}
