@@ -12,7 +12,10 @@ for arq in sys.argv[1:]:
         r = subprocess.run(['curl','-s','-m','40','-w','\n%{http_code}',p['fotoOrigem']],capture_output=True)
         corpo, cod = r.stdout.rsplit(b'\n',1)
         if cod != b'200': print('FALHOU', chave, cod); continue
-        im = Image.open(io.BytesIO(corpo)).convert('RGB'); im.thumbnail((900,900))
+        im = Image.open(io.BytesIO(corpo))
+        if im.mode in ('RGBA','LA','P'):  # PNG com transparência: fundo branco (senão vira preto)
+            im = im.convert('RGBA'); fundo = Image.new('RGBA', im.size, (255,255,255,255)); fundo.alpha_composite(im); im = fundo
+        im = im.convert('RGB'); im.thumbnail((900,900))
         os.makedirs(f"fotos/{p['marca']}", exist_ok=True)
         im.save(f"fotos/{chave.split('/')[0]}/{p['id']}.webp", 'WEBP', quality=85)
         man[chave] = dict(produto=p['nome'], origem=p['fotoOrigem'], paginaFabricante=p['url'], sha256Original=hashlib.sha256(corpo).hexdigest(),
