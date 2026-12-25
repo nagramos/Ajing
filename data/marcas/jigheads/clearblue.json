@@ -59,10 +59,10 @@
     {
       "rotulo": "ACE-EX",
       "url": "https://clearbluejp.com/products/saikorohead_aceex",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 35): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "サイコロヘッドACE-EX"
     }
   ],
   "modelos": "Saikoro Head (Normal, `SOKU`, `mini`, `Jr.`, `Jr-TG`, `Fine`, `FineTG`, `Tough`, `Tough-TG`, `ACE-EX`, `ACE TG EX`).",

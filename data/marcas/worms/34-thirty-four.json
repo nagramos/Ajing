@@ -11,34 +11,34 @@
     {
       "rotulo": "Catálogo",
       "url": "https://34net.jp/products/worm/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "ワーム - アジング ライトゲーム フィッシング｜THIRTY34FOUR（サーティフォー）"
     },
     {
       "rotulo": "Jr.",
       "url": "https://34net.jp/products/worm/jr/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Jr - アジング ライトゲーム フィッシング｜THIRTY34FOUR（サーティフォー）"
     },
     {
       "rotulo": "Puffnake",
       "url": "https://34net.jp/products/worm/puffnake/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "PUFFNAKE - アジング ライトゲーム フィッシング｜THIRTY34FOUR（サーティフォー）"
     },
     {
       "rotulo": "Tadpole",
       "url": "https://34net.jp/products/worm/tadpole/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "TADPOLE - アジング ライトゲーム フィッシング｜THIRTY34FOUR（サーティフォー）"
     }
   ],
   "modelos": "Octopus (1.8\"), Jr. (1.3\"), Plancton (1.8\"), Chimera Bait (2.0\"), Turple (1.6\"), Oval (2.0\"), Orbee (1.6\"), Puffnake (2.2\"), Tadpole (1.6\"), Fishlike (1.5\"), Meduza (2.8\"), Sea Dragon (3.0\").",

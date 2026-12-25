@@ -11,26 +11,29 @@
     {
       "rotulo": "Catálogo",
       "url": "https://yarie.net/jp/products_SALT.html",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "ソルトウォーター製品｜アジング・メバリング・海のルアー釣り｜ヤリエ",
+      "h1": "ソルトウォーター製品一覧（アジング・メバリング・海のルアー釣り）"
     },
     {
       "rotulo": "Ajibaku JH",
       "url": "https://yarie.net/jp/Salt_product_page/Hook/products_Hook_645_646AjibakuJH_jp.html",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Ajibaku JH（アジ爆ジグヘッド）｜ヤリエ",
+      "h1": "Ajibaku JH"
     },
     {
       "rotulo": "Ajimebagachi JH",
       "url": "https://yarie.net/jp/Salt_product_page/Hook/products_Hook_637AjimebaGachiJH_jp.html",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Ajimeba Gachi JH（アジメバガチヘッド）｜ヤリエ",
+      "h1": "Ajimeba Gachi JH"
     }
   ],
   "modelos": "Ajibaku JH, Mebary Hayagake JH, Ajimeba Rider JH, Ajimeba Ami JH, Ajimebagachi JH, JH-ND, Mebary Barbless JH, Minimini JH Neo Keeper.",

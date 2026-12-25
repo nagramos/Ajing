@@ -11,34 +11,38 @@
     {
       "rotulo": "Catálogo JP",
       "url": "https://berkley-fishing.jp/collections/gulp",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Gulp│ Berkley（バークレイ）公式サイト │ Berkley Japan",
+      "h1": "Gulp"
     },
     {
       "rotulo": "Baby Sardine 2\"",
       "url": "https://berkley-fishing.jp/products/gulp-saltwater-baby-sardine-2inch",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Gulp!Saltwater Baby Sardine 2inch (ガルプ！ソルトウォーター ベビーサーディン 2インチ）│ Berkley（バークレイ）公式サイト │ Berk",
+      "h1": "Gulp!Saltwater Baby Sardine 2inch (ガルプ！ソルトウォーター ベビーサーディン 2イン"
     },
     {
       "rotulo": "Sand Sardine 1.8\"",
       "url": "https://berkley-fishing.jp/products/gulp-sand-sardine-18inch",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Gulp! Sand Sardine 1.8inch (ガルプ！ソルトウォーター サンドサーディーン 1.8インチ）│ Berkley（バークレイ）公式サイト │ Berkley ",
+      "h1": "Gulp! Sand Sardine 1.8inch (ガルプ！ソルトウォーター サンドサーディーン 1.8インチ）"
     },
     {
       "rotulo": "Sandworm 2\"",
       "url": "https://berkley-fishing.jp/products/gulp-saltwater-sandworm-2inch",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Gulp!Saltwater Sandworm 2inch（ガルプ！ソルトウォーター サンドワーム 2インチ）│ Berkley（バークレイ）公式サイト │ Berkley Jap",
+      "h1": "Gulp!Saltwater Sandworm 2inch（ガルプ！ソルトウォーター サンドワーム 2インチ）"
     }
   ],
   "modelos": "Baby Sardine 2\", Sand Sardine 1.8\", Sandworm 2\", Minnow 2\", Floating Light Crawler 2.5\", Middle Sardine 2.7\" (+ *Isome 4\"*, *Salty Nipper*, *Turbo Shrimp*, *PulseWorm*, *Adjust Hunt*, *PulseCraw*, *Hawg*).",

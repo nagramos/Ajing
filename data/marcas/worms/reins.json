@@ -11,18 +11,20 @@
     {
       "rotulo": "Catálogo",
       "url": "https://rein-jp.com/pages/33/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "LIGHT SALT｜reins - 株式会社レイン",
+      "h1": "LIGHT SALT"
     },
     {
       "rotulo": "Ficha Aji Ringer",
       "url": "https://rein-jp.com/pages/105/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "アジリンガー｜reins - 株式会社レイン",
+      "h1": "アジリンガー"
     }
   ],
   "modelos": "Aji Adder (*pin-tail* clássico + *Chibi*, *Pro*, *Skinny*, *Stick*, *Hira*, *2.5\" MID*, *Funyafunya*); Aji Ringer (anelado p/ queda lenta + *Pro*, *Fat Pro*, *Shaku*, *MID*, *Victory*, *Knuckle*, *Beaver*, *Chubby*); Aji Meat / Meba Meat; Chibi/Aji/Shaku Caro Swamp; Aji Mata Shad; Aji Ring Shaker; Aji Slender; Aji Bound Stick; Pera Ringer; Aji Zag; Aji Nyoro; Aji Shirashu; Vertical Chirori; O.S.P Collab DoLive S.AJ. *(URLs individuais por SKU: não verificadas na auditoria).*",

@@ -11,42 +11,46 @@
     {
       "rotulo": "Catálogo",
       "url": "https://dreem-up.com/item/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "ITEM &#8211; DreemUp"
     },
     {
       "rotulo": "maccam",
       "url": "https://dreem-up.com/item/maccam/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "maccam &#8211; DreemUp",
+      "h1": "maccam"
     },
     {
       "rotulo": "DEKA maccam",
       "url": "https://dreem-up.com/item/deka-maccam/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "DEKA maccam &#8211; DreemUp",
+      "h1": "DEKA maccam"
     },
     {
       "rotulo": "GLILIN",
       "url": "https://dreem-up.com/item/glilin/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "GLILIN &#8211; DreemUp",
+      "h1": "GLILIN"
     },
     {
       "rotulo": "DART8",
       "url": "https://dreem-up.com/item/dart8/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "DART8 &#8211; DreemUp",
+      "h1": "DART8"
     }
   ],
   "modelos": "maccam, DEKA maccam, GLILIN, DART8/DD8, Petit SHAD, Pixy SHAD, Lean SHAD.",

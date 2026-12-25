@@ -11,42 +11,42 @@
     {
       "rotulo": "Catálogo",
       "url": "https://keitech.co.jp/pages/466/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Soft Baits｜株式会社 ケイテック KEITECH Inc. KEITECH Inc."
     },
     {
       "rotulo": "Easy Shaker",
       "url": "https://keitech.co.jp/pages/549/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Easy Shaker｜株式会社 ケイテック KEITECH Inc. KEITECH Inc."
     },
     {
       "rotulo": "Swing Impact",
       "url": "https://keitech.co.jp/pages/39/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Swing Impact｜株式会社 ケイテック KEITECH Inc. KEITECH Inc."
     },
     {
       "rotulo": "Crazy Flapper",
       "url": "https://keitech.co.jp/pages/381/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Crazy Flapper｜株式会社 ケイテック KEITECH Inc. KEITECH Inc."
     },
     {
       "rotulo": "Little Spider",
       "url": "https://keitech.co.jp/pages/455/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Little Spider｜株式会社 ケイテック KEITECH Inc. KEITECH Inc."
     }
   ],
   "modelos": "Easy Shaker, Swing Impact, Easy Shiner, Crazy Flapper, Little Spider.",

@@ -11,10 +11,10 @@
     {
       "rotulo": "Ficha",
       "url": "https://www.turigu.co.jp/item-bbeel.html",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "つりぐの岡林｜高知の釣りはおまかせ！フィッシングからアウトドアまで揃う専門店"
     },
     {
       "rotulo": "Rakuten Okabayashi",

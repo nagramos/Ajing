@@ -36,10 +36,10 @@
     {
       "rotulo": "Star Head Touch Down",
       "url": "https://xesta.jp/star-head-touch-down/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 35): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "STAR HEAD TOUCH DOWN - XESTAゼスタ公式ウェブサイト"
     }
   ],
   "modelos": "Bullet Rib Head TG, Bullet Rib Head, Star Head Touch Down, Diver Down, Diver Down EX, Slow Down (+ *Hyper Head*, *Magnum*, *Touch Down Strong*).",

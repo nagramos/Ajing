@@ -11,18 +11,20 @@
     {
       "rotulo": "Catálogo",
       "url": "https://junglegym-world.net/category/item/itemgenre/jighead/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "ジグヘッド | ジャングルジム",
+      "h1": "JUNGLEGYM（ジャングルジム）｜ゲームフィッシング（ガシリング）｜アウトドア商品などの釣りの総合ブランド"
     },
     {
       "rotulo": "Jaco Head TG",
       "url": "https://junglegym-world.net/2138/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "ジャコヘッドTG | ジャングルジム",
+      "h1": "JUNGLEGYM（ジャングルジム）｜ゲームフィッシング（ガシリング）｜アウトドア商品などの釣りの総合ブランド"
     }
   ],
   "modelos": "`J310/311` Jaco Head TG, `J313` TG SS, `J312` TG Micro, `J320` Atom Head, `J305` DX Blader, `JGG008` Carousel, `J309` Omutouch, `JGG006/007/J304/J303` Sleeper (padrão, *Macho!*, *Hold*, *Macho! DX*).",

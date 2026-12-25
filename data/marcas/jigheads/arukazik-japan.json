@@ -11,26 +11,28 @@
     {
       "rotulo": "Catálogo",
       "url": "https://arukazik.com/jig-head/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "ジグヘッド | アルカジックジャパン Arukazik Japan ジャパン釣り具メーカーでウキ・仕掛けの情報や釣果情報満載"
     },
     {
       "rotulo": "Jack Upper",
       "url": "https://arukazik.com/jackupper/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "ヘッドジャックアッパー Ar.Head Jack Upper | アルカジックジャパン Arukazik Japan ジャパン釣り具メーカーでウキ・仕掛けの情報や釣果情報満載",
+      "h1": "Ar.Head Jack Upper"
     },
     {
       "rotulo": "Jack Upper HW",
       "url": "https://arukazik.com/jackupperhv/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "Ar.Head Jack Upper HW へッドジャックアッパーHW | アルカジックジャパン Arukazik Japan ジャパン釣り具メーカーでウキ・仕掛けの情報や釣果情報",
+      "h1": "Ar.Head Jack Upper HW"
     }
   ],
   "modelos": "Ar.Head Jack Upper (padrão, *OP*, *HW*, *Nano*), Round Rock, Multi Rock (*Swimming Delta* mais pesado).",

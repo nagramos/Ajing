@@ -15,7 +15,7 @@
       "status": 403,
       "titulo": "Access Denied",
       "motivo": "bloqueado pelo site (403/429/503); não contornado",
-      "verificadoEm": "2026-12-24"
+      "verificadoEm": "2026-12-25"
     },
     {
       "rotulo": "Catálogo",
@@ -24,7 +24,7 @@
       "status": 403,
       "titulo": "Access Denied",
       "motivo": "bloqueado pelo site (403/429/503); não contornado",
-      "verificadoEm": "2026-12-24"
+      "verificadoEm": "2026-12-25"
     },
     {
       "rotulo": "Kakegami",
@@ -33,7 +33,7 @@
       "status": 403,
       "titulo": "Access Denied",
       "motivo": "bloqueado pelo site (403/429/503); não contornado",
-      "verificadoEm": "2026-12-24"
+      "verificadoEm": "2026-12-25"
     },
     {
       "rotulo": "TG Fine Head",
@@ -42,7 +42,7 @@
       "status": 403,
       "titulo": "Access Denied",
       "motivo": "bloqueado pelo site (403/429/503); não contornado",
-      "verificadoEm": "2026-12-24"
+      "verificadoEm": "2026-12-25"
     }
   ],
   "modelos": "Kakegami (+ *TG*, *Day Edition*), TG Fine Head, Skip Head, Drag Head (*Sfera Head* histórico).",

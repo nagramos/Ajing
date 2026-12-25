@@ -11,42 +11,46 @@
     {
       "rotulo": "Catálogo",
       "url": "https://dreem-up.com/item/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "ITEM &#8211; DreemUp"
     },
     {
       "rotulo": "Peaky-Head",
       "url": "https://dreem-up.com/item/peaky-head/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "PEAKY-HEAD &#8211; DreemUp",
+      "h1": "PEAKY-HEAD"
     },
     {
       "rotulo": "Mosa-Head Dart",
       "url": "https://dreem-up.com/item/masa-head-dart/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "MOSA-HEAD/DART &#8211; DreemUp",
+      "h1": "MOSA-HEAD/DART"
     },
     {
       "rotulo": "Mosa-Head Pro",
       "url": "https://dreem-up.com/item/mosa-head-pro/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "MOSA-HEAD/PRO &#8211; DreemUp",
+      "h1": "MOSA-HEAD/PRO"
     },
     {
       "rotulo": "Buriburi-Head",
       "url": "https://dreem-up.com/item/buriburi-head/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "BURIBURI-HEAD &#8211; DreemUp",
+      "h1": "BURIBURI-HEAD"
     }
   ],
   "modelos": "PEAKY-HEAD, MOSA-HEAD/DART, MOSA-HEAD/PRO, MOSA-HEAD/GIGA, DD-HEAD25, BURIBURI-HEAD.",

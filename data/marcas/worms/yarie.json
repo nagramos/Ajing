@@ -11,10 +11,11 @@
     {
       "rotulo": "Catálogo",
       "url": "https://yarie.net/jp/products_SALT.html",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "ソルトウォーター製品｜アジング・メバリング・海のルアー釣り｜ヤリエ",
+      "h1": "ソルトウォーター製品一覧（アジング・メバリング・海のルアー釣り）"
     }
   ],
   "modelos": "Ajibaku Worm (1.8\", 2.0\", 2.8\"), AmiBaits (0.9\").",

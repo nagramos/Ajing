@@ -11,26 +11,26 @@
     {
       "rotulo": "Ajing",
       "url": "https://34net.jp/products/ajing-jighead/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "アジング用ジグヘッド - アジング ライトゲーム フィッシング｜THIRTY34FOUR（サーティフォー）"
     },
     {
       "rotulo": "Mebaring",
       "url": "https://34net.jp/products/mebaring-jighead/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "メバリング用ジグヘッド - アジング ライトゲーム フィッシング｜THIRTY34FOUR（サーティフォー）"
     },
     {
       "rotulo": "ZeroGra",
       "url": "https://34net.jp/products/ajing-jighead/zerogra-head/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "ZEROGRA HEAD - アジング ライトゲーム フィッシング｜THIRTY34FOUR（サーティフォー）"
     }
   ],
   "modelos": "Stream Head, Diamond Head, ZeroGra Head, The Mame, Azuki-chan, Glitter Head, B.K Head, Driver Head (Mebaring).",

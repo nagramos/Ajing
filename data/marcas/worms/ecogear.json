@@ -11,66 +11,58 @@
     {
       "rotulo": "Catálogo PVC",
       "url": "https://ecogear.jp/ecogear/category/ecogear_worm/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25"
     },
     {
       "rotulo": "Aqua",
       "url": "https://ecogear.jp/ecogear/category/ecogear_jukusei_aqua/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25"
     },
     {
       "rotulo": "Aji Must",
       "url": "https://ecogear.jp/ecogear/aji_shokunin_aji_must/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25"
     },
     {
       "rotulo": "Soft Sansun",
       "url": "https://ecogear.jp/ecogear/aji_shokunin_soft_sansun/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25"
     },
     {
       "rotulo": "Katsu Aji Straight",
       "url": "https://ecogear.jp/ecogear/ecogear_jukusei_aqua_katsu-aji_straight/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25"
     },
     {
       "rotulo": "Shirasu",
       "url": "https://ecogear.jp/ecogear/ecogear-jukusei-aqua-shirasu/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25"
     },
     {
       "rotulo": "Bug Ants",
       "url": "https://ecogear.jp/ecogear/ecogear_jukusei_aqua_bugants/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25"
     },
     {
       "rotulo": "Rock Claw",
       "url": "https://ecogear.jp/ecogear/ecogear_jukusei_aqua_rock_claw/",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25"
     }
   ],
   "modelos": "Aji Must (1.6\", 1.8\" FAT, 2.0\", 2.4\"), Aji Must LB, Soft Sansun 3\", Meba Dart, Minnow, Straw Tail Grub, Power Shirasu, Rock Max, Rock Claw, Bug Ants, Mini Tank; *Jukusei Aqua*: Katsu Aji Straight, Komushi, Mebaru Minnow, Shirasu 2\", ST Grub 2\", Bug Ants, Rock Claw, Ring Max, Milful, Swim Shrimp, Super Dojou.",

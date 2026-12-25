@@ -11,26 +11,26 @@
     {
       "rotulo": "Catálogo",
       "url": "https://magbite.jp/category/item/itemgenre/jighead",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "JIGHEAD＆HOOK | ソルトルアーブランド【MAGBITE】"
     },
     {
       "rotulo": "MB01G",
       "url": "https://magbite.jp/10778",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "アッパーカットジグヘッド剛 | ソルトルアーブランド【MAGBITE】"
     },
     {
       "rotulo": "MB03",
       "url": "https://magbite.jp/4982",
-      "verificado": false,
-      "status": 0,
-      "motivo": "sem resposta (curl saiu com 56): host não liberado nesta sessão ou fora do ar",
-      "verificadoEm": "2026-12-24"
+      "verificado": true,
+      "status": 200,
+      "verificadoEm": "2026-12-25",
+      "titulo": "小悪魔ジグヘッド | ソルトルアーブランド【MAGBITE】"
     }
   ],
   "modelos": "`MB18` Uppercut Kakesiki, `MB15` Uppercut TG, `MB01G` Uppercut Gou, `MB03/MB03V` Koakuma (+ Value Pack), `MB17` Bachikon Float, `MB07` Kurukuru Blading, `MB11/16/13/14` MD Head (padrão, *Strong*, *Heavy*, *Flat Custom*).",
