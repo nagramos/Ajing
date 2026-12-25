@@ -4262,5 +4262,31 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/progre/bb-sureajie.webp"
+ },
+ "blueblue/qrilun": {
+  "produto": "Qrilun",
+  "origem": "https://www.bluebluefishing.com/files_thumbnail/item_Jig%20Head%20Rig_Qrilun_Qrilun_01gl_w500px_h176px.png",
+  "paginaFabricante": "https://www.bluebluefishing.com/item/detail/006524/",
+  "sha256Original": "bb9fd1476ba8e7e352f42eab8e664dc3cdb6a9f10df9b2800e5e146c0921a64b",
+  "bytesOriginal": 73309,
+  "larguraAltura": [
+   500,
+   176
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/blueblue/qrilun.webp"
+ },
+ "blueblue/shaku-head": {
+  "produto": "Shaku Head",
+  "origem": "https://www.bluebluefishing.com/files/item/Jig%20Head%20Rig/Shaku%20Head/R%20Type.png",
+  "paginaFabricante": "https://www.bluebluefishing.com/item/detail/005986/",
+  "sha256Original": "b7d9ee91184a4f391a19793a9d00563028d39203574bacf37c464db63d25a940",
+  "bytesOriginal": 1116232,
+  "larguraAltura": [
+   900,
+   501
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/blueblue/shaku-head.webp"
  }
 }

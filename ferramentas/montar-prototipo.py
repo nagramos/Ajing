@@ -256,6 +256,19 @@ def progre():
         out.append(dict(chave='progre/'+i, id='p_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo='Aji e Mebaru', alvoJa='アジ・メバル', preco='preço não informado', spec=spec, pt=None,
                         ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/p_{i}.webp", marcaNome='Progre', busca='プログレ '+p['nomeJa']))
     return out
+def blueblue():
+    out=[]
+    for p in json.load(open('data/produtos/blueblue.json')):
+        r=p['resumo']; i=p['id']; spec=[]
+        if r['tamanho']: spec.append(('Tamanho', ' / '.join(x.replace(' in',' pol.') for x in r['tamanho'])))
+        if r['pesoG']: spec.append(('Pesos', f"{r['pesoG'][0]} a {r['pesoG'][-1]} g"))
+        if r['anzol']: spec.append(('Anzol', ' / '.join(r['anzol'])))
+        if r['pecas']: spec.append(('Na embalagem', ' / '.join(r['pecas'])+' unid.'))
+        pr=f"¥{r['precoMin']:,} (preço de tabela, sem imposto)" if r['precoMin'] else 'preço não informado'
+        shutil.copy(f"fotos/blueblue/{i}.webp", f"prototipo/img/u_{i}.webp")
+        out.append(dict(chave='blueblue/'+i, id='u_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo='Aji e Mebaru', alvoJa='アジ・メバル', preco=pr, spec=spec, pt=None,
+                        ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/u_{i}.webp", marcaNome='BlueBlue', busca='ブルーブルー '+p['nomeJa']))
+    return out
 itens = []
 for o in d:
     b = o['nomeCompleto']
@@ -273,7 +286,7 @@ for o in d:
         preco=o['preco'], spec=spec, pt=PT.get(o['id']), ja=o['descricaoJa'].replace('\n',' ')[:260], url=o['url'],
         foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks', chave='duo-tetraworks/'+str(o['id']), marcaNome='DUO · TETRA WORKS', busca='デュオ テトラワークス '+ja.replace('テトラワークス ','')))
 json.dump(itens, open('data/produtos/duo-tetraworks.json','w'), ensure_ascii=False, indent=1)
-itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro() + dreemup() + clearblue() + issei() + yarie() + aquawave() + azzurro() + baitbreath() + magbite() + reins() + progre()
+itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro() + dreemup() + clearblue() + issei() + yarie() + aquawave() + azzurro() + baitbreath() + magbite() + reins() + progre() + blueblue()
 TR=json.load(open('data/traducoes.json'))
 for it in itens:
     k=it.get('chave')

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "qrilun",
+  "marca": "blueblue",
+  "tipo": "worm",
+  "nome": "Qrilun",
+  "nomeJa": "クリルン",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.bluebluefishing.com/item/detail/006524/",
+  "fotoOrigem": "https://www.bluebluefishing.com/files_thumbnail/item_Jig%20Head%20Rig_Qrilun_Qrilun_01gl_w500px_h176px.png",
+  "descricaoJa": "クリルン／Qrilun。入り数8本、サイズ1.7インチ。小売希望価格650円（税込715円）。カラー11色。",
+  "resumo": {
+   "tamanho": [
+    "1.7 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "8"
+   ],
+   "precoMin": 650,
+   "precoMax": 650
+  }
+ },
+ {
+  "id": "shaku-head",
+  "marca": "blueblue",
+  "tipo": "jighead",
+  "nome": "Shaku Head",
+  "nomeJa": "尺ヘッド",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://www.bluebluefishing.com/item/detail/005986/",
+  "fotoOrigem": "https://www.bluebluefishing.com/files/item/Jig%20Head%20Rig/Shaku%20Head/R%20Type.png",
+  "descricaoJa": "尺ヘッド／SHAKU Head。Rタイプ（0.3〜3.0g）とDタイプ（1.0〜3.0g）、入り数5個、フック＃6。ワームの販売はありません。小売希望価格455円〜525円（税込501円〜578円）。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.3",
+    "0.5",
+    "0.9",
+    "1.2",
+    "1.5",
+    "2.0",
+    "2.5",
+    "3.0"
+   ],
+   "anzol": [
+    "#6"
+   ],
+   "pecas": [
+    "5"
+   ],
+   "precoMin": 455,
+   "precoMax": 525
+  }
+ }
+]
