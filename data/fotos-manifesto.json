@@ -4444,5 +4444,70 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/gamakatsu/stealth-glide.webp"
+ },
+ "owner/aji-dangan": {
+  "produto": "Owner JH-84 Aji Dangan",
+  "origem": "https://www.owner.co.jp/search/img-p/11779/01.jpg",
+  "paginaFabricante": "https://www.owner.co.jp/search/874/",
+  "sha256Original": "73bc11aba71e9067a55b0b1f097224b62cd5575cf6eebb4f428e34e207fac18e",
+  "bytesOriginal": 89049,
+  "larguraAltura": [
+   350,
+   634
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/owner/aji-dangan.webp"
+ },
+ "owner/mebaru-dangan": {
+  "produto": "Owner JH-83 Mebaru Dangan",
+  "origem": "https://www.owner.co.jp/search/img-p/11606/01.jpg",
+  "paginaFabricante": "https://www.owner.co.jp/search/758/",
+  "sha256Original": "dcf493781ad074d159ca1c98dda51980b0f0a3037f51feb8e22ea751fc4419fd",
+  "bytesOriginal": 106510,
+  "larguraAltura": [
+   400,
+   733
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/owner/mebaru-dangan.webp"
+ },
+ "owner/nagare-dangan": {
+  "produto": "Owner JH-85 Nagare Dangan",
+  "origem": "https://www.owner.co.jp/search/img-p/11638/01.jpg",
+  "paginaFabricante": "https://www.owner.co.jp/search/782/",
+  "sha256Original": "e31827e047cf95c06581400c2cacd17aed7f66406f614c2025b95111e81034fa",
+  "bytesOriginal": 84664,
+  "larguraAltura": [
+   350,
+   635
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/owner/nagare-dangan.webp"
+ },
+ "owner/balancer-head": {
+  "produto": "Owner JH-88 Balancer Head",
+  "origem": "https://www.owner.co.jp/search/img-p/11753/01.jpg",
+  "paginaFabricante": "https://www.owner.co.jp/search/856/",
+  "sha256Original": "120a1f6057bdf8e7728dc76e3d0d8fe573069c11aca6db888b52d71dbe6a04c5",
+  "bytesOriginal": 87315,
+  "larguraAltura": [
+   350,
+   635
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/owner/balancer-head.webp"
+ },
+ "owner/mame-aji-dangan": {
+  "produto": "Owner JH-87 Mame Aji Dangan",
+  "origem": "https://www.owner.co.jp/search/img-p/11796/01.jpg",
+  "paginaFabricante": "https://www.owner.co.jp/search/889/",
+  "sha256Original": "48b833da8470bb8bc08acb7f0d7a3e7ed21129966c36cbdf796f03fedfa7b538",
+  "bytesOriginal": 96127,
+  "larguraAltura": [
+   350,
+   634
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/owner/mame-aji-dangan.webp"
  }
 }

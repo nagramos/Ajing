@@ -1,0 +1,149 @@
+[
+ {
+  "id": "aji-dangan",
+  "marca": "owner",
+  "tipo": "jighead",
+  "nome": "Owner JH-84 Aji Dangan",
+  "nomeJa": "オーナー JH-84 アジ弾丸",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.owner.co.jp/search/874/",
+  "fotoOrigem": "https://www.owner.co.jp/search/img-p/11779/01.jpg",
+  "descricaoJa": "●アジのヌルが指先についても持ちやすい フラット面をヘッドに設けています。ヌルが指先につきやすいアジングで手返しの良さが際立ちます。 ●柔らかいアジ用わーむがズレにくい ハリのゲイブ角度とスレッドキーパーの2点留めにより、ズレにくい。セカンドバイトを得られるので、ワンキャスト得します。 ●全方向バイトに対応 メバル用ジグヘッドと違い、左右、斜め･･･とあらゆるバイトに対応するレスポンスのよい「回転バランス」を追求。速やかに口腔内へ吸い込まれます。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.6",
+    "0.8",
+    "1",
+    "1.2",
+    "1.5",
+    "1.8",
+    "2.3",
+    "3"
+   ],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": 450,
+   "precoMax": 450
+  }
+ },
+ {
+  "id": "mame-aji-dangan",
+  "marca": "owner",
+  "tipo": "jighead",
+  "nome": "Owner JH-87 Mame Aji Dangan",
+  "nomeJa": "オーナー JH-87 豆アジ弾丸",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.owner.co.jp/search/889/",
+  "fotoOrigem": "https://www.owner.co.jp/search/img-p/11796/01.jpg",
+  "descricaoJa": "ショートバイトも全掛！極小ワーム対応ジグヘッド ●横面フラットで持ちやすいヘッド形状 豆アジ・低活性のアジに抵抗感を与えにくい。 アジ独自のヌルが指についても持ちやすく、リリースやワームセットは迅速。 ●全バイトを捉える鋭敏フック 極小ワーム専用。軽量、細軸、広角形状が微かなバイトを捉える。 ●各号数に色別スレッドキーパー付 ワームズレを抑え、セカンドバイトを可能に。 ●大型アイ 夜でも通しやすい大型アイ。（0.2g・0.4gは丸型アイとなります。）",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.2",
+    "0.4",
+    "0.6",
+    "0.8",
+    "1"
+   ],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": 420,
+   "precoMax": 420
+  }
+ },
+ {
+  "id": "mebaru-dangan",
+  "marca": "owner",
+  "tipo": "jighead",
+  "nome": "Owner JH-83 Mebaru Dangan",
+  "nomeJa": "オーナー JH-83 メバル弾丸",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.owner.co.jp/search/758/",
+  "fotoOrigem": "https://www.owner.co.jp/search/img-p/11606/01.jpg",
+  "descricaoJa": "メバル専用の超細軸ジグヘッドです。ムチャクチャ刺さりがイイのはもちろんですが、ラインを通しやすいアイ形状や、水平スイミングを実現するバランス、凸出部分が少なく藻場でも根掛かりしにくい細身フォルム。折れば軽量化できる弾頭部。 鈎のダメージを減らす必要最小限のスレッド製手巻きキーパーなどなど…。すべてがメバル専用機能。刺さりの「メバル弾丸」です。 よりアピールが必要な時は、メバル弾丸の夜光モデルをどうぞ。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.4",
+    "1.0",
+    "1.5",
+    "2.0",
+    "3.0"
+   ],
+   "anzol": [
+    "#6",
+    "#8",
+    "#10"
+   ],
+   "pecas": [],
+   "precoMin": 420,
+   "precoMax": 420
+  }
+ },
+ {
+  "id": "nagare-dangan",
+  "marca": "owner",
+  "tipo": "jighead",
+  "nome": "Owner JH-85 Nagare Dangan",
+  "nomeJa": "オーナー JH-85 流弾丸",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.owner.co.jp/search/782/",
+  "fotoOrigem": "https://www.owner.co.jp/search/img-p/11638/01.jpg",
+  "descricaoJa": "２つのラインアイを搭載。 フロントアイに結束しリトリーブすると、表層へ浮き上がり、上ずったメバルを確実に捕らえます。 メインアイに結束した場合は、ヘッドが潮を受け、浮き上がりを抑え攻めたいレンジを確実にキープできます。 1つのジグヘッドで状況に応じた攻略が可能です。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.7",
+    "1",
+    "1.3",
+    "1.7",
+    "2.2"
+   ],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": 420,
+   "precoMax": 420
+  }
+ },
+ {
+  "id": "balancer-head",
+  "marca": "owner",
+  "tipo": "jighead",
+  "nome": "Owner JH-88 Balancer Head",
+  "nomeJa": "オーナー JH-88 バランサーヘッド",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.owner.co.jp/search/856/",
+  "fotoOrigem": "https://www.owner.co.jp/search/img-p/11753/01.jpg",
+  "descricaoJa": "究極の喰わせバリは、なんと0.2gから フロートリグ、スウリットショット、飛ばしウキ･･･等々、中間支点系のリグに効果的な極小バランサ―ヘッドです。 0.1グラム刻みのラインナップ。効果は絶大です。 スイートポットである潮のヨレ目でも絶妙な「頼りなさ」で水平姿勢を保ちますからバイト数が明らかに増えます。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.2",
+    "0.3",
+    "0.4",
+    "0.5",
+    "0.6"
+   ],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": 420,
+   "precoMax": 420
+  }
+ }
+]

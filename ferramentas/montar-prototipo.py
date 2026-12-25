@@ -290,6 +290,17 @@ def gamakatsu():
         out.append(dict(chave='gamakatsu/'+i, id='k2_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo='Aji e Mebaru', alvoJa='アジ・メバル', preco=pr, spec=spec, pt=None,
                         ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/k2_{i}.webp", marcaNome='Gamakatsu (Yoihime)', busca='がまかつ '+p['nomeJa']))
     return out
+def owner():
+    out=[]
+    for p in json.load(open('data/produtos/owner.json')):
+        r=p['resumo']; i=p['id']; spec=[]
+        if r['pesoG']: spec.append(('Pesos', f"{r['pesoG'][0]} a {r['pesoG'][-1]} g"))
+        if r['anzol']: spec.append(('Anzol', ' / '.join(r['anzol'])))
+        pr=f"¥{r['precoMin']:,} (preço de tabela, sem imposto)" if r['precoMin'] else 'preço não informado'
+        shutil.copy(f"fotos/owner/{i}.webp", f"prototipo/img/o_{i}.webp")
+        out.append(dict(chave='owner/'+i, id='o_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo='Aji e Mebaru', alvoJa='アジ・メバル', preco=pr, spec=spec, pt=None,
+                        ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/o_{i}.webp", marcaNome='Owner', busca='オーナーばり '+p['nomeJa']))
+    return out
 itens = []
 for o in d:
     b = o['nomeCompleto']
@@ -307,7 +318,7 @@ for o in d:
         preco=o['preco'], spec=spec, pt=PT.get(o['id']), ja=o['descricaoJa'].replace('\n',' ')[:260], url=o['url'],
         foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks', chave='duo-tetraworks/'+str(o['id']), marcaNome='DUO · TETRA WORKS', busca='デュオ テトラワークス '+ja.replace('テトラワークス ','')))
 json.dump(itens, open('data/produtos/duo-tetraworks.json','w'), ensure_ascii=False, indent=1)
-itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro() + dreemup() + clearblue() + issei() + yarie() + aquawave() + azzurro() + baitbreath() + magbite() + reins() + progre() + blueblue() + monsoon() + gamakatsu()
+itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro() + dreemup() + clearblue() + issei() + yarie() + aquawave() + azzurro() + baitbreath() + magbite() + reins() + progre() + blueblue() + monsoon() + gamakatsu() + owner()
 TR=json.load(open('data/traducoes.json'))
 for it in itens:
     k=it.get('chave')
