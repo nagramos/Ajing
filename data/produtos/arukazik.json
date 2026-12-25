@@ -1,0 +1,133 @@
+[
+ {
+  "id": "jackupper",
+  "marca": "arukazik",
+  "tipo": "jighead",
+  "nome": "Arukazik Ar.Head Jack Upper",
+  "nomeJa": "アルカジック ヘッドジャックアッパー",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://arukazik.com/jackupper/",
+  "fotoOrigem": "https://arukazik.com/wp/wp-content/uploads/2019/10/jackupper_top.jpg",
+  "descricaoJa": "",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "jackupper-hw",
+  "marca": "arukazik",
+  "tipo": "jighead",
+  "nome": "Arukazik Ar.Head Jack Upper HW",
+  "nomeJa": "アルカジック ヘッドジャックアッパーHW",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://arukazik.com/jackupperhv/",
+  "fotoOrigem": "https://arukazik.com/wp/wp-content/uploads/2019/10/jackupperhv_main.jpg",
+  "descricaoJa": "",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "round-rock",
+  "marca": "arukazik",
+  "tipo": "jighead",
+  "nome": "Arukazik Ar.Head Round Rock",
+  "nomeJa": "アルカジック ヘッドラウンドロック",
+  "categoria": [
+   "ライトロック"
+  ],
+  "url": "https://arukazik.com/roundrock/",
+  "fotoOrigem": "https://arukazik.com/wp/wp-content/uploads/2021/04/roundrock-img.jpg",
+  "descricaoJa": "",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "multi-rock",
+  "marca": "arukazik",
+  "tipo": "jighead",
+  "nome": "Arukazik Ar.Head Multi Rock",
+  "nomeJa": "アルカジック ヘッドマルチロック",
+  "categoria": [
+   "ライトロック"
+  ],
+  "url": "https://arukazik.com/multirock/",
+  "fotoOrigem": "https://arukazik.com/wp/wp-content/uploads/2019/10/multirock_top.jpg",
+  "descricaoJa": "",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "nama-jako-pt",
+  "marca": "arukazik",
+  "tipo": "worm",
+  "nome": "Arukazik Nama Jako PT (艶じゃこPT)",
+  "nomeJa": "アルカジック 艶じゃこPT",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://arukazik.com/namajako-pt/",
+  "fotoOrigem": "https://arukazik.com/wp/wp-content/uploads/2021/08/pnamajako-pt.jpg",
+  "descricaoJa": "",
+  "resumo": {
+   "tamanho": [
+    "1.6 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "nama-jako-st",
+  "marca": "arukazik",
+  "tipo": "worm",
+  "nome": "Arukazik Nama Jako ST (艶じゃこST)",
+  "nomeJa": "アルカジック 艶じゃこST",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://arukazik.com/namajako-st/",
+  "fotoOrigem": "https://arukazik.com/wp/wp-content/uploads/2021/08/pnamajako-st.jpg",
+  "descricaoJa": "",
+  "resumo": {
+   "tamanho": [
+    "2.4 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": null,
+   "precoMax": null
+  }
+ }
+]

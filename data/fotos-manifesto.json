@@ -4574,5 +4574,83 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/odz-dohitomi/range-cross-head-giga.webp"
+ },
+ "arukazik/jackupper": {
+  "produto": "Arukazik Ar.Head Jack Upper",
+  "origem": "https://arukazik.com/wp/wp-content/uploads/2019/10/jackupper_top.jpg",
+  "paginaFabricante": "https://arukazik.com/jackupper/",
+  "sha256Original": "b14ed284083449c5daacd93e08f12dac4f82f4d1a2745c31edd93d75dc89b955",
+  "bytesOriginal": 77070,
+  "larguraAltura": [
+   559,
+   406
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/arukazik/jackupper.webp"
+ },
+ "arukazik/jackupper-hw": {
+  "produto": "Arukazik Ar.Head Jack Upper HW",
+  "origem": "https://arukazik.com/wp/wp-content/uploads/2019/10/jackupperhv_main.jpg",
+  "paginaFabricante": "https://arukazik.com/jackupperhv/",
+  "sha256Original": "dc70b110856cbdb22410f8bc56090e04ca7002c4e00f02f94514fb46b11e8376",
+  "bytesOriginal": 65755,
+  "larguraAltura": [
+   559,
+   404
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/arukazik/jackupper-hw.webp"
+ },
+ "arukazik/round-rock": {
+  "produto": "Arukazik Ar.Head Round Rock",
+  "origem": "https://arukazik.com/wp/wp-content/uploads/2021/04/roundrock-img.jpg",
+  "paginaFabricante": "https://arukazik.com/roundrock/",
+  "sha256Original": "855717e84557abc5c6e9066a6b8384a716b6ef25b9d3a9ce6be8c71a67f26d47",
+  "bytesOriginal": 60657,
+  "larguraAltura": [
+   559,
+   407
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/arukazik/round-rock.webp"
+ },
+ "arukazik/multi-rock": {
+  "produto": "Arukazik Ar.Head Multi Rock",
+  "origem": "https://arukazik.com/wp/wp-content/uploads/2019/10/multirock_top.jpg",
+  "paginaFabricante": "https://arukazik.com/multirock/",
+  "sha256Original": "14b5e39d9ae09bc5ee5ab9316cb03a145e027bbf946f76a9f21f8ff1b1222e10",
+  "bytesOriginal": 103578,
+  "larguraAltura": [
+   559,
+   404
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/arukazik/multi-rock.webp"
+ },
+ "arukazik/nama-jako-pt": {
+  "produto": "Arukazik Nama Jako PT (艶じゃこPT)",
+  "origem": "https://arukazik.com/wp/wp-content/uploads/2021/08/pnamajako-pt.jpg",
+  "paginaFabricante": "https://arukazik.com/namajako-pt/",
+  "sha256Original": "60fc4d2971daba525b0b741402144e26afa96deec0b9af13d2abde709a6c5bb6",
+  "bytesOriginal": 317992,
+  "larguraAltura": [
+   500,
+   750
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/arukazik/nama-jako-pt.webp"
+ },
+ "arukazik/nama-jako-st": {
+  "produto": "Arukazik Nama Jako ST (艶じゃこST)",
+  "origem": "https://arukazik.com/wp/wp-content/uploads/2021/08/pnamajako-st.jpg",
+  "paginaFabricante": "https://arukazik.com/namajako-st/",
+  "sha256Original": "1eacf3ea6de4e02cda60ff22d19041745d655f4bf13013a46bd1809e118ed728",
+  "bytesOriginal": 341917,
+  "larguraAltura": [
+   500,
+   750
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/arukazik/nama-jako-st.webp"
  }
 }
