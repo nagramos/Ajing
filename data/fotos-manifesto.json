@@ -4743,5 +4743,187 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/mizar/terns-head.webp"
+ },
+ "smith/mpensolid": {
+  "produto": "Smith Mebapen Solid",
+  "origem": "https://www.smith.jp/product/salt/mpensolid/mpensolid.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/mpensolid/mpensolid.html",
+  "sha256Original": "6b62351156c6dd4763f1e42dd9a5024671a1d267702d06d9fa81c326e05b5410",
+  "bytesOriginal": 6972,
+  "larguraAltura": [
+   360,
+   390
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/mpensolid.webp"
+ },
+ "smith/mpensp": {
+  "produto": "Smith Mebapen SP",
+  "origem": "https://www.smith.jp/product/salt/mpensp/mpensp.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/mpensp/mpensp.html",
+  "sha256Original": "0313ff5c6660e792c98c2a4dee2975d94715dc8aeb8071e0e8d2481f90febaf1",
+  "bytesOriginal": 10142,
+  "larguraAltura": [
+   360,
+   390
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/mpensp.webp"
+ },
+ "smith/mpenjr": {
+  "produto": "Smith Mebapen Jr",
+  "origem": "https://www.smith.jp/product/salt/mpenjr/mebapenjr.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/mpenjr/mpenjr.html",
+  "sha256Original": "531d12cdd8c70cbd4ab091510001e88a7dff2c86cb3f18ef854bc73f2155bdbb",
+  "bytesOriginal": 4142,
+  "larguraAltura": [
+   390,
+   180
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/mpenjr.webp"
+ },
+ "smith/mpenjrsp": {
+  "produto": "Smith Mebapen Jr SP",
+  "origem": "https://www.smith.jp/product/salt/mpenjrsp/mebapenjrsp.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/mpenjrsp/mpenjrsp.html",
+  "sha256Original": "35e854e8fb0bd4be1e78d5bb6175d3bfde49242f9dca3e1dd58d30f03b70c251",
+  "bytesOriginal": 3547,
+  "larguraAltura": [
+   390,
+   180
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/mpenjrsp.webp"
+ },
+ "smith/styler": {
+  "produto": "Smith Styler 51F/51S",
+  "origem": "https://www.smith.jp/product/salt/styler/styler.png",
+  "paginaFabricante": "https://www.smith.jp/product/salt/styler/styler.html",
+  "sha256Original": "e0446d6c904f61d5f482f905967f7bf3918ea5983fc682c3c8c785a94bb2b8c0",
+  "bytesOriginal": 43286,
+  "larguraAltura": [
+   390,
+   330
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/styler.webp"
+ },
+ "smith/gunship": {
+  "produto": "Smith Gunship 36",
+  "origem": "https://www.smith.jp/product/salt/gunship/gunship.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/gunship/gunship.html",
+  "sha256Original": "a1f9c6555e4f3b91bf33b80ca6792a80857f1ccbd4d5902132f60ff409cff8df",
+  "bytesOriginal": 5733,
+  "larguraAltura": [
+   390,
+   390
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/gunship.webp"
+ },
+ "smith/gunship45": {
+  "produto": "Smith Gunship 45",
+  "origem": "https://www.smith.jp/product/salt/gunship45/gunship45.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/gunship45/gunship45.html",
+  "sha256Original": "3acf0023966d689250b88b247d67452d89a1e1a19b77178788f2b76e1bb3f097",
+  "bytesOriginal": 7369,
+  "larguraAltura": [
+   390,
+   390
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/gunship45.webp"
+ },
+ "smith/sminnowsolid": {
+  "produto": "Smith Shirasu Minnow Solid",
+  "origem": "https://www.smith.jp/product/salt/sminnowsolid/sminnowsolid.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/sminnowsolid/sminnowsolid.html",
+  "sha256Original": "8e78915acc450fc17df1d21a53e0a1cf972cb44211b85620662bfb9e0b41c28b",
+  "bytesOriginal": 3876,
+  "larguraAltura": [
+   390,
+   390
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/sminnowsolid.webp"
+ },
+ "smith/lunamebaru": {
+  "produto": "Smith Luna Mebaru",
+  "origem": "https://www.smith.jp/product/salt/lunamebaru/lunamebaru.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/lunamebaru/lunamebaru.html",
+  "sha256Original": "93c7de8d89567596ca8993095b361954678c6e49b47a04569e95adb6c4105abb",
+  "bytesOriginal": 6969,
+  "larguraAltura": [
+   390,
+   390
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/lunamebaru.webp"
+ },
+ "smith/soress": {
+  "produto": "Smith Soress 42S",
+  "origem": "https://www.smith.jp/product/salt/soress/soress.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/soress/soress.html",
+  "sha256Original": "c9e632ef75d44b2c2b0f38dbc86c2daaa25f45b6e503abcedb6fc4fd8d67cee3",
+  "bytesOriginal": 3759,
+  "larguraAltura": [
+   390,
+   330
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/soress.webp"
+ },
+ "smith/akm48": {
+  "produto": "Smith AKM48",
+  "origem": "https://www.smith.jp/product/salt/akm48/akm48.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/akm48/akm48.html",
+  "sha256Original": "650ae24b18c7af4f8bf74694123b8c5d6489737c4b03e7aef854cb6586973262",
+  "bytesOriginal": 8997,
+  "larguraAltura": [
+   390,
+   360
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/akm48.webp"
+ },
+ "smith/sminnow": {
+  "produto": "Smith Shirasu Minnow",
+  "origem": "https://www.smith.jp/product/salt/sminnow/shirasuminnow.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/sminnow/sminnow.html",
+  "sha256Original": "d2f9edf0ced1221c9802a4cd0fa7d7edc7f001d60eb0d97309f1f4d71fcbd210",
+  "bytesOriginal": 6724,
+  "larguraAltura": [
+   390,
+   390
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/sminnow.webp"
+ },
+ "smith/sminnowls": {
+  "produto": "Smith Shirasu Minnow 48 Lipless",
+  "origem": "https://www.smith.jp/product/salt/sminnowls/sminnowls.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/sminnowls/sminnowls.html",
+  "sha256Original": "643e8777ecf4cae9f378d2b72e806523b154a8c847a5e63fedf72d7cb79b7f32",
+  "bytesOriginal": 10570,
+  "larguraAltura": [
+   390,
+   390
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/sminnowls.webp"
+ },
+ "smith/mpenmebaru": {
+  "produto": "Smith Mebapen Mebaru",
+  "origem": "https://www.smith.jp/product/salt/mpenmebaru/mpenmebaru.jpg",
+  "paginaFabricante": "https://www.smith.jp/product/salt/mpenmebaru/mpenmebaru.html",
+  "sha256Original": "6d8d3e1bb2fe276bbbc46a8e3a14bac586be6baf6fae55f1aae5dbc94efb5693",
+  "bytesOriginal": 194360,
+  "larguraAltura": [
+   900,
+   815
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/smith/mpenmebaru.webp"
  }
 }

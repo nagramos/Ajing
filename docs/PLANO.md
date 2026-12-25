@@ -48,3 +48,7 @@
 
 ## Rotina automática de marcas (25/12/2026, decisão do Nik)
 Marca concluída: relatório curto e **segue direto para a próxima, sem pedir confirmação**, até acabar a lista. Só parar se algo bloquear (site com 403, captcha, marca estrangeira, dúvida de dados). Por marca: coletar páginas oficiais, extrair, baixar fotos (coletar-fotos.py), traduzir (data/traducoes.json), subir ao R2, atualizar a prévia (montar-prototipo.py), publicar a prévia com as imagens novas, commit e push na main. Só marcas japonesas (JDM). Concluídas (25/12/2026): 34, Dream-Up, Clear Blue, Issei, Yarie, Aqua Wave, Gamakatsu/Yoihime, Azzurro, Bait Breath, BlueBlue, Magbite, Monsoon, Progre, Reins, Owner, odz/Dohitomi, Arukazik, Jungle Gym, Mizar. Pendentes: BG Backlash e Maria/Yamaria (sem site oficial na lista, buscar ou dispensar); bloqueadas (aguardam o Antigravity): Shimano, Decoy/Katsuichi.
+
+
+## Mudança de rumo (25/12/2026, Nik)
+Daqui por diante: só marcas grandes, famosas, comerciais e fáceis de achar à venda. Diferença para o Jigpedia (enciclopédia): o Ajing serve para aprender a comprar e usar. Sem GPT/Gemini: a pesquisa é feita direto nos sites oficiais. Nova categoria: plugs/minnows (tipo `plug`). Ordem: Smith (feito), Daiwa, Jackall, Major Craft, Duo, Apia, Bassday, Ima.

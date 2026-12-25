@@ -76,7 +76,7 @@ dl.spec{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-s
 </div></section>
 <main class="wrap">
 <form class="filtros" onsubmit="return false" aria-label="Filtros">
-<div class="lin"><span class="rot">Tipo</span><button type="button" class="chip" data-f="tipo" data-v="" aria-pressed="true">Todos</button><button type="button" class="chip" data-f="tipo" data-v="worm" aria-pressed="false">Worms</button><button type="button" class="chip" data-f="tipo" data-v="jighead" aria-pressed="false">Jigheads</button></div>
+<div class="lin"><span class="rot">Tipo</span><button type="button" class="chip" data-f="tipo" data-v="" aria-pressed="true">Todos</button><button type="button" class="chip" data-f="tipo" data-v="worm" aria-pressed="false">Worms</button><button type="button" class="chip" data-f="tipo" data-v="jighead" aria-pressed="false">Jigheads</button><button type="button" class="chip" data-f="tipo" data-v="plug" aria-pressed="false">Plugs (minnows)</button></div>
 <div class="lin" id="f-marca"><span class="rot">Marca</span></div>
 <div class="lin" id="f-alvo"><span class="rot">Para qual peixe</span></div>
 <div class="lin"><input class="input" id="busca" type="search" placeholder="Buscar pelo nome (Chop, Burny, テトラワークス…)" aria-label="Buscar"></div>
@@ -97,14 +97,14 @@ q('#n-total').textContent=D.length+' produtos nesta prévia';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function lista(){const b=F.busca.toLowerCase();const r=D.filter(p=>(!F.tipo||p.tipo===F.tipo)&&(!F.alvo||p.alvo===F.alvo)&&(!F.marca||p.marcaNome===F.marca)&&(!b||(p.nome+p.nomeJa).toLowerCase().includes(b)));
 q('#contagem').textContent=r.length+(r.length===1?' produto':' produtos');
-q('#grade').innerHTML=r.length?r.map(p=>`<button class="card" data-id="${p.id}"><span class="foto"><img src="${p.foto}" alt="${esc(p.marcaNome)} ${esc(p.nome)}" loading="lazy"></span><span class="corpo"><span class="mk">${esc(p.marcaNome)}</span><h3>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h3><span class="tags"><span class="tag tipo">${p.tipo==='worm'?'Worm':'Jighead'}</span><span class="tag alvo">${esc(p.alvo)}</span></span><span class="w">${[(p.spec.find(s=>['Comprimento','Tamanho','Pesos','Peso','Tamanhos'].includes(s[0]))||[0,''])[1],p.preco?esc(p.preco)+' (c/ imposto)':''].filter(Boolean).join(' · ')}</span></span></button>`).join(''):'<div class="vazio-box">Nenhum produto com esses filtros.</div>';}
+q('#grade').innerHTML=r.length?r.map(p=>`<button class="card" data-id="${p.id}"><span class="foto"><img src="${p.foto}" alt="${esc(p.marcaNome)} ${esc(p.nome)}" loading="lazy"></span><span class="corpo"><span class="mk">${esc(p.marcaNome)}</span><h3>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h3><span class="tags"><span class="tag tipo">${p.tipo==='worm'?'Worm':p.tipo==='plug'?'Plug (minnow)':'Jighead'}</span><span class="tag alvo">${esc(p.alvo)}</span></span><span class="w">${[(p.spec.find(s=>['Comprimento','Tamanho','Pesos','Peso','Tamanhos'].includes(s[0]))||[0,''])[1],p.preco?esc(p.preco)+' (c/ imposto)':''].filter(Boolean).join(' · ')}</span></span></button>`).join(''):'<div class="vazio-box">Nenhum produto com esses filtros.</div>';}
 document.addEventListener('click',e=>{const c=e.target.closest('.chip');if(c){F[c.dataset.f]=c.dataset.v;document.querySelectorAll(`.chip[data-f="${c.dataset.f}"]`).forEach(x=>x.setAttribute('aria-pressed',x===c));lista();return}
 const k=e.target.closest('.card');if(k)abrir(D.find(p=>p.id==k.dataset.id));});
 q('#busca').addEventListener('input',e=>{F.busca=e.target.value;lista()});
 function abrir(p){const jp=encodeURIComponent(p.busca);
 const lojas=[['Rakuten','https://search.rakuten.co.jp/search/mall/'+jp+'/'],['Amazon JP','https://www.amazon.co.jp/s?k='+jp],['Yahoo! Shopping','https://shopping.yahoo.co.jp/search?p='+jp],['YouTube','https://www.youtube.com/results?search_query='+jp]];
 q('#ficha').innerHTML=`<div class="ficha"><div class="f1"><img src="${p.foto}" alt="${esc(p.marcaNome)} ${esc(p.nome)}"><div class="leg"><b>${esc(p.marcaNome)}</b> · ${esc(p.nome)} · foto oficial do fabricante</div></div>
-<div class="f2"><div><p class="mk" style="margin:0">${esc(p.marcaNome)} · ${p.tipo==='worm'?'Worm':'Jighead'}</p><h2>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h2></div>
+<div class="f2"><div><p class="mk" style="margin:0">${esc(p.marcaNome)} · ${p.tipo==='worm'?'Worm':p.tipo==='plug'?'Plug (minnow)':'Jighead'}</p><h2>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h2></div>
 <div class="serve"><small>Para que serve</small><strong>${esc(p.alvo)}</strong><em>Segundo o fabricante (categoria 「${esc(p.alvoJa)}」)</em></div>
 <dl class="spec">${p.spec.map(s=>`<dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd>`).join('')}${p.preco?`<dt>Preço de lista</dt><dd>${esc(p.preco)} (c/ imposto, no Japão)</dd>`:''}</dl>
 <div class="txt">${p.pt?`<p>${esc(p.pt)}</p><p class="fonte">Resumo do texto do fabricante, tradução livre (a revisar).</p>`:`<p class="fonte">Resumo em português ainda não feito.</p>`}<p class="orig lang-ja" lang="ja">${esc(p.ja)}…</p></div>
