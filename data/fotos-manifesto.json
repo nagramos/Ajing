@@ -1064,5 +1064,96 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/ecogear/power_dart_head.webp"
+ },
+ "major-craft/adw-zr": {
+  "produto": "Aji-Do Worm Zero Resist",
+  "origem": "https://www.majorcraft.co.jp/wp-content/uploads/2026/10/ADW-ZR3_01.png",
+  "paginaFabricante": "https://www.majorcraft.co.jp/lure/adw-zr/",
+  "sha256Original": "94790c75536abb6deebb0710a30609b7fe590b12e4abb940cb942cbe9f6d6063",
+  "bytesOriginal": 364521,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/major-craft/adw-zr.webp"
+ },
+ "major-craft/baio-ai2": {
+  "produto": "Bio Bait Ai-Tail",
+  "origem": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/BAIO-2.png",
+  "paginaFabricante": "https://www.majorcraft.co.jp/lure/baio-ai2/",
+  "sha256Original": "510c7538870188679eb25874530af873edd1925fdc8cf1b8a5b6af91a0d4385d",
+  "bytesOriginal": 1298026,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/major-craft/baio-ai2.webp"
+ },
+ "major-craft/ad-head": {
+  "produto": "Aji-Do Head",
+  "origem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/04/ajido-head-1.png",
+  "paginaFabricante": "https://www.majorcraft.co.jp/lure/ad-head/",
+  "sha256Original": "83a1a6723063b1726c30605a08c6b49a038912f54626692094325cc0d4cbc3c4",
+  "bytesOriginal": 261952,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/major-craft/ad-head.webp"
+ },
+ "major-craft/ad-head-mame": {
+  "produto": "Aji-Do Head Mame Aji",
+  "origem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/04/ajido-head-mame-1.png",
+  "paginaFabricante": "https://www.majorcraft.co.jp/lure/ad-head-mame/",
+  "sha256Original": "992293ef817edc1aaa86048e29dac856c59bad326c561c702d1edc29721ebbac",
+  "bytesOriginal": 211163,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/major-craft/ad-head-mame.webp"
+ },
+ "major-craft/ad-bachhead": {
+  "produto": "Aji-Do Bachikon Head",
+  "origem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/04/ajido-bachikon-head_pake.png",
+  "paginaFabricante": "https://www.majorcraft.co.jp/lure/ad-bachhead/",
+  "sha256Original": "26042a8f9e86ed4f82038f861ac267667e567ad8d173195d2a58da5499517398",
+  "bytesOriginal": 395928,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/major-craft/ad-bachhead.webp"
+ },
+ "major-craft/gshead": {
+  "produto": "Rock Liver Gekisasu Head",
+  "origem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/04/hekisus-head-1.png",
+  "paginaFabricante": "https://www.majorcraft.co.jp/lure/gshead/",
+  "sha256Original": "8c6e7783911ac8c48a524f8946a9a24c077d3c6c1eb89511ed0bf1ccf7383560",
+  "bytesOriginal": 330855,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/major-craft/gshead.webp"
+ },
+ "major-craft/gshead-tg": {
+  "produto": "Rock Liver Gekisasu Head TG",
+  "origem": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/gekisasu-head_2-1.png",
+  "paginaFabricante": "https://www.majorcraft.co.jp/lure/gshead-tg/",
+  "sha256Original": "f20a03a105b6218ec91d6848b1f29d3944855b217327cd1bc92988ca59c10e86",
+  "bytesOriginal": 399959,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/major-craft/gshead-tg.webp"
  }
 }
