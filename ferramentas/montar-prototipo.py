@@ -101,6 +101,18 @@ def xesta():
         out.append(dict(chave='xesta/'+i, id='x_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo=alvo, alvoJa=alvoJa, preco=pr, spec=spec, pt=None,
                         ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/x_{i}.webp", marcaNome='XESTA', busca='ゼスタ '+p['nomeJa']))
     return out
+def keitech():
+    out=[]
+    for p in json.load(open('data/produtos/keitech.json')):
+        r=p['resumo']; i=p['id']; spec=[]
+        spec.append(('Tamanhos', ' / '.join(x.replace('"',' pol.') for x in r['tamanho'])))
+        spec.append(('Peso de cada worm', ', '.join(r['pesoG'])+' g'))
+        if r['pecas']: spec.append(('Na embalagem', ' / '.join(r['pecas'])+' unid.'))
+        shutil.copy(f"fotos/keitech/{i}.webp", f"prototipo/img/k_{i}.webp")
+        alvo,alvoJa=(('Aji e Rockfish (segundo o site)','アジ・ロックフィッシュ') if i=='easy-shaker' else ('Modelo de bass, tamanhos pequenos em light game','バス用（小型サイズ）'))
+        out.append(dict(chave='keitech/'+i, id='k_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo='worm', alvo=alvo, alvoJa=alvoJa, preco=f"¥{r['precoMin']:,}", spec=spec, pt=None,
+                        ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/k_{i}.webp", marcaNome='KEITECH', busca='ケイテック '+p['nomeJa']))
+    return out
 itens = []
 for o in d:
     b = o['nomeCompleto']
@@ -118,7 +130,7 @@ for o in d:
         preco=o['preco'], spec=spec, pt=PT.get(o['id']), ja=o['descricaoJa'].replace('\n',' ')[:260], url=o['url'],
         foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks', chave='duo-tetraworks/'+str(o['id']), marcaNome='DUO · TETRA WORKS', busca='デュオ テトラワークス '+ja.replace('テトラワークス ','')))
 json.dump(itens, open('data/produtos/duo-tetraworks.json','w'), ensure_ascii=False, indent=1)
-itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta()
+itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech()
 TR=json.load(open('data/traducoes.json'))
 for it in itens:
     k=it.get('chave')

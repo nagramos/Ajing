@@ -1285,5 +1285,57 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/xesta/barret-rib-head.webp"
+ },
+ "keitech/easy-shaker": {
+  "produto": "Easy Shaker",
+  "origem": "https://keitech.co.jp/files/libs/3950/p/202208011701561170.jpg",
+  "paginaFabricante": "https://keitech.co.jp/pages/549/",
+  "sha256Original": "b139fc2f5903dccf5cd79c0bba50e52af23350df954aeeef8f2880b9fd877df5",
+  "bytesOriginal": 22076,
+  "larguraAltura": [
+   870,
+   330
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/keitech/easy-shaker.webp"
+ },
+ "keitech/swing-impact": {
+  "produto": "Swing Impact",
+  "origem": "https://keitech.co.jp/files/libs/5736/p/202212191540483278.jpg",
+  "paginaFabricante": "https://keitech.co.jp/pages/39/",
+  "sha256Original": "a8a22fc820b98b7086c9a4d438c9c1def3a0a87e03139618e64341460ee0ab1b",
+  "bytesOriginal": 38100,
+  "larguraAltura": [
+   870,
+   330
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/keitech/swing-impact.webp"
+ },
+ "keitech/shad-impact": {
+  "produto": "Shad Impact",
+  "origem": "https://keitech.co.jp/files/libs/5753/p/20221219183446307.jpg",
+  "paginaFabricante": "https://keitech.co.jp/pages/35/",
+  "sha256Original": "bfe31ab4092d1301513029758dc02b3e31915bd6addbd04d1bbeb32fc127be9d",
+  "bytesOriginal": 34356,
+  "larguraAltura": [
+   870,
+   330
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/keitech/shad-impact.webp"
+ },
+ "keitech/crazy-flapper": {
+  "produto": "Crazy Flapper",
+  "origem": "https://keitech.co.jp/files/libs/5749/p/202212191814411193.jpg",
+  "paginaFabricante": "https://keitech.co.jp/pages/381/",
+  "sha256Original": "793da264dd80dcbe48ff832c61bb7e8b56a21fa50672d093032fd9a31f0ea023",
+  "bytesOriginal": 32265,
+  "larguraAltura": [
+   870,
+   330
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/keitech/crazy-flapper.webp"
  }
 }
