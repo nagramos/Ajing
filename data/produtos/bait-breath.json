@@ -1,0 +1,218 @@
+[
+ {
+  "id": "needle",
+  "marca": "bait-breath",
+  "tipo": "worm",
+  "nome": "Needle 2.5\" / 3\"",
+  "nomeJa": "ニードル",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "http://www.baitbreath.net/needle.html",
+  "fotoOrigem": "http://www.baitbreath.net/needlesize.jpg",
+  "descricaoJa": "単なるストレートタイプのワームではなく、クビレたボディが特徴のニードルシリーズ。そのクビレと適度なハリのあるマテリアル素材から出る波動が、海のライトソルトゲームのターゲットたちを魅了しています。アジやメバルはもちろん、ロックフィッシュにも実績あり。BYS-MIXフレーバー配合。ジグヘッドリグ、アジキャロ、スプリットリグなどで使用。",
+  "resumo": {
+   "tamanho": [
+    "2.5 in",
+    "3 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "12",
+    "10"
+   ],
+   "precoMin": 715,
+   "precoMax": 715
+  }
+ },
+ {
+  "id": "needle-real-fry",
+  "marca": "bait-breath",
+  "tipo": "worm",
+  "nome": "Needle Real Fry 2\"",
+  "nomeJa": "ニードル リアルフライ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "http://www.baitbreath.net/needle.html",
+  "fotoOrigem": "http://www.baitbreath.net/needlepack.jpg",
+  "descricaoJa": "メバルゲームにおける基本フォルムとも言えるスリムストレートスタイルを持つ、ニードル・リアルフライ。ジグヘッドリグ、スプリットショットリグ、キャロライナリグ、フロートリグなどメバルゲームの全てのリグにマッチ。アジゲームでも真価を発揮。BYS-MIXフレーバー配合。",
+  "resumo": {
+   "tamanho": [
+    "2 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "15"
+   ],
+   "precoMin": 715,
+   "precoMax": 715
+  }
+ },
+ {
+  "id": "fish-tail-sw",
+  "marca": "bait-breath",
+  "tipo": "worm",
+  "nome": "Fish Tail SW",
+  "nomeJa": "フィッシュテール ソルト",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "http://www.baitbreath.net/swfishtail.html",
+  "fotoOrigem": "http://www.baitbreath.net/ftajingp.jpg",
+  "descricaoJa": "あらゆる魚種で実績を残しているフィッシュテールシリーズがソルトゲームに登場。薄いテールから出る揺らめきアクションが、メバルやアジのソルトライトゲームのターゲットたちに抜群に効きます。スーパーソフトマテリアル。1.5インチ(14本入り/全8色)・2インチ(10本入り/全16色)。",
+  "resumo": {
+   "tamanho": [
+    "1.5 in",
+    "2 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "14",
+    "10"
+   ],
+   "precoMin": 715,
+   "precoMax": 715
+  }
+ },
+ {
+  "id": "ikacyu",
+  "marca": "bait-breath",
+  "tipo": "worm",
+  "nome": "Ikacyu",
+  "nomeJa": "イカチュー",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "http://www.baitbreath.net/ikachu.html",
+  "fotoOrigem": "http://www.baitbreath.net/ikatube2.jpg",
+  "descricaoJa": "コイカの姿をイミテートした、イカ型チューブワーム。小イカパターンに。ワーム内部にジグヘッドをインサートし、ジグヘッドリグ・アジキャロリグ・スプリットリグなど様々なリグに対応。ロングスライドスパイラルフォールでターゲットを魅了。1.5インチ(8本入り)・1.8インチ(7本入り)。",
+  "resumo": {
+   "tamanho": [
+    "1.5 in",
+    "1.8 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "8",
+    "7"
+   ],
+   "precoMin": 715,
+   "precoMax": 715
+  }
+ },
+ {
+  "id": "fish-tail-ringer",
+  "marca": "bait-breath",
+  "tipo": "worm",
+  "nome": "Fish Tail Ringer 2\"",
+  "nomeJa": "フィッシュテールリンガー",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "http://www.baitbreath.net/sw%20fishtail%20ringer.html",
+  "fotoOrigem": "http://www.baitbreath.net/fishtailringer2inch/S_5318412657233.png",
+  "descricaoJa": "あのフィッシュテールがリングボディで新登場。ハイアピールでいて、引きおもりを感じながらわずかなアタリを逃しません。スーパーリアルフィッシュアクション。ジグヘッドリグ、アジキャロ、アジスプリットなどで使用。2インチ、10本入り、全15色。",
+  "resumo": {
+   "tamanho": [
+    "2 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "10"
+   ],
+   "precoMin": 715,
+   "precoMax": 715
+  }
+ },
+ {
+  "id": "aj-r",
+  "marca": "bait-breath",
+  "tipo": "worm",
+  "nome": "AJ-R",
+  "nomeJa": "エージェーアール",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "http://www.baitbreath.net/ajing%20reversible%20page.html",
+  "fotoOrigem": "http://www.baitbreath.net/ajr%20poptop0001.jpg",
+  "descricaoJa": "アジング・メバリング、スーパーライトゲーム・ライトロック向けのワーム。繊細な触角のデザインが絶妙にターゲットを誘う。エビシルエットでボディの先は二つに分かれたヒゲ。ジグヘッドが装着しやすく、背中に針先を出しやすいスリット入り。2インチ(5.4cm・10本入り)、Jr.1.6インチ、mini 1.2インチ。",
+  "resumo": {
+   "tamanho": [
+    "2 in",
+    "1.6 in",
+    "1.2 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "10"
+   ],
+   "precoMin": 715,
+   "precoMax": 715
+  }
+ },
+ {
+  "id": "st-r",
+  "marca": "bait-breath",
+  "tipo": "worm",
+  "nome": "ST-R 2.1\"",
+  "nomeJa": "ステーブルリバーシブル",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "http://www.baitbreath.net/str%20stableriversible%20ajing.html",
+  "fotoOrigem": "http://www.baitbreath.net/str%20s150.png",
+  "descricaoJa": "アジング・ライトゲームに最適なニューデザイン。ヒレ型パーツがスタビライザー効果を発揮し、扁平ボディが安定姿勢フォールを助けます。横づけは安定スローフォール、縦付けはスピードフォール。スーパーソフトマテリアル。2.1インチ、12本入り。",
+  "resumo": {
+   "tamanho": [
+    "2.1 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "12"
+   ],
+   "precoMin": 715,
+   "precoMax": 715
+  }
+ },
+ {
+  "id": "lugy",
+  "marca": "bait-breath",
+  "tipo": "worm",
+  "nome": "Lugy 3\"",
+  "nomeJa": "ラギー",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "http://www.baitbreath.net/lugy.html",
+  "fotoOrigem": "http://www.baitbreath.net/lugy%20s120.png",
+  "descricaoJa": "ゴカイ・イソメシルエットのスライドテールワーム。バチ抜け時期などにも有効。パドルテールはフォール時はスライドアクション、ただ巻き時には上下に微振動を発生。アジング・メバリング・ライトロック・バチコン・フッコ狙いなど。3インチ、8本入り。",
+  "resumo": {
+   "tamanho": [
+    "3 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "8"
+   ],
+   "precoMin": 825,
+   "precoMax": 825
+  }
+ }
+]

@@ -3222,5 +3222,109 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/azzurro/4549106106101.webp"
+ },
+ "bait-breath/needle": {
+  "produto": "Needle 2.5\" / 3\"",
+  "origem": "http://www.baitbreath.net/needlesize.jpg",
+  "paginaFabricante": "http://www.baitbreath.net/needle.html",
+  "sha256Original": "f2426c3cdd2fd31721cdcd5b7ab6d4d8898ae9d675bdd155d22bdd092d970685",
+  "bytesOriginal": 29961,
+  "larguraAltura": [
+   885,
+   114
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/needle.webp"
+ },
+ "bait-breath/needle-real-fry": {
+  "produto": "Needle Real Fry 2\"",
+  "origem": "http://www.baitbreath.net/needlepack.jpg",
+  "paginaFabricante": "http://www.baitbreath.net/needle.html",
+  "sha256Original": "507758554bc91bd8331a483f5b826932a29e7a541f5e3334efce0a48a1442c6c",
+  "bytesOriginal": 22063,
+  "larguraAltura": [
+   179,
+   180
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/needle-real-fry.webp"
+ },
+ "bait-breath/fish-tail-sw": {
+  "produto": "Fish Tail SW",
+  "origem": "http://www.baitbreath.net/ftajingp.jpg",
+  "paginaFabricante": "http://www.baitbreath.net/swfishtail.html",
+  "sha256Original": "7184f4301ebd6d14ae07dc4264d16ff5ac46972da377c710d0edfe1d6067aca1",
+  "bytesOriginal": 663282,
+  "larguraAltura": [
+   900,
+   603
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/fish-tail-sw.webp"
+ },
+ "bait-breath/ikacyu": {
+  "produto": "Ikacyu",
+  "origem": "http://www.baitbreath.net/ikatube2.jpg",
+  "paginaFabricante": "http://www.baitbreath.net/ikachu.html",
+  "sha256Original": "61c01e15a40dfa40b77317a8b0b480f5960e60a032e6297c88face560c1e2174",
+  "bytesOriginal": 345460,
+  "larguraAltura": [
+   900,
+   441
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/ikacyu.webp"
+ },
+ "bait-breath/fish-tail-ringer": {
+  "produto": "Fish Tail Ringer 2\"",
+  "origem": "http://www.baitbreath.net/fishtailringer2inch/S_5318412657233.png",
+  "paginaFabricante": "http://www.baitbreath.net/sw%20fishtail%20ringer.html",
+  "sha256Original": "a4df9889cdf2ed9c902df246516f75a0dc66a46547b0c421d0fbc9c3fb788a7b",
+  "bytesOriginal": 109011,
+  "larguraAltura": [
+   190,
+   220
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/fish-tail-ringer.webp"
+ },
+ "bait-breath/aj-r": {
+  "produto": "AJ-R",
+  "origem": "http://www.baitbreath.net/ajr%20poptop0001.jpg",
+  "paginaFabricante": "http://www.baitbreath.net/ajing%20reversible%20page.html",
+  "sha256Original": "c011f73ab651425e002066542b24348d569a1d8ea3615dd6147409c79df46c58",
+  "bytesOriginal": 1729231,
+  "larguraAltura": [
+   900,
+   474
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/aj-r.webp"
+ },
+ "bait-breath/st-r": {
+  "produto": "ST-R 2.1\"",
+  "origem": "http://www.baitbreath.net/str%20s150.png",
+  "paginaFabricante": "http://www.baitbreath.net/str%20stableriversible%20ajing.html",
+  "sha256Original": "4c02c801a3ed555bcf9fc82155277ce7c7fd580bb3eaef0c39818b9d37d4d8b0",
+  "bytesOriginal": 711068,
+  "larguraAltura": [
+   900,
+   284
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/st-r.webp"
+ },
+ "bait-breath/lugy": {
+  "produto": "Lugy 3\"",
+  "origem": "http://www.baitbreath.net/lugy%20s120.png",
+  "paginaFabricante": "http://www.baitbreath.net/lugy.html",
+  "sha256Original": "13c82a1ee69d531013cadb7e32e0fc4899b2c70de08653eaf087849b2b32b882",
+  "bytesOriginal": 212432,
+  "larguraAltura": [
+   350,
+   350
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/lugy.webp"
  }
 }
