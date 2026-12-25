@@ -36,6 +36,22 @@ def daiwa():
         out.append(dict(id='d_'+p['id'], nome=nome, nomeJa=p['nome'], tipo=p['tipo'], alvo=alvo, alvoJa=alvoJa, preco=pr, spec=spec, pt=None,
                         ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/d_{p['id']}.webp", marcaNome='DAIWA · 月下美人 GEKKABIJIN', busca='ダイワ '+p['nome']))
     return out
+def jackall():
+    out=[]
+    for p in json.load(open('data/produtos/jackall.json')):
+        r=p['resumo']; spec=[]
+        if r['tamanho']: spec.append(('Tamanho', ' / '.join(x.replace('inch',' pol.').replace('"',' pol.') for x in r['tamanho'])))
+        if r['pesoG']: spec.append(('Pesos', ', '.join(x.replace('g','') for x in r['pesoG'])+' g'))
+        if r['anzol']: spec.append(('Anzol', ', '.join(r['anzol'])))
+        if r['pecas']: spec.append(('Na embalagem', ', '.join(x.replace('本入り','').replace('本入','') for x in r['pecas'])+' unid.'))
+        pr=f"¥{r['precoMin']:,}" + (f"–¥{r['precoMax']:,}" if r['precoMax']!=r['precoMin'] else '') if r['precoMin'] else ''
+        alvo='Aji e Mebaru' if 'メバル' in p['categoria'] else 'Aji'
+        alvoJa='・'.join(c for c in p['categoria'] if c in ('アジ','メバル'))
+        shutil.copy(f"fotos/jackall/{p['id']}.webp", f"prototipo/img/j_{p['id']}.webp")
+        nome=' '.join(w if w in ('LG','TG','HEAD','DART') else w.capitalize() for w in p['nome'].split()) if p['nome'].isascii() else p['nome']
+        out.append(dict(id='j_'+p['id'], nome=nome, nomeJa=p['nomeJa'], tipo=p['tipo'], alvo=alvo, alvoJa=alvoJa, preco=pr, spec=spec, pt=None,
+                        ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/j_{p['id']}.webp", marcaNome='JACKALL', busca='ジャッカル '+p['nomeJa']))
+    return out
 itens = []
 for o in d:
     b = o['nomeCompleto']
@@ -53,7 +69,7 @@ for o in d:
         preco=o['preco'], spec=spec, pt=PT.get(o['id']), ja=o['descricaoJa'].replace('\n',' ')[:260], url=o['url'],
         foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks', marcaNome='DUO · TETRA WORKS', busca='デュオ テトラワークス '+ja.replace('テトラワークス ','')))
 json.dump(itens, open('data/produtos/duo-tetraworks.json','w'), ensure_ascii=False, indent=1)
-itens += daiwa()
+itens += daiwa() + jackall()
 dados = json.dumps(itens, ensure_ascii=False)
 html = open('ferramentas/modelo-prototipo.html', encoding='utf8').read().replace('/*DADOS*/[]', dados)
 open('prototipo/index.html','w', encoding='utf8').write(html)

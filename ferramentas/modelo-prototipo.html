@@ -71,8 +71,8 @@ dl.spec{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-s
 <section class="page-head"><div class="wrap">
 <p class="crumbs"><a href="#">Ajing</a> › Marcas-piloto</p>
 <h1>Light game <span class="jp">ライトゲーム</span></h1>
-<p>Worms e jigheads de light game para aji e mebaru. Marcas-piloto: DUO TETRA WORKS e DAIWA 月下美人. worms (iscas de silicone) e jigheads. Cada ficha mostra para que serve, medidas e onde ver no fabricante e achar à venda no Japão.</p>
-<div class="marca-cx"><span id="n-total"></span><span>Fontes: duo-inc.co.jp, daiwa.com</span><span>Fotos oficiais, cor principal</span></div>
+<p>Worms e jigheads de light game para aji e mebaru. Marcas-piloto: DUO TETRA WORKS, DAIWA 月下美人 e JACKALL. worms (iscas de silicone) e jigheads. Cada ficha mostra para que serve, medidas e onde ver no fabricante e achar à venda no Japão.</p>
+<div class="marca-cx"><span id="n-total"></span><span>Fontes: duo-inc.co.jp, daiwa.com, jackall.co.jp</span><span>Fotos oficiais, cor principal</span></div>
 </div></section>
 <main class="wrap">
 <form class="filtros" onsubmit="return false" aria-label="Filtros">
@@ -103,7 +103,7 @@ const k=e.target.closest('.card');if(k)abrir(D.find(p=>p.id==k.dataset.id));});
 q('#busca').addEventListener('input',e=>{F.busca=e.target.value;lista()});
 function abrir(p){const jp=encodeURIComponent(p.busca);
 const lojas=[['Rakuten','https://search.rakuten.co.jp/search/mall/'+jp+'/'],['Amazon JP','https://www.amazon.co.jp/s?k='+jp],['Yahoo! Shopping','https://shopping.yahoo.co.jp/search?p='+jp],['YouTube','https://www.youtube.com/results?search_query='+jp]];
-q('#ficha').innerHTML=`<div class="ficha"><div class="f1"><img src="${p.foto}" alt="${esc(p.marcaNome)} ${esc(p.nome)}"><div class="leg"><b>${esc(p.marcaNome)}</b> · ${esc(p.nome)} · foto oficial do fabricante${p.tipo==='jighead'?' (embalagem)':', cor principal'}</div></div>
+q('#ficha').innerHTML=`<div class="ficha"><div class="f1"><img src="${p.foto}" alt="${esc(p.marcaNome)} ${esc(p.nome)}"><div class="leg"><b>${esc(p.marcaNome)}</b> · ${esc(p.nome)} · foto oficial do fabricante</div></div>
 <div class="f2"><div><p class="mk" style="margin:0">${esc(p.marcaNome)} · ${p.tipo==='worm'?'Worm':'Jighead'}</p><h2>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h2></div>
 <div class="serve"><small>Para que serve</small><strong>${esc(p.alvo)}</strong><em>Segundo o fabricante (categoria 「${esc(p.alvoJa)}」)</em></div>
 <dl class="spec">${p.spec.map(s=>`<dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd>`).join('')}${p.preco?`<dt>Preço de lista</dt><dd>${esc(p.preco)} (c/ imposto, no Japão)</dd>`:''}</dl>
