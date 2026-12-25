@@ -84,6 +84,23 @@ def majorcraft():
         out.append(dict(chave='major-craft/'+i, id='m_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo=alvo, alvoJa=alvoJa, preco=pr, spec=spec, pt=None,
                         ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/m_{i}.webp", marcaNome='MAJOR CRAFT', busca='メジャークラフト '+p['nomeJa']))
     return out
+def xesta():
+    out=[]
+    for p in json.load(open('data/produtos/xesta.json')):
+        r=p['resumo']; spec=[]; i=p['id']
+        if r['tamanho']: spec.append(('Tamanho', ' / '.join(x.replace('inch',' pol.') for x in r['tamanho'])))
+        if r['pesoG']: spec.append(('Pesos', f"{r['pesoG'][0]} a {r['pesoG'][-1]} g"))
+        if r['anzol']: spec.append(('Anzol', ', '.join(r['anzol'])))
+        if r['pecas']: spec.append(('Na embalagem', ' / '.join(r['pecas'])+' unid.'))
+        pr=f"¥{r['precoMin']:,}" if r['precoMin'] else ''
+        if i=='creepy-hog': alvo,alvoJa='Chinu e Rockfish','チヌ・ロックフィッシュ'
+        elif i in ('abare-iwashi',): alvo,alvoJa='Mebaru, Kamasu e Aji','メバル・カマス・アジ'
+        elif i=='star-head-touch-down': alvo,alvoJa='Mebaru e Aji','メバル・アジ'
+        else: alvo,alvoJa='Aji','アジ'
+        shutil.copy(f"fotos/xesta/{i}.webp", f"prototipo/img/x_{i}.webp")
+        out.append(dict(chave='xesta/'+i, id='x_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo=alvo, alvoJa=alvoJa, preco=pr, spec=spec, pt=None,
+                        ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/x_{i}.webp", marcaNome='XESTA', busca='ゼスタ '+p['nomeJa']))
+    return out
 itens = []
 for o in d:
     b = o['nomeCompleto']
@@ -101,7 +118,7 @@ for o in d:
         preco=o['preco'], spec=spec, pt=PT.get(o['id']), ja=o['descricaoJa'].replace('\n',' ')[:260], url=o['url'],
         foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks', chave='duo-tetraworks/'+str(o['id']), marcaNome='DUO · TETRA WORKS', busca='デュオ テトラワークス '+ja.replace('テトラワークス ','')))
 json.dump(itens, open('data/produtos/duo-tetraworks.json','w'), ensure_ascii=False, indent=1)
-itens += daiwa() + jackall() + ecogear() + majorcraft()
+itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta()
 TR=json.load(open('data/traducoes.json'))
 for it in itens:
     k=it.get('chave')
