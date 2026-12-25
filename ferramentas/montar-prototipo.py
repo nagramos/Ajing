@@ -320,6 +320,28 @@ def arukazik():
         out.append(dict(chave='arukazik/'+i, id='ak_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo='Aji e Mebaru' if p['tipo']=='worm' or 'Jack' in p['nome'] else 'Light rock', alvoJa='アジ・メバル', preco='preço não informado', spec=spec, pt=None,
                         ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/ak_{i}.webp", marcaNome='Arukazik Japan', busca='アルカジック '+p['nomeJa'].replace('アルカジック ','')))
     return out
+def junglegym():
+    out=[]
+    for p in json.load(open('data/produtos/jungle-gym.json')):
+        r=p['resumo']; i=p['id']; spec=[]
+        if r['pesoG']: spec.append(('Pesos', f"{r['pesoG'][0]} a {r['pesoG'][-1]} g"))
+        if r['anzol']: spec.append(('Anzol', ' / '.join(r['anzol'])))
+        pr=f"¥{r['precoMin']:,} (preço de tabela)" if r['precoMin'] else 'preço não informado'
+        shutil.copy(f"fotos/jungle-gym/{i}.webp", f"prototipo/img/jg_{i}.webp")
+        out.append(dict(chave='jungle-gym/'+i, id='jg_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo='Aji e Mebaru', alvoJa='アジ・メバル', preco=pr, spec=spec, pt=None,
+                        ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/jg_{i}.webp", marcaNome='Jungle Gym', busca='ジャングルジム '+p['nomeJa'].split(' ',1)[-1]))
+    return out
+def mizar():
+    out=[]
+    for p in json.load(open('data/produtos/mizar.json')):
+        r=p['resumo']; i=p['id']; spec=[]
+        if r['pesoG']: spec.append(('Pesos', f"{r['pesoG'][0]} a {r['pesoG'][-1]} g"))
+        if r['anzol']: spec.append(('Anzol', ' / '.join(r['anzol'])))
+        pr=f"¥{r['precoMin']:,} (preço de tabela)" if r['precoMin'] else 'preço não informado'
+        shutil.copy(f"fotos/mizar/{i}.webp", f"prototipo/img/mz_{i}.webp")
+        out.append(dict(chave='mizar/'+i, id='mz_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo='Aji', alvoJa='アジ', preco=pr, spec=spec, pt=None,
+                        ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/mz_{i}.webp", marcaNome='Mizar', busca='ミザール '+p['nomeJa'].split(' ',1)[-1]))
+    return out
 itens = []
 for o in d:
     b = o['nomeCompleto']
@@ -337,7 +359,7 @@ for o in d:
         preco=o['preco'], spec=spec, pt=PT.get(o['id']), ja=o['descricaoJa'].replace('\n',' ')[:260], url=o['url'],
         foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks', chave='duo-tetraworks/'+str(o['id']), marcaNome='DUO · TETRA WORKS', busca='デュオ テトラワークス '+ja.replace('テトラワークス ','')))
 json.dump(itens, open('data/produtos/duo-tetraworks.json','w'), ensure_ascii=False, indent=1)
-itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro() + dreemup() + clearblue() + issei() + yarie() + aquawave() + azzurro() + baitbreath() + magbite() + reins() + progre() + blueblue() + monsoon() + gamakatsu() + owner() + odz() + arukazik()
+itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro() + dreemup() + clearblue() + issei() + yarie() + aquawave() + azzurro() + baitbreath() + magbite() + reins() + progre() + blueblue() + monsoon() + gamakatsu() + owner() + odz() + arukazik() + junglegym() + mizar()
 TR=json.load(open('data/traducoes.json'))
 for it in itens:
     k=it.get('chave')

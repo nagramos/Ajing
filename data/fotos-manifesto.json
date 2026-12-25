@@ -4652,5 +4652,96 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/arukazik/nama-jako-st.webp"
+ },
+ "jungle-gym/atom-head": {
+  "produto": "Jungle Gym Atom Head (J320)",
+  "origem": "https://junglegym-world.net/wp-content/uploads/2025/03/J320.jpg",
+  "paginaFabricante": "https://junglegym-world.net/3218/",
+  "sha256Original": "89ee1db44abbe196bb78cce445d3092261406b4989f79f93e06ea0a58c3ae640",
+  "bytesOriginal": 535203,
+  "larguraAltura": [
+   624,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/jungle-gym/atom-head.webp"
+ },
+ "jungle-gym/jaco-head-tg": {
+  "produto": "Jungle Gym Jaco Head TG (J310/J311)",
+  "origem": "https://junglegym-world.net/wp-content/uploads/2022/09/J310-1.jpg",
+  "paginaFabricante": "https://junglegym-world.net/2138/",
+  "sha256Original": "266c6cea9ba636ed766d8632e2e0ca0769beece628b85f73cc10dbd920225881",
+  "bytesOriginal": 493025,
+  "larguraAltura": [
+   336,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/jungle-gym/jaco-head-tg.webp"
+ },
+ "jungle-gym/jaco-head-tg-ss": {
+  "produto": "Jungle Gym Jaco Head TG SS (J313)",
+  "origem": "https://junglegym-world.net/wp-content/uploads/2022/09/J313.jpg",
+  "paginaFabricante": "https://junglegym-world.net/2558/",
+  "sha256Original": "4124401f92f0a8bf47190df47817e8a545170d20b94d37041d596f2634acd36e",
+  "bytesOriginal": 211282,
+  "larguraAltura": [
+   414,
+   608
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/jungle-gym/jaco-head-tg-ss.webp"
+ },
+ "jungle-gym/jaco-head-tg-micro": {
+  "produto": "Jungle Gym Jaco Head TG Micro (J312)",
+  "origem": "https://junglegym-world.net/wp-content/uploads/2022/04/J312.jpg",
+  "paginaFabricante": "https://junglegym-world.net/2499/",
+  "sha256Original": "9a532be7f67512e4528143a0cd4e404340f51977d4d7543518479bfd20de2d97",
+  "bytesOriginal": 364002,
+  "larguraAltura": [
+   500,
+   724
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/jungle-gym/jaco-head-tg-micro.webp"
+ },
+ "jungle-gym/omutouch": {
+  "produto": "Jungle Gym Omutouch (J309)",
+  "origem": "https://junglegym-world.net/wp-content/uploads/2020/09/J309.jpg",
+  "paginaFabricante": "https://junglegym-world.net/2108/",
+  "sha256Original": "a3459bfb7bbbcfec305ac94629fdf8b5aa39c33ca2e2bbf20ac785f7a602fbfa",
+  "bytesOriginal": 290994,
+  "larguraAltura": [
+   500,
+   700
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/jungle-gym/omutouch.webp"
+ },
+ "jungle-gym/carousel": {
+  "produto": "Jungle Gym Carousel (J301)",
+  "origem": "https://junglegym-world.net/wp-content/uploads/2018/01/JGG008.jpg",
+  "paginaFabricante": "https://junglegym-world.net/323/",
+  "sha256Original": "db1792d99327c491bd393776b58058672cae2f36e73a0d70bcac9a6bf1e24ee2",
+  "bytesOriginal": 96262,
+  "larguraAltura": [
+   500,
+   734
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/jungle-gym/carousel.webp"
+ },
+ "mizar/terns-head": {
+  "produto": "Mizar Terns Head",
+  "origem": "https://cdn.shopify.com/s/files/1/0785/8149/8165/files/JH.jpg",
+  "paginaFabricante": "https://mizar1091.shop/products/terns-head",
+  "sha256Original": "c25094a882ce52bdb04cc262a6cb138c7e0074c879e3d78fbbc4994ec7cf2e82",
+  "bytesOriginal": 113461,
+  "larguraAltura": [
+   900,
+   675
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/mizar/terns-head.webp"
  }
 }

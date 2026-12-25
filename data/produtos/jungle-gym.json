@@ -1,0 +1,177 @@
+[
+ {
+  "id": "atom-head",
+  "marca": "jungle-gym",
+  "tipo": "jighead",
+  "nome": "Jungle Gym Atom Head (J320)",
+  "nomeJa": "ジャングルジム アトムヘッド",
+  "categoria": [
+   "バチコン",
+   "フロート"
+  ],
+  "url": "https://junglegym-world.net/3218/",
+  "fotoOrigem": "https://junglegym-world.net/wp-content/uploads/2025/03/J320.jpg",
+  "descricaoJa": "バチコン・フロート用ジグヘッド 良型に負けない太軸フック！ バチコンやフロートリグに最適なジグヘッドです！",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.3",
+    "0.5",
+    "0.7",
+    "0.9"
+   ],
+   "anzol": [
+    "#6"
+   ],
+   "pecas": [],
+   "precoMin": 400,
+   "precoMax": 400
+  }
+ },
+ {
+  "id": "jaco-head-tg",
+  "marca": "jungle-gym",
+  "tipo": "jighead",
+  "nome": "Jungle Gym Jaco Head TG (J310/J311)",
+  "nomeJa": "ジャングルジム ジャコヘッドTG",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://junglegym-world.net/2138/",
+  "fotoOrigem": "https://junglegym-world.net/wp-content/uploads/2022/09/J310-1.jpg",
+  "descricaoJa": "高比重・高感度のライトゲーム用タングステンジグヘッドの登場！ 高比重・高感度で操作感アップ。ヘッドのシルエットが小さいので距離が出せる！タングステン素材独特のキラキラヘッドでアピール。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.2",
+    "1.5",
+    "2.0",
+    "2.5",
+    "3.0",
+    "4.0",
+    "5.0"
+   ],
+   "anzol": [
+    "S(#8)",
+    "M(#6)"
+   ],
+   "pecas": [],
+   "precoMin": 500,
+   "precoMax": 1320
+  }
+ },
+ {
+  "id": "jaco-head-tg-ss",
+  "marca": "jungle-gym",
+  "tipo": "jighead",
+  "nome": "Jungle Gym Jaco Head TG SS (J313)",
+  "nomeJa": "ジャングルジム ジャコヘッドTG SS",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://junglegym-world.net/2558/",
+  "fotoOrigem": "https://junglegym-world.net/wp-content/uploads/2022/09/J313.jpg",
+  "descricaoJa": "高比重・高感度のタングステンヘッドに SSフックモデルが登場！ ジャコヘッドTG SSフック(#10)モデル。 従来のジャコヘッドTGからフックサイズをダウンさせ、短いワームへのフィット感UPと吸い込みの良さを実現。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.2",
+    "1.5",
+    "2.0"
+   ],
+   "anzol": [
+    "SS(#10)"
+   ],
+   "pecas": [],
+   "precoMin": 500,
+   "precoMax": 730
+  }
+ },
+ {
+  "id": "jaco-head-tg-micro",
+  "marca": "jungle-gym",
+  "tipo": "jighead",
+  "nome": "Jungle Gym Jaco Head TG Micro (J312)",
+  "nomeJa": "ジャングルジム ジャコヘッドTGミクロ",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://junglegym-world.net/2499/",
+  "fotoOrigem": "https://junglegym-world.net/wp-content/uploads/2022/04/J312.jpg",
+  "descricaoJa": "高比重・高感度のタングステンヘッドに ミクロフックモデルが登場！ ジャコヘッドTG ミクロフック(#12)モデル。 豆アジ対応モデルでこれまで掛けられなかったアタリまで掛けられる小鈎仕様。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.2",
+    "1.5",
+    "2.0"
+   ],
+   "anzol": [
+    "#12"
+   ],
+   "pecas": [],
+   "precoMin": 500,
+   "precoMax": 730
+  }
+ },
+ {
+  "id": "omutouch",
+  "marca": "jungle-gym",
+  "tipo": "jighead",
+  "nome": "Jungle Gym Omutouch (J309)",
+  "nomeJa": "ジャングルジム オムタッチ",
+  "categoria": [
+   "ライトロック"
+  ],
+  "url": "https://junglegym-world.net/2108/",
+  "fotoOrigem": "https://junglegym-world.net/wp-content/uploads/2020/09/J309.jpg",
+  "descricaoJa": "ボトムをガンガン攻められる！ジョイント式ジグヘッド。 ワンタッチでフック交換、根魚狙いにぴったりのショアライトゲーム用ジグヘッド「オムタッチ」がジャングルジムから登場！ 根掛かりしにくく、フック交換も簡単！",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1.5",
+    "2.5",
+    "3.5",
+    "5"
+   ],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": 530,
+   "precoMax": 530
+  }
+ },
+ {
+  "id": "carousel",
+  "marca": "jungle-gym",
+  "tipo": "jighead",
+  "nome": "Jungle Gym Carousel (J301)",
+  "nomeJa": "ジャングルジム カルーセル",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://junglegym-world.net/323/",
+  "fotoOrigem": "https://junglegym-world.net/wp-content/uploads/2018/01/JGG008.jpg",
+  "descricaoJa": "メバル・アジetc…コンセプトは投げて巻くだけ！巻き専用ジグヘッド。 とにかく投げて巻いて釣るための中層用ジグヘッド。 難しいテクニックは抜きにしてタダ巻くだけでOK 。 浮き上がりやすいヘッド形状でリトリーブスピードを 速くしたりゆっくりしたりする事でジグヘッドは自在に上下する。 またロッドをあおるのも効果的。同じレンジを狙いながらも 細かく上下にアクションを加える事が容易に出来る。 そのアクションが魚の喰い気を刺激する。フックは外向きアウトバーブ使用で掛かりの良さと貫通性能を両立している。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.6",
+    "1.5"
+   ],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": 360,
+   "precoMax": 360
+  }
+ }
+]
