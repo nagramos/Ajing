@@ -52,3 +52,6 @@ Marca concluída: relatório curto e **segue direto para a próxima, sem pedir c
 
 ## Mudança de rumo (25/12/2026, Nik)
 Daqui por diante: só marcas grandes, famosas, comerciais e fáceis de achar à venda. Diferença para o Jigpedia (enciclopédia): o Ajing serve para aprender a comprar e usar. Sem GPT/Gemini: a pesquisa é feita direto nos sites oficiais. Nova categoria: plugs/minnows (tipo `plug`). Ordem: Smith (feito), Daiwa, Jackall, Major Craft, Duo, Apia, Bassday, Ima.
+
+## Home do Light Game (25/12/2026)
+Prévia criada (artefato "Light Game — prévia da home"), gerada de `ferramentas/home-lightgame.html`. Seções: hero, 3 passos (aprender, escolher, comprar), tipos de isca, por peixe, destaques, marcas, como achar à venda no Japão. Aguardando aprovação do Nik antes de virar página real. Nomes de marca unificados na prévia do catálogo (DAIWA, JACKALL, MAJOR CRAFT).

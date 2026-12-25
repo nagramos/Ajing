@@ -423,6 +423,8 @@ TR=json.load(open('data/traducoes.json'))
 for it in itens:
     k=it.get('chave')
     if k and k in TR: it['pt']=TR[k]
+CANON={'DAIWA · 月下美人 GEKKABIJIN':'DAIWA','Daiwa':'DAIWA','Jackall':'JACKALL','Major Craft':'MAJOR CRAFT'}
+for it in itens: it['marcaNome']=CANON.get(it['marcaNome'],it['marcaNome'])
 dados = json.dumps(itens, ensure_ascii=False)
 html = open('ferramentas/modelo-prototipo.html', encoding='utf8').read().replace('/*DADOS*/[]', dados)
 open('prototipo/index.html','w', encoding='utf8').write(html)
