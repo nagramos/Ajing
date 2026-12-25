@@ -37,3 +37,11 @@
 - Bucket `ajing-fotos` (conta Cloudflare do dono), domínio público `fotos-ajing.jigpedia.com` (Custom domain exato do bucket; nenhuma rota `*.jigpedia.com/*`).
 - Chave: `<marca>/<id>.webp`. As 13 fotos da DUO TETRA WORKS foram enviadas; o manifesto `data/fotos-manifesto.json` guarda origem, assinatura e data.
 - Certificado e propriedade do domínio ficaram "pending" logo após a criação; conferir `status` antes de usar no site.
+
+## Decisões de 25/12/2026 (Nik)
+- **Nome da seção:** Light Game (dentro do Jigpedia). O repositório continua `Ajing`.
+- **Idiomas:** os mesmos do Jigpedia: português (raiz), inglês (/en/) e japonês (/ja/).
+- **Publicação:** o site pode ficar público a qualquer momento, mesmo incompleto.
+- **Home do Jigpedia:** não mexer agora. O link no menu só entra quando o Nik achar o site pronto.
+- **Imagens e textos:** qualquer imagem serve; traduções em português feitas por Claude (a revisar). Imagens públicas em `fotos-ajing.jigpedia.com`.
+- **Falta:** home da seção Light Game (prévia antes de construir), Worker `ajing`, Custom domain exato `ajing.jigpedia.com`, conexão do repositório à Cloudflare (feita pelo Nik no painel; o token da sessão não tem permissão para domínios nem para builds).
