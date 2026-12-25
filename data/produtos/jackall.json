@@ -1,0 +1,1148 @@
+[
+ {
+  "id": "mellow-ring",
+  "marca": "jackall",
+  "tipo": "worm",
+  "nome": "MELLOW RING",
+  "nomeJa": "メロウリング",
+  "categoria": [
+   "アジ"
+  ],
+  "slogan": "デカアジを魅了する“ボリューム”と“妖艶さ”",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/mellow-ring/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2024/07/DSC00191-1200x800.jpg",
+  "cab": [
+   "Name",
+   "Length",
+   "Quantity",
+   "Price"
+  ],
+  "tabela": [
+   [
+    "MELLOW RING 2.5\"",
+    "2.5\"",
+    "8",
+    "¥550"
+   ],
+   [
+    "MELLOW RING 3.0\"",
+    "3.0\"",
+    "8",
+    "¥550"
+   ]
+  ],
+  "descricaoJa": "デカアジを魅了する“ボリューム”と“妖艶さ” 通常サイズのワームとの大きな違いは、圧倒的な“寄せる力”。シルエットという明確な視覚効果と強烈な波動でワームの存在を広範囲に認識させ、高活性時においてはその集魚力の差を特に実感できます。また、魚食性が強い大型のアジに対しても非常に有効で、朝夕のマズメを中心にカタクチやキビナゴなどを追い回す尺アジ/ギガアジを選択的に狙い撃つことができます。 ジャッカルのアジングワーム内で最もボリューミーなシルエットを持つメロウリングは、深く幅のあるリブを全身に設け、ボディの太さにそぐわない滑らかなアクションと吸い込みの良さを実現。また、部位によって適切な芯の太さ/リブの深さに設定し、ワームのズレやフックへの絡みを抑えるとともに、水嚙みの良さによる明確な操作感とフォール時の安定性をもたらします。 プレッシャーが薄くアベレージも大きいバチコンにおいても、ハイボリュームワームは抜群の威力を発揮。定番カラーに加え、ケイムラ/グロー/蛍光を用いた、バチコン対応ハイアピールカラー(カラー名に“VC”が付くカラー)も採用。サイズはベーシックな2.5”と、大型狙いに絞った3.0”の2サイズで、ショア/オフショア問わず活躍できるラインナップとなっています。",
+  "resumo": {
+   "pesoG": [],
+   "anzol": [],
+   "tamanho": [
+    "2.5\"",
+    "3.0\""
+   ],
+   "pecas": [
+    "8"
+   ],
+   "material": [],
+   "precoMin": 550,
+   "precoMax": 550,
+   "variacoes": 2
+  }
+ },
+ {
+  "id": "pekering",
+  "marca": "jackall",
+  "tipo": "worm",
+  "nome": "PEKERING",
+  "nomeJa": "ペケリング",
+  "categoria": [
+   "アジ",
+   "メバル"
+  ],
+  "slogan": "水を掴むリングボディー、魚を誘うXテール",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/pekering/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2024/01/4c85c234076325c638e2c305400f29d6-1200x800.jpg",
+  "cab": [
+   "Name",
+   "Length",
+   "Quantity",
+   "Price"
+  ],
+  "tabela": [
+   [
+    "PEKERING 2.0\"",
+    "2.0inch",
+    "10",
+    "¥550"
+   ],
+   [
+    "PEKERING 2.5\"",
+    "2.5inch",
+    "8",
+    "¥550"
+   ],
+   [
+    "PEKERING 3.0\"",
+    "3.0inch",
+    "8",
+    "¥550"
+   ]
+  ],
+  "descricaoJa": "水を掴むリングボディー、魚を誘うXテール 特徴的なリング状のリブと極薄のXテールを搭載した“ペケリング”。力強い波動とはっきりしたシルエットでアピールしながらも、バイト時には極薄テールが折れ曲がりアジの吸いこみを妨げません。 小型アジの数釣りに最適な2インチ、用途を選ばないベーシックなサイズの2.5インチ、中型～メガアジ・ギガアジにも対応した3.0インチをラインナップ。 ボディ素材に練り込まれたフォーミュラーにより味と匂いでアピール。離しにくくフッキングチャンスも逃しません",
+  "resumo": {
+   "pesoG": [],
+   "anzol": [],
+   "tamanho": [
+    "2.0inch",
+    "2.5inch",
+    "3.0inch"
+   ],
+   "pecas": [
+    "8",
+    "10"
+   ],
+   "material": [],
+   "precoMin": 550,
+   "precoMax": 550,
+   "variacoes": 3
+  }
+ },
+ {
+  "id": "pekering_tidemax",
+  "marca": "jackall",
+  "tipo": "worm",
+  "nome": "PEKERING TIDE MAX",
+  "nomeJa": "ペケリング タイドマックス",
+  "categoria": [
+   "アジ",
+   "メバル"
+  ],
+  "slogan": "早潮対応設計の浅溝リブ&スリムボディー",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/pekering_tidemax/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2021/09/41927f760d3fef49e78dae0592886c22.jpg",
+  "cab": [
+   "Name",
+   "Length",
+   "Quantity",
+   "Price"
+  ],
+  "tabela": [
+   [
+    "PEKERING TIDE MAX 2.2\"",
+    "2.2inch",
+    "8",
+    "¥550"
+   ],
+   [
+    "PEKERING TIDE MAX2.7\"",
+    "2.7inch",
+    "8",
+    "¥550"
+   ]
+  ],
+  "descricaoJa": "早潮対応設計の浅溝リブ&スリムボディー 港湾内や堤防などで発生する”早潮”は、プランクトンやベイトフィッシュを多く運ぶ絶好の捕食ポイント。そんな早潮をも攻め切るべく浅溝リブを搭載。リブを低く設定することで水の抵抗を減らし、早潮の中でも扱いやすい絶妙な抵抗感をもたらしつつも、波動によるアピールを落とし過ぎない理想的な高さに設計しました。 ボディー中間部にある”くびれ”によりワーム全体が折れ曲がりやすい設計になっています。同時にワームの硬度にもこだわり、吸い込みの弱い低活性時のアジにもフッキングに持ち込みます。 ペケリングシリーズ初となる2トーンカラー。それぞれに使用用途やラメ量、グロー量等、細部にまでこだわって開発した厳選カラ―です。",
+  "resumo": {
+   "pesoG": [],
+   "anzol": [],
+   "tamanho": [
+    "2.2inch",
+    "2.7inch"
+   ],
+   "pecas": [
+    "8"
+   ],
+   "material": [],
+   "precoMin": 550,
+   "precoMax": 550,
+   "variacoes": 2
+  }
+ },
+ {
+  "id": "peketail-tidepepper-2",
+  "marca": "jackall",
+  "tipo": "worm",
+  "nome": "PEKETAIL TIDEPEPPER 2\"",
+  "nomeJa": "ペケテールタイドペッパー",
+  "categoria": [
+   "アジ",
+   "メバル"
+  ],
+  "slogan": "フィネスなパターンの攻略に、ピリッとスパイシーな一撃",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/peketail-tidepepper-2/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/sam.jpg",
+  "cab": [
+   "Name",
+   "Length",
+   "Quantity",
+   "Price"
+  ],
+  "tabela": [
+   [
+    "PEKETAIL TIDEPEPPER 2\"",
+    "2inch",
+    "10本入",
+    "¥550"
+   ]
+  ],
+  "descricaoJa": "フィネスなパターンの攻略に、ピリッとスパイシーな一撃 既存のペケシリーズにはなかった、水抜けの良い完全リブ無しのストレートワーム。ナチュラルに誘って口を使わせる微細な波動が特徴で、アミパターンやマイクロベイトパターンなどに対応します。また、テール部の根元のペケ(クロス)形状は、適度な抵抗感を生み出します。 “ピリピリッ”とした微細波動を発生させる極細ピンテールは、ほんの僅かな水の動きを受け動くほど繊細。レンジキープしているだけでも、テールが自発的かつナチュラルに誘います。また、水抜けの良さゆえに、トゥイッチ時にはキレのあるアクションを発生。そこにステイやフォールを組み合わせ、緩急で口を使わせることも可能です。 リブが高く、強波動で広範囲にアピール可能で、パイロットワームにふさわしい『ペケリング』。浅溝リブ&スリムボディで程よく水を逃がし、特に早潮の中での操作感とアピール力の絶妙なバランスを追求した『ペケリング タイドMAX』。そして、最も繊細な波動でフィネスな釣りを展開できる『ペケテール タイドペッパー』。",
+  "resumo": {
+   "pesoG": [],
+   "anzol": [],
+   "tamanho": [
+    "2inch"
+   ],
+   "pecas": [
+    "10本入"
+   ],
+   "material": [],
+   "precoMin": 550,
+   "precoMax": 550,
+   "variacoes": 1
+  }
+ },
+ {
+  "id": "amiami",
+  "marca": "jackall",
+  "tipo": "worm",
+  "nome": "AMIAMI",
+  "nomeJa": "アミアミ",
+  "categoria": [
+   "アジ",
+   "メバル"
+  ],
+  "slogan": "難攻不落のアミパターンを攻略",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/amiami/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2021/08/e85ba3ba59862bc0a9d1d23d4cdce280.jpg",
+  "cab": [
+   "Name",
+   "Length",
+   "Quantity",
+   "Price"
+  ],
+  "tabela": [
+   [
+    "AMIAMI μ 1\" under",
+    "1 inch under(約25mm)",
+    "10",
+    "¥550"
+   ],
+   [
+    "AMIAMI 1.5\"",
+    "1.5inch",
+    "10",
+    "¥550"
+   ],
+   [
+    "AMIAMI 2.3\"",
+    "2.3inch",
+    "8",
+    "¥550"
+   ]
+  ],
+  "descricaoJa": "難攻不落のアミパターンを攻略 アミなどの小型甲殻類をイメージしたデザインで、小型ベイトを偏食する状況で効果を発揮。小さなサイズながらも、独自の形状から生まれる明確な波動と適度な引き抵抗による水中での操作性は秀逸です。 近年のライトゲームで重視されている “吸い込みの良さ”にも着目。ショートボディと全体のバランスを検証した結果、一瞬でスッと口内に消える”吸い込まれ具合”を実現しました。 艶めかしい動きと大きめのシルエットでアピールする2.3インチ。コンパクトさで繊細に誘う1.5インチ。厳寒期やマイクロベイトパターンにおいて最終兵器となるマイクロ 1″underと様々な状況に対応する3サイズをラインナップ。",
+  "resumo": {
+   "pesoG": [],
+   "anzol": [],
+   "tamanho": [
+    "1.5inch",
+    "2.3inch",
+    "1 inch under(約25mm)"
+   ],
+   "pecas": [
+    "8",
+    "10"
+   ],
+   "material": [],
+   "precoMin": 550,
+   "precoMax": 550,
+   "variacoes": 3
+  }
+ },
+ {
+  "id": "tidebeat",
+  "marca": "jackall",
+  "tipo": "worm",
+  "nome": "TIDEBEAT",
+  "nomeJa": "タイドビート",
+  "categoria": [
+   "アジ",
+   "メバル"
+  ],
+  "slogan": "僅かな抵抗でもしっかりとアクションするシャッドテール",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/tidebeat/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2018/11/I5A0316-1200x800.jpg",
+  "cab": [
+   "Name",
+   "Length",
+   "Quantity",
+   "Price"
+  ],
+  "tabela": [
+   [
+    "タイドビート 1.5\"",
+    "1.5inch",
+    "10本入り",
+    "¥550"
+   ],
+   [
+    "タイドビート 2.0\"",
+    "2.0inch",
+    "8本入り",
+    "¥550"
+   ]
+  ],
+  "descricaoJa": "僅かな抵抗でもしっかりとアクションするシャッドテール ",
+  "resumo": {
+   "pesoG": [],
+   "anzol": [],
+   "tamanho": [
+    "1.5inch",
+    "2.0inch"
+   ],
+   "pecas": [
+    "8本入り",
+    "10本入り"
+   ],
+   "material": [],
+   "precoMin": 550,
+   "precoMax": 550,
+   "variacoes": 2
+  }
+ },
+ {
+  "id": "tidecurly",
+  "marca": "jackall",
+  "tipo": "worm",
+  "nome": "TIDE CURLY",
+  "nomeJa": "タイドカーリー",
+  "categoria": [
+   "アジ",
+   "メバル"
+  ],
+  "slogan": "フックを刺しやすいボディ",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/tidecurly/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2020/10/tidecurly_main_1.jpg",
+  "cab": [
+   "Name",
+   "Length",
+   "Quantity",
+   "Price"
+  ],
+  "tabela": [
+   [
+    "TIDE CURLY 2.0\"",
+    "2.0inch",
+    "8本入り",
+    "¥550"
+   ],
+   [
+    "TIDE CURLY 2.8\"",
+    "2.8inch",
+    "8本入り",
+    "¥550"
+   ]
+  ],
+  "descricaoJa": "フックを刺しやすいボディ ",
+  "resumo": {
+   "pesoG": [],
+   "anzol": [],
+   "tamanho": [
+    "2.0inch",
+    "2.8inch"
+   ],
+   "pecas": [
+    "8本入り"
+   ],
+   "material": [],
+   "precoMin": 550,
+   "precoMax": 550,
+   "variacoes": 2
+  }
+ },
+ {
+  "id": "kibikibinago",
+  "marca": "jackall",
+  "tipo": "worm",
+  "nome": "キビキビナ～ゴ2\"",
+  "nomeJa": "キビキビナ～ゴ2″",
+  "categoria": [
+   "アジ",
+   "メバル",
+   "ライトゲーム"
+  ],
+  "slogan": "三角柱ボディ形状",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/kibikibinago/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/1b774e996acf93fc11ea43d446d18c74-800x530.jpg",
+  "cab": [
+   "Name",
+   "Length",
+   "Quantity",
+   "Price"
+  ],
+  "tabela": [
+   [
+    "キビキビナ～ゴ2\"",
+    "2inch",
+    "10本入",
+    "¥550"
+   ]
+  ],
+  "descricaoJa": "三角柱ボディ形状 ",
+  "resumo": {
+   "pesoG": [],
+   "anzol": [],
+   "tamanho": [
+    "2inch"
+   ],
+   "pecas": [
+    "10本入"
+   ],
+   "material": [],
+   "precoMin": 550,
+   "precoMax": 550,
+   "variacoes": 1
+  }
+ },
+ {
+  "id": "deka-kibinago-4755",
+  "marca": "jackall",
+  "tipo": "worm",
+  "nome": "DEKAキビナ～ゴ2.5\"",
+  "nomeJa": "デカキビナ～ゴ2.5\"",
+  "categoria": [
+   "アジ",
+   "メバル",
+   "ライトゲーム"
+  ],
+  "slogan": "魚種問わずマルチに活躍するボディサイズ",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/deka-kibinago-4755/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/c055669dfb808c5f465f760495a1380c-800x553.png",
+  "cab": [
+   "Name",
+   "Length",
+   "Quantity",
+   "Price"
+  ],
+  "tabela": [
+   [
+    "DEKAキビナ～ゴ2.5\"",
+    "2.5inch",
+    "8本入",
+    "¥550"
+   ]
+  ],
+  "descricaoJa": "魚種問わずマルチに活躍するボディサイズ ",
+  "resumo": {
+   "pesoG": [],
+   "anzol": [],
+   "tamanho": [
+    "2.5inch"
+   ],
+   "pecas": [
+    "8本入"
+   ],
+   "material": [],
+   "precoMin": 550,
+   "precoMax": 550,
+   "variacoes": 1
+  }
+ },
+ {
+  "id": "lghead-type-swim",
+  "marca": "jackall",
+  "tipo": "jighead",
+  "nome": "LG HEAD Type SWIM",
+  "nomeJa": "LGヘッド タイプ SWIM",
+  "categoria": [
+   "アジ",
+   "メバル",
+   "フック・ジグヘッド・シンカー"
+  ],
+  "slogan": "素早いフォールとレンジキープ力で、ワンランク上のレンジ攻略。",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/lghead-type-swim/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2023/11/33818b6b6f3361728090673dabdcca9b.jpg",
+  "cab": [
+   "Name",
+   "Weight",
+   "Hook",
+   "Quantity",
+   "Price",
+   "JAN"
+  ],
+  "tabela": [
+   [
+    "LG HEAD Type SWIM",
+    "0.4g",
+    "#9",
+    "5",
+    "¥495",
+    "4525807264067"
+   ],
+   [
+    "LG HEAD Type SWIM",
+    "0.6g",
+    "#9",
+    "5",
+    "¥495",
+    "4525807264074"
+   ],
+   [
+    "LG HEAD Type SWIM",
+    "0.8g",
+    "#9",
+    "5",
+    "¥495",
+    "4525807264081"
+   ],
+   [
+    "LG HEAD Type SWIM",
+    "1.0g",
+    "#9",
+    "5",
+    "¥495",
+    "4525807264098"
+   ],
+   [
+    "LG HEAD Type SWIM",
+    "1.2g",
+    "#9",
+    "5",
+    "¥495",
+    "4525807264104"
+   ],
+   [
+    "LG HEAD Type SWIM",
+    "1.5g",
+    "#9",
+    "5",
+    "¥495",
+    "4525807264111"
+   ],
+   [
+    "LG HEAD Type SWIM",
+    "1.8g",
+    "#9",
+    "5",
+    "¥495",
+    "4525807264128"
+   ],
+   [
+    "LG HEAD Type SWIM",
+    "2.1g",
+    "#9",
+    "5",
+    "¥495",
+    "4525807264135"
+   ]
+  ],
+  "descricaoJa": "素早いフォールとレンジキープ力で、ワンランク上のレンジ攻略。 特徴的なヘッド形状とフック軸の延長線上にヘッドの重心を配置した設計により、レンジキープ力と素早いフォールを両立。より早く・安定して狙いのレンジに到達でき、より精密なレンジ攻略を可能とします。 強度と歪み耐性の高いオリジナル線材「プロスペックメタル」に、刺さり抜群の超低摩擦コート「PTFEアーマー」を施し、負荷を分散させやすいラウンドベンド形状で設計。素材の硬さ故の歪み難さは、効率よくフッキングパワーを鈎先に伝達します。また、全サイズとも線径0.57mmの#9フックを装備。レギュラーなサイズのフックで、地域や時期を問わず使い易いのが特徴です。 ライトゲームで狙える魚種すべてに対応。特にワームを吸いこんですぐに吐き出してしまうアジに対しても、吐き出す際に鈎先が口の中に残りやすいため、アタリがわかりやすくフッキング率が高いのが特徴です。",
+  "resumo": {
+   "pesoG": [
+    "0.4g",
+    "0.6g",
+    "0.8g",
+    "1.0g",
+    "1.2g",
+    "1.5g",
+    "1.8g",
+    "2.1g"
+   ],
+   "anzol": [
+    "#9"
+   ],
+   "tamanho": [],
+   "pecas": [
+    "5"
+   ],
+   "material": [],
+   "precoMin": 495,
+   "precoMax": 495,
+   "variacoes": 8
+  }
+ },
+ {
+  "id": "lghead-type-swim_thick-shaft",
+  "marca": "jackall",
+  "tipo": "jighead",
+  "nome": "LG HEAD Type SWIM 太軸",
+  "nomeJa": "LGヘッド タイプ SWIM 太軸",
+  "categoria": [
+   "アジ",
+   "メバル",
+   "フック・ジグヘッド・シンカー"
+  ],
+  "slogan": "バチコンに。ギガクラスのアジに。安心の太軸仕様。",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/lghead-type-swim_thick-shaft/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2025/08/26LG-HEAD-fat.jpg",
+  "cab": [
+   "Name",
+   "Weight",
+   "Hook",
+   "Quantity",
+   "Price",
+   "JAN"
+  ],
+  "tabela": [
+   [
+    "LG HEAD Type SWIM 太軸",
+    "0.2g",
+    "#6",
+    "5",
+    "¥550",
+    "4525807321524"
+   ],
+   [
+    "LG HEAD Type SWIM 太軸",
+    "0.4g",
+    "#6",
+    "5",
+    "¥550",
+    "4525807321487"
+   ],
+   [
+    "LG HEAD Type SWIM 太軸",
+    "0.6g",
+    "#6",
+    "5",
+    "¥550",
+    "4525807321494"
+   ],
+   [
+    "LG HEAD Type SWIM 太軸",
+    "0.8g",
+    "#6",
+    "5",
+    "¥550",
+    "4525807321500"
+   ],
+   [
+    "LG HEAD Type SWIM 太軸",
+    "1.0g",
+    "#6",
+    "5",
+    "¥550",
+    "4525807321517"
+   ]
+  ],
+  "descricaoJa": "バチコンに。ギガクラスのアジに。安心の太軸仕様。 線径0.68mmの太軸仕様・#6フックを採用。（オリジナルは線径0.57mm・#9フック）バチコンに。ギガクラスのアジに。不意の大物にも安心の「太軸」仕様です。 バチコンでの使用や、口が硬いメガクラス～ギガクラスのアジ・尺メバル狙いに特化し、針先を貫通力重視のストレート形状で設計。フッキングと針先の向きが同じであるためフッキングパワーのロスが少なく、フトコロまで貫通しやすいため伸ばされにくく、大物狙いに適しています。 特徴的なヘッド形状とフック軸の延長線上にヘッドの重心を配置した設計により、レンジキープ力と素早いフォールを両立。より早く・安定して狙いのレンジに到達でき、より精密なレンジ攻略を可能とします。",
+  "resumo": {
+   "pesoG": [
+    "0.2g",
+    "0.4g",
+    "0.6g",
+    "0.8g",
+    "1.0g"
+   ],
+   "anzol": [
+    "#6"
+   ],
+   "tamanho": [],
+   "pecas": [
+    "5"
+   ],
+   "material": [],
+   "precoMin": 550,
+   "precoMax": 550,
+   "variacoes": 5
+  }
+ },
+ {
+  "id": "lghead-type-dart",
+  "marca": "jackall",
+  "tipo": "jighead",
+  "nome": "LG HEAD Type DART",
+  "nomeJa": "LG ヘッド タイプ DART",
+  "categoria": [
+   "アジ",
+   "メバル",
+   "フック・ジグヘッド・シンカー"
+  ],
+  "slogan": "リアクションバイトを誘発するハイスタンダード・ダートジグヘッド",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/lghead-type-dart/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2023/09/35093e1e607d2d7abedc8ff21317adf8.jpg",
+  "cab": [
+   "Name",
+   "Weight",
+   "Hook",
+   "Quantity",
+   "Price",
+   "JAN"
+  ],
+  "tabela": [
+   [
+    "LG HEAD Type DART",
+    "0.8g",
+    "#9",
+    "5",
+    "¥550",
+    "4525807264142"
+   ],
+   [
+    "LG HEAD Type DART",
+    "1.0g",
+    "#9",
+    "5",
+    "¥550",
+    "4525807264159"
+   ],
+   [
+    "LG HEAD Type DART",
+    "1.2g",
+    "#9",
+    "5",
+    "¥550",
+    "4525807264166"
+   ],
+   [
+    "LG HEAD Type DART",
+    "1.5g",
+    "#9",
+    "5",
+    "¥550",
+    "4525807264173"
+   ],
+   [
+    "LG HEAD Type DART",
+    "1.8g",
+    "#9",
+    "5",
+    "¥550",
+    "4525807264180"
+   ],
+   [
+    "LG HEAD Type DART",
+    "2.1g",
+    "#9",
+    "5",
+    "¥550",
+    "4525807264197"
+   ],
+   [
+    "LG HEAD Type DART",
+    "2.5g",
+    "#9",
+    "5",
+    "¥550",
+    "4525807264203"
+   ]
+  ],
+  "descricaoJa": "リアクションバイトを誘発するハイスタンダード・ダートジグヘッド ヘッドデザインとアイポジションの微調整を繰り返し、ロッドアクションに対するレスポンスを高め、鋭くも安定した綺麗なダートを出しやすいよう設計しました。デイゲームに多い、魚がいまいち捕食モードに入っていない状況でも、リアクションでバイトを誘発させることが可能です。 強度と歪み耐性の高いオリジナル線材「プロスペックメタル」に、刺さり抜群の超低摩擦コート「PTFEアーマー」を施し、負荷を分散させやすいラウンドベンド形状で設計。また、素材の硬さ故の歪み難さは、効率よくフッキングパワーを鈎先に伝達します。全サイズ共通で線径0.57mmの#9フックを装備。レギュラーなサイズのフックで、地域や時期を問わず使い易いのが特徴です。 ライトゲームで狙える魚種すべてに対応。特にワームを吸いこんですぐに吐き出してしまうアジに対しても、吐き出す際に鈎先が口の中に残りやすいため、アタリがわかりやすくフッキング率が高いのが特徴です。",
+  "resumo": {
+   "pesoG": [
+    "0.8g",
+    "1.0g",
+    "1.2g",
+    "1.5g",
+    "1.8g",
+    "2.1g",
+    "2.5g"
+   ],
+   "anzol": [
+    "#9"
+   ],
+   "tamanho": [],
+   "pecas": [
+    "5"
+   ],
+   "material": [],
+   "precoMin": 550,
+   "precoMax": 550,
+   "variacoes": 7
+  }
+ },
+ {
+  "id": "lghead-type-tg",
+  "marca": "jackall",
+  "tipo": "jighead",
+  "nome": "LG HEAD Type TG",
+  "nomeJa": "LGヘッド タイプ TG",
+  "categoria": [
+   "アジ",
+   "メバル",
+   "フック・ジグヘッド・シンカー"
+  ],
+  "slogan": "TG素材×安定したフォールで究極のレンジ攻略を。",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/lghead-type-tg/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2023/09/dc7e1f27b9136f632c7010008dbea40f.jpg",
+  "cab": [
+   "Name",
+   "Weight",
+   "Hook",
+   "Quantity",
+   "Price",
+   "JAN"
+  ],
+  "tabela": [
+   [
+    "LG HEAD Type TG",
+    "0.8g",
+    "#6",
+    "3",
+    "¥561",
+    "4525807265187"
+   ],
+   [
+    "LG HEAD Type TG",
+    "1.0g",
+    "#6",
+    "3",
+    "¥594",
+    "4525807265194"
+   ],
+   [
+    "LG HEAD Type TG",
+    "1.5g",
+    "#6",
+    "3",
+    "¥660",
+    "4525807265200"
+   ],
+   [
+    "LG HEAD Type TG",
+    "2.0g",
+    "#6",
+    "3",
+    "¥726",
+    "4525807265217"
+   ],
+   [
+    "LG HEAD Type TG",
+    "2.5g",
+    "#6",
+    "3",
+    "¥792",
+    "4525807265224"
+   ],
+   [
+    "LG HEAD Type TG",
+    "3.0g",
+    "#6",
+    "3",
+    "¥858",
+    "4525807265231"
+   ],
+   [
+    "LG HEAD Type TG",
+    "3.5g",
+    "#6",
+    "2",
+    "¥737",
+    "4525807265248"
+   ],
+   [
+    "LG HEAD Type TG",
+    "4.0g",
+    "#6",
+    "2",
+    "¥792",
+    "4525807265255"
+   ],
+   [
+    "LG HEAD Type TG",
+    "5.0g",
+    "#6",
+    "2",
+    "¥902",
+    "4525807265262"
+   ]
+  ],
+  "descricaoJa": "TG素材×安定したフォールで究極のレンジ攻略を。 ヘッドに高比重素材タングステンを採用。鉛に比べ体積を大幅に減らすことが出来るため、水の抵抗・空気抵抗を軽減します。素早いフォールに加え、飛距離やボトム感知能力の向上に貢献します。 特徴的なヘッド形状と重心設計により、レンジキープ力と素早いフォールを両立。より早く・安定して狙いのレンジに到達でき、より精密なレンジ攻略を可能とします。また、0.8ｇ～5.0ｇまでの9ウェイトをラインナップ。感度を活かした繊細な釣りから、高比重による沈めやすさを活かした激流・強風の中や深場での釣りまで幅広く対応します。 全サイズとも線径0.64mmの#6フックを標準装備しており、尺アジ・ギガアジ狙いに特化させた仕様です。また、強度と歪み耐性の高い「プロスペックメタル」、刺さり抜群の超低摩擦コート「PTFEアーマー」を採用。さらに、負荷をうまく分散させるラウンドベンド形状で、高い強度を発揮し、素材の硬さ故の歪み難さは、効率よくフッキングパワーを鈎先に伝達します。",
+  "resumo": {
+   "pesoG": [
+    "0.8g",
+    "1.0g",
+    "1.5g",
+    "2.0g",
+    "2.5g",
+    "3.0g",
+    "3.5g",
+    "4.0g",
+    "5.0g"
+   ],
+   "anzol": [
+    "#6"
+   ],
+   "tamanho": [],
+   "pecas": [
+    "2",
+    "3"
+   ],
+   "material": [],
+   "precoMin": 561,
+   "precoMax": 902,
+   "variacoes": 9
+  }
+ },
+ {
+  "id": "tideringhead",
+  "marca": "jackall",
+  "tipo": "jighead",
+  "nome": "TIDE RING HEAD",
+  "nomeJa": "タイドリングヘッド",
+  "categoria": [
+   "アジ",
+   "メバル",
+   "フック・ジグヘッド・シンカー"
+  ],
+  "slogan": "亜鉛素材",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/tideringhead/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2012/12/a2bf00354e611277aabfe4292b4db04a-1200x786.jpg",
+  "cab": [
+   "Name",
+   "Weight",
+   "Quantity",
+   "Price",
+   "JAN"
+  ],
+  "tabela": [
+   [
+    "TIDE RING HEAD",
+    "0.4g",
+    "5",
+    "¥440",
+    "4525807207514"
+   ],
+   [
+    "TIDE RING HEAD",
+    "0.6g",
+    "5",
+    "¥440",
+    "4525807207521"
+   ],
+   [
+    "TIDE RING HEAD",
+    "0.8g",
+    "5",
+    "¥440",
+    "4525807207538"
+   ],
+   [
+    "TIDE RING HEAD",
+    "1.0g",
+    "5",
+    "¥440",
+    "4525807207545"
+   ],
+   [
+    "TIDE RING HEAD",
+    "1.2g",
+    "5",
+    "¥440",
+    "4525807207552"
+   ],
+   [
+    "TIDE RING HEAD",
+    "1.5g",
+    "5",
+    "¥440",
+    "4525807207569"
+   ],
+   [
+    "TIDE RING HEAD",
+    "1.8g",
+    "5",
+    "¥440",
+    "4525807207576"
+   ],
+   [
+    "TIDE RING HEAD",
+    "2.1g",
+    "5",
+    "¥440",
+    "4525807207583"
+   ],
+   [
+    "TIDE RING HEAD（徳用パック）",
+    "0.4g",
+    "15",
+    "¥1,133",
+    "4525807207590"
+   ],
+   [
+    "TIDE RING HEAD（徳用パック）",
+    "0.6g",
+    "15",
+    "¥1,133",
+    "4525807207606"
+   ],
+   [
+    "TIDE RING HEAD（徳用パック）",
+    "0.8g",
+    "15",
+    "¥1,133",
+    "4525807207613"
+   ],
+   [
+    "TIDE RING HEAD（徳用パック）",
+    "1.0g",
+    "15",
+    "¥1,133",
+    "4525807207620"
+   ],
+   [
+    "TIDE RING HEAD（徳用パック）",
+    "1.2g",
+    "15",
+    "¥1,133",
+    "4525807207637"
+   ],
+   [
+    "TIDE RING HEAD（徳用パック）",
+    "1.5g",
+    "15",
+    "¥1,133",
+    "4525807207644"
+   ],
+   [
+    "TIDE RING HEAD（徳用パック）",
+    "1.8g",
+    "15",
+    "¥1,133",
+    "4525807207651"
+   ],
+   [
+    "TIDE RING HEAD（徳用パック）",
+    "2.1g",
+    "15",
+    "¥1,133",
+    "4525807207668"
+   ]
+  ],
+  "descricaoJa": "亜鉛素材 ",
+  "resumo": {
+   "pesoG": [
+    "0.4g",
+    "0.6g",
+    "0.8g",
+    "1.0g",
+    "1.2g",
+    "1.5g",
+    "1.8g",
+    "2.1g"
+   ],
+   "anzol": [],
+   "tamanho": [],
+   "pecas": [
+    "5",
+    "15"
+   ],
+   "material": [],
+   "precoMin": 440,
+   "precoMax": 1133,
+   "variacoes": 16
+  }
+ },
+ {
+  "id": "ajimamemicro_jh",
+  "marca": "jackall",
+  "tipo": "jighead",
+  "nome": "AJIMAMEMICRO JIGHEAD",
+  "nomeJa": "アジマメマイクロジグヘッド",
+  "categoria": [
+   "アジ",
+   "メバル",
+   "フック・ジグヘッド・シンカー"
+  ],
+  "slogan": "低比重亜鉛素材と水を受けやすい形状",
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/ajimamemicro_jh/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/11/a9ab9f4397c18762e715ebef7d6d18ca.jpg",
+  "cab": [
+   "Name",
+   "Weight",
+   "Quantity",
+   "Price",
+   "JAN"
+  ],
+  "tabela": [
+   [
+    "AJIMAMEMICRO JIGHEAD",
+    "0.2g",
+    "5",
+    "¥440",
+    "4525807191738"
+   ],
+   [
+    "AJIMAMEMICRO JIGHEAD",
+    "0.4g",
+    "5",
+    "¥440",
+    "4525807191653"
+   ],
+   [
+    "AJIMAMEMICRO JIGHEAD",
+    "0.6g",
+    "5",
+    "¥440",
+    "4525807191660"
+   ],
+   [
+    "AJIMAMEMICRO JIGHEAD",
+    "0.8g",
+    "5",
+    "¥440",
+    "4525807191677"
+   ],
+   [
+    "AJIMAMEMICRO JIGHEAD",
+    "1.0g",
+    "5",
+    "¥440",
+    "4525807191684"
+   ],
+   [
+    "AJIMAMEMICRO JIGHEAD（徳用パック）",
+    "0.2g",
+    "15",
+    "¥1,133",
+    "4525807191745"
+   ],
+   [
+    "AJIMAMEMICRO JIGHEAD（徳用パック）",
+    "0.4g",
+    "15",
+    "¥1,133",
+    "4525807191691"
+   ],
+   [
+    "AJIMAMEMICRO JIGHEAD（徳用パック）",
+    "0.6g",
+    "15",
+    "¥1,133",
+    "4525807191707"
+   ],
+   [
+    "AJIMAMEMICRO JIGHEAD（徳用パック）",
+    "0.8g",
+    "15",
+    "¥1,133",
+    "4525807191714"
+   ],
+   [
+    "AJIMAMEMICRO JIGHEAD（徳用パック）",
+    "1.0g",
+    "15",
+    "¥1,133",
+    "4525807191721"
+   ]
+  ],
+  "descricaoJa": "低比重亜鉛素材と水を受けやすい形状 ",
+  "resumo": {
+   "pesoG": [
+    "0.2g",
+    "0.4g",
+    "0.6g",
+    "0.8g",
+    "1.0g"
+   ],
+   "anzol": [],
+   "tamanho": [],
+   "pecas": [
+    "5",
+    "15"
+   ],
+   "material": [],
+   "precoMin": 440,
+   "precoMax": 1133,
+   "variacoes": 10
+  }
+ }
+]
