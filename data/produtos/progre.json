@@ -1,0 +1,357 @@
+[
+ {
+  "id": "aji-milk-squid15",
+  "marca": "progre",
+  "tipo": "worm",
+  "nome": "Aji Milk Squid 15",
+  "nomeJa": "アジミルク スクイッド",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://progre.ltd/ajimilk/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2026/09/squid.jpg",
+  "descricaoJa": "ベビーイカパターン。口に入りやすい形で、深いリブ。小〜中アジ、20cm前後のメバル、カマスにも対応。",
+  "resumo": {
+   "tamanho": [
+    "1.5 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "15"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "aji-milk-microbait17",
+  "marca": "progre",
+  "tipo": "worm",
+  "nome": "Aji Milk Microbait 17",
+  "nomeJa": "アジミルク マイクロベイト",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://progre.ltd/ajimilk/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2026/09/micro.jpg",
+  "descricaoJa": "マイクロベイトパターン。幼生期の魚、ヨコエビ、アミなどを意識。小型のアジやマイクロベイトに偏った中アジに有効。",
+  "resumo": {
+   "tamanho": [
+    "1.7 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "12"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "aji-milk-streamer20",
+  "marca": "progre",
+  "tipo": "worm",
+  "nome": "Aji Milk Streamer 20",
+  "nomeJa": "アジミルク ストリーマー",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://progre.ltd/ajimilk/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2026/09/streamer.jpg",
+  "descricaoJa": "スモールベイトパターン。小〜中アジ対応の稚魚仕様で、リグを選ばないオールラウンドモデル。",
+  "resumo": {
+   "tamanho": [
+    "2 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "15"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "aji-milk-bachi25",
+  "marca": "progre",
+  "tipo": "worm",
+  "nome": "Aji Milk Bachi 25",
+  "nomeJa": "アジミルク バチ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://progre.ltd/ajimilk/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2026/09/bachi.jpg",
+  "descricaoJa": "ゴカイパターン。スリム＆ロングボディで、全シリーズで沈下速度が最速。ダートタイプのジグヘッド、キャロ、バチコンにも最適。",
+  "resumo": {
+   "tamanho": [
+    "2.5 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "15"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "aji-milk-shirasu30",
+  "marca": "progre",
+  "tipo": "worm",
+  "nome": "Aji Milk Shirasu 30",
+  "nomeJa": "アジミルク シラス",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://progre.ltd/ajimilk/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2026/09/shirasu.jpg",
+  "descricaoJa": "シラスパターン。中〜大アジやメバルが狙えるハイアピールモデル。バチコンに完全対応。",
+  "resumo": {
+   "tamanho": [
+    "3 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "12"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "mega-milk-krill",
+  "marca": "progre",
+  "tipo": "worm",
+  "nome": "Mega Milk Krill",
+  "nomeJa": "メガミルク クリル",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://progre.ltd/megamilk/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2023/09/kuril.png",
+  "descricaoJa": "ボディ下にレッグを持ち、下方向からエサを狙うメバルを誘うモデル。",
+  "resumo": {
+   "tamanho": [
+    "1.7 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "12"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "mega-milk-jaco",
+  "marca": "progre",
+  "tipo": "worm",
+  "nome": "Mega Milk Jaco",
+  "nomeJa": "メガミルク ジャコ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://progre.ltd/megamilk/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2023/09/jaco.png",
+  "descricaoJa": "ライブベイトのような滑らかなスイミングで、20cmを超えるアジにアピール。",
+  "resumo": {
+   "tamanho": [
+    "2 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "12"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "mega-milk-noodle",
+  "marca": "progre",
+  "tipo": "worm",
+  "nome": "Mega Milk Noodle",
+  "nomeJa": "メガミルク ヌードル",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://progre.ltd/megamilk/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2023/09/noodle.png",
+  "descricaoJa": "ボトムに潜むターゲットに有効な、ベイトの動きをリアルに再現。ロックフィッシュ向け。",
+  "resumo": {
+   "tamanho": [
+    "3 in"
+   ],
+   "pesoG": [],
+   "anzol": [],
+   "pecas": [
+    "12"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "bb-micro-search",
+  "marca": "progre",
+  "tipo": "jighead",
+  "nome": "Bug-Bullet Micro Search",
+  "nomeJa": "バグバレット マイクロサーチ",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://progre.ltd/bb-micro-search/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2024/01/2401197.png",
+  "descricaoJa": "小アジゲーム専用。バグバレットサーチをダウンサイズした仕様で、15cm前後のアジのフッキング率を向上。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.5",
+    "0.8",
+    "1.0",
+    "1.2",
+    "1.5"
+   ],
+   "anzol": [
+    "#10"
+   ],
+   "pecas": "5",
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "bb-search-r",
+  "marca": "progre",
+  "tipo": "jighead",
+  "nome": "Bug-Bullet Search Regular",
+  "nomeJa": "バグバレット サーチ レギュラー",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://progre.ltd/bb-search/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2024/07/1.png",
+  "descricaoJa": "コンセプトは「リサーチ＆シグナル」。癖のないラウンド型ヘッドで、20cm前後の中アジを狙う。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.2",
+    "1.5",
+    "1.8"
+   ],
+   "anzol": [
+    "#6"
+   ],
+   "pecas": "5",
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "bb-search-l",
+  "marca": "progre",
+  "tipo": "jighead",
+  "nome": "Bug-Bullet Search Large",
+  "nomeJa": "バグバレット サーチ ラージ",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://progre.ltd/bb-search-l/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2025/04/250127_search-L-_top.jpg",
+  "descricaoJa": "バチコン大アジ用。ジグ単の大アジにも対応する、ラージアイ・ロングシャンクの強いジグヘッド。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.3",
+    "0.4",
+    "0.6",
+    "1.5",
+    "2.0",
+    "2.5",
+    "3.0",
+    "4.0"
+   ],
+   "anzol": [
+    "#2"
+   ],
+   "pecas": "4",
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "bb-inazuma-dart",
+  "marca": "progre",
+  "tipo": "jighead",
+  "nome": "Bug-Bullet Inazuma Dart",
+  "nomeJa": "バグバレット いなづまダート",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://progre.ltd/bb-dart/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2024/01/DT-package.png",
+  "descricaoJa": "画期的なダート＆スライドアクションで食わせるアジ・メバル用ジグヘッド。左右に張り出した大型ウイング。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1.0",
+    "1.5"
+   ],
+   "anzol": [
+    "#8"
+   ],
+   "pecas": "5",
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "bb-sureajie",
+  "marca": "progre",
+  "tipo": "jighead",
+  "nome": "Bug-Bullet Sureajie",
+  "nomeJa": "バグバレット スレアジー",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://progre.ltd/bb-sureajie/",
+  "fotoOrigem": "https://progre.ltd/progre_wp/wp-content/uploads/2022/10/221004_package.jpg",
+  "descricaoJa": "食い気のないアジを引っ張り出す、スモールジグヘッド。日中やハイプレッシャーエリア、厳寒期に。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.5",
+    "0.8",
+    "1.0",
+    "1.2",
+    "1.5",
+    "1.8"
+   ],
+   "anzol": [
+    "#10"
+   ],
+   "pecas": "5",
+   "precoMin": null,
+   "precoMax": null
+  }
+ }
+]
