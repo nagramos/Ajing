@@ -139,6 +139,16 @@ def trintaquatro():
         out.append(dict(chave='34-thirty-four/'+i, id='q_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo=alvo, alvoJa=alvoJa, preco=pr, spec=spec, pt=None,
                         ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/q_{i}.webp", marcaNome='34', busca='34 サーティフォー '+p['nomeJa']))
     return out
+def dreemup():
+    out=[]
+    for p in json.load(open('data/produtos/dreemup.json')):
+        r=p['resumo']; i=p['id']; spec=[]
+        if r['tamanho']: spec.append(('Tamanho', ' / '.join(x.replace(' in',' pol.') for x in r['tamanho'])))
+        if r['pesoG']: spec.append(('Pesos', f"{r['pesoG'][0]} a {r['pesoG'][-1]} g"))
+        shutil.copy(f"fotos/dreemup/{i}.webp", f"prototipo/img/d_{i}.webp")
+        out.append(dict(chave='dreemup/'+i, id='d_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo='Aji e Mebaru', alvoJa='アジ・メバル', preco='preço não informado', spec=spec, pt=None,
+                        ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/d_{i}.webp", marcaNome='Dreem-Up', busca='ドリームアップ '+p['nomeJa']))
+    return out
 itens = []
 for o in d:
     b = o['nomeCompleto']
@@ -156,7 +166,7 @@ for o in d:
         preco=o['preco'], spec=spec, pt=PT.get(o['id']), ja=o['descricaoJa'].replace('\n',' ')[:260], url=o['url'],
         foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks', chave='duo-tetraworks/'+str(o['id']), marcaNome='DUO · TETRA WORKS', busca='デュオ テトラワークス '+ja.replace('テトラワークス ','')))
 json.dump(itens, open('data/produtos/duo-tetraworks.json','w'), ensure_ascii=False, indent=1)
-itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro()
+itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro() + dreemup()
 TR=json.load(open('data/traducoes.json'))
 for it in itens:
     k=it.get('chave')
