@@ -48,7 +48,7 @@ dialog{border:0;border-radius:var(--r-lg);padding:0;width:min(920px,calc(100% - 
 dialog::backdrop{background:rgba(15,31,61,.6)}
 .ficha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 .ficha .f1{background:#fff;padding:var(--e4);display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--line)}
-.ficha .f1 img{width:100%;height:auto;aspect-ratio:924/470;object-fit:contain}
+.ficha .f1 img{width:100%;height:auto;max-height:320px;object-fit:contain}
 .leg{font-size:12px;color:var(--muted);margin-top:var(--e2)}.leg b{color:var(--ink)}
 .ficha .f2{padding:var(--e5);display:grid;gap:var(--e4);align-content:start;min-width:0}
 .ficha h2{margin:0;font-size:24px;line-height:1.2}.ficha h2 .jp{display:block;font-size:13px;color:var(--muted);font-weight:400}
@@ -69,14 +69,15 @@ dl.spec{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-s
 <div class="aviso">Prévia de layout — dados reais da DUO (TETRA WORKS), ainda sem revisão. Nada disto está publicado.</div>
 <header class="topo"><div class="wrap"><a class="logo" href="#">Ajing<b>.</b></a><nav><a href="#">Vermes</a><a href="#">Jigheads</a><a href="#">Para que serve</a><a href="#">Jigpedia</a></nav></div></header>
 <section class="page-head"><div class="wrap">
-<p class="crumbs"><a href="#">Ajing</a> › <a href="#">Marcas</a> › DUO</p>
-<h1>DUO · TETRA WORKS <span class="jp">デュオ テトラワークス</span></h1>
-<p>Linha de light game da DUO para aji e mebaru: worms (iscas de silicone) e jigheads. Cada ficha mostra para que serve, medidas e onde ver no fabricante e achar à venda no Japão.</p>
-<div class="marca-cx"><span id="n-total"></span><span>Fonte: duo-inc.co.jp</span><span>Fotos oficiais, cor principal</span></div>
+<p class="crumbs"><a href="#">Ajing</a> › Marcas-piloto</p>
+<h1>Light game <span class="jp">ライトゲーム</span></h1>
+<p>Worms e jigheads de light game para aji e mebaru. Marcas-piloto: DUO TETRA WORKS e DAIWA 月下美人. worms (iscas de silicone) e jigheads. Cada ficha mostra para que serve, medidas e onde ver no fabricante e achar à venda no Japão.</p>
+<div class="marca-cx"><span id="n-total"></span><span>Fontes: duo-inc.co.jp, daiwa.com</span><span>Fotos oficiais, cor principal</span></div>
 </div></section>
 <main class="wrap">
 <form class="filtros" onsubmit="return false" aria-label="Filtros">
 <div class="lin"><span class="rot">Tipo</span><button type="button" class="chip" data-f="tipo" data-v="" aria-pressed="true">Todos</button><button type="button" class="chip" data-f="tipo" data-v="worm" aria-pressed="false">Worms</button><button type="button" class="chip" data-f="tipo" data-v="jighead" aria-pressed="false">Jigheads</button></div>
+<div class="lin" id="f-marca"><span class="rot">Marca</span></div>
 <div class="lin" id="f-alvo"><span class="rot">Para qual peixe</span></div>
 <div class="lin"><input class="input" id="busca" type="search" placeholder="Buscar pelo nome (Chop, Burny, テトラワークス…)" aria-label="Buscar"></div>
 </form>
@@ -87,21 +88,23 @@ dl.spec{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-s
 <dialog id="dlg" aria-label="Ficha do produto"><button class="fechar" aria-label="Fechar" id="x">×</button><div id="ficha"></div></dialog>
 <script>
 const D=/*DADOS*/[];
-const q=s=>document.querySelector(s);let F={tipo:'',alvo:'',busca:''};
+const q=s=>document.querySelector(s);let F={tipo:'',alvo:'',marca:'',busca:''};
 const alvos=[...new Set(D.map(p=>p.alvo))];
 q('#f-alvo').insertAdjacentHTML('beforeend',['',...alvos].map(a=>`<button type="button" class="chip" data-f="alvo" data-v="${a}" aria-pressed="${a===''}">${a||'Todos'}</button>`).join(''));
+const marcas=[...new Set(D.map(p=>p.marcaNome))];
+q('#f-marca').insertAdjacentHTML('beforeend',['',...marcas].map(a=>`<button type="button" class="chip" data-f="marca" data-v="${a}" aria-pressed="${a===''}">${a||'Todas'}</button>`).join(''));
 q('#n-total').textContent=D.length+' produtos nesta prévia';
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function lista(){const b=F.busca.toLowerCase();const r=D.filter(p=>(!F.tipo||p.tipo===F.tipo)&&(!F.alvo||p.alvo===F.alvo)&&(!b||(p.nome+p.nomeJa).toLowerCase().includes(b)));
+function lista(){const b=F.busca.toLowerCase();const r=D.filter(p=>(!F.tipo||p.tipo===F.tipo)&&(!F.alvo||p.alvo===F.alvo)&&(!F.marca||p.marcaNome===F.marca)&&(!b||(p.nome+p.nomeJa).toLowerCase().includes(b)));
 q('#contagem').textContent=r.length+(r.length===1?' produto':' produtos');
-q('#grade').innerHTML=r.length?r.map(p=>`<button class="card" data-id="${p.id}"><span class="foto"><img src="${p.foto}" alt="DUO TETRA WORKS ${esc(p.nome)}" loading="lazy"></span><span class="corpo"><span class="mk">DUO · TETRA WORKS</span><h3>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h3><span class="tags"><span class="tag tipo">${p.tipo==='worm'?'Worm':'Jighead'}</span><span class="tag alvo">${esc(p.alvo)}</span></span><span class="w">${esc((p.spec.find(s=>['Comprimento','Peso','Tamanhos'].includes(s[0]))||[0,''])[1])}${p.preco?' · '+esc(p.preco)+' (c/ imposto)':''}</span></span></button>`).join(''):'<div class="vazio-box">Nenhum produto com esses filtros.</div>';}
+q('#grade').innerHTML=r.length?r.map(p=>`<button class="card" data-id="${p.id}"><span class="foto"><img src="${p.foto}" alt="${esc(p.marcaNome)} ${esc(p.nome)}" loading="lazy"></span><span class="corpo"><span class="mk">${esc(p.marcaNome)}</span><h3>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h3><span class="tags"><span class="tag tipo">${p.tipo==='worm'?'Worm':'Jighead'}</span><span class="tag alvo">${esc(p.alvo)}</span></span><span class="w">${[(p.spec.find(s=>['Comprimento','Tamanho','Pesos','Peso','Tamanhos'].includes(s[0]))||[0,''])[1],p.preco?esc(p.preco)+' (c/ imposto)':''].filter(Boolean).join(' · ')}</span></span></button>`).join(''):'<div class="vazio-box">Nenhum produto com esses filtros.</div>';}
 document.addEventListener('click',e=>{const c=e.target.closest('.chip');if(c){F[c.dataset.f]=c.dataset.v;document.querySelectorAll(`.chip[data-f="${c.dataset.f}"]`).forEach(x=>x.setAttribute('aria-pressed',x===c));lista();return}
 const k=e.target.closest('.card');if(k)abrir(D.find(p=>p.id==k.dataset.id));});
 q('#busca').addEventListener('input',e=>{F.busca=e.target.value;lista()});
-function abrir(p){const jp=encodeURIComponent('デュオ テトラワークス '+p.nomeJa.replace(/^テトラワークス\s*/,''));
+function abrir(p){const jp=encodeURIComponent(p.busca);
 const lojas=[['Rakuten','https://search.rakuten.co.jp/search/mall/'+jp+'/'],['Amazon JP','https://www.amazon.co.jp/s?k='+jp],['Yahoo! Shopping','https://shopping.yahoo.co.jp/search?p='+jp],['YouTube','https://www.youtube.com/results?search_query='+jp]];
-q('#ficha').innerHTML=`<div class="ficha"><div class="f1"><img src="${p.foto}" alt="DUO TETRA WORKS ${esc(p.nome)}"><div class="leg"><b>DUO</b> · ${esc(p.nome)} · foto oficial do fabricante, cor principal</div></div>
-<div class="f2"><div><p class="mk" style="margin:0">DUO · TETRA WORKS · ${p.tipo==='worm'?'Worm':'Jighead'}</p><h2>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h2></div>
+q('#ficha').innerHTML=`<div class="ficha"><div class="f1"><img src="${p.foto}" alt="${esc(p.marcaNome)} ${esc(p.nome)}"><div class="leg"><b>${esc(p.marcaNome)}</b> · ${esc(p.nome)} · foto oficial do fabricante${p.tipo==='jighead'?' (embalagem)':', cor principal'}</div></div>
+<div class="f2"><div><p class="mk" style="margin:0">${esc(p.marcaNome)} · ${p.tipo==='worm'?'Worm':'Jighead'}</p><h2>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h2></div>
 <div class="serve"><small>Para que serve</small><strong>${esc(p.alvo)}</strong><em>Segundo o fabricante (categoria 「${esc(p.alvoJa)}」)</em></div>
 <dl class="spec">${p.spec.map(s=>`<dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd>`).join('')}${p.preco?`<dt>Preço de lista</dt><dd>${esc(p.preco)} (c/ imposto, no Japão)</dd>`:''}</dl>
 <div class="txt">${p.pt?`<p>${esc(p.pt)}</p><p class="fonte">Resumo do texto do fabricante, tradução livre.</p>`:`<p class="fonte">Resumo em português ainda não feito.</p>`}<p class="orig lang-ja" lang="ja">${esc(p.ja)}…</p></div>

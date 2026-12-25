@@ -14,6 +14,28 @@ ALVO = {'アジ・メバル': 'Aji e Mebaru', '根魚': 'Peixes de fundo rochoso
 ALVO_JA = {'アジ・メバル': 'アジ・メバル', '根魚': '根魚', 'クロダイ': 'クロダイ'}
 A='https://duo-assets.s3.ap-northeast-1.amazonaws.com/'
 ORIGEM={13:'img/2022/08/TW_chop_main-2.jpg',14:'img/2022/08/TW_burny_main-1.jpg',15:'products/main_images/1722218503/TW_pipin.jpg',16:'products/main_images/1722217124/TW_Deliy_main.jpg',17:'img/2019/01/TW_MOVVY_main.jpg',18:'img/2019/01/grapper_S505.jpg',19:'img/2022/08/TW_UBER_main.jpg',20:'img/2022/10/TW_BOKEBOKE_main_2.jpg',161:'products/main_images/1723771824/TW_Jam_main.jpg',162:'products/main_images/1724824400/TW_FUSE_main.jpg',21:'img/2018/10/TW_sniphead-3.jpg',22:'img/2022/09/TW_Peashead_main-1.jpg',166:'products/main_images/1731132098/TW_snipheadTG_main.jpg'}
+import os, shutil
+def daiwa():
+    out=[]
+    for p in json.load(open('data/produtos/daiwa-gekkabijin.json')):
+        r=p['resumo']; spec=[]
+        if r['tamanhoInch']: spec.append(('Tamanho', ' / '.join(r['tamanhoInch'])+' pol.'))
+        if r['tamanhoMm']: spec.append(('Comprimento', ' / '.join(r['tamanhoMm'])+' mm'))
+        if r['pesoG']: spec.append(('Pesos', ', '.join(x.split('（')[0] for x in r['pesoG'])+' g'))
+        if r['anzol']: spec.append(('Anzol', ', '.join(r['anzol'])))
+        if r['material']: spec.append(('Material', ', '.join(r['material'])))
+        if r['pecas']: spec.append(('Na embalagem', ', '.join(r['pecas'])+' unid.'))
+        if p['tipo']=='worm' and r['variacoes']: spec.append(('Variações', f"{r['variacoes']} (cores e tamanhos)"))
+        pr=f"¥{r['precoMin']:,}" + (f"–¥{r['precoMax']:,}" if r['precoMax']!=r['precoMin'] else '') if r['precoMin'] else ''
+        cat=p['categoria']
+        alvo='Mebaru e Aji' if p['tipo']=='worm' and 'メバル' in ' '.join(cat) else 'Light game de água salgada'
+        alvoJa=next((c for c in cat if 'メバル' in c), 'ライトソルト専用')
+        nome=' '.join(w if w.isdigit() else (w if len(w)<=3 and w.isalpha() and w in ('TG','SS','MID','FAT','SW','X') else w.capitalize()) for w in p['nomeEn'].split())
+        os.makedirs('prototipo/img',exist_ok=True)
+        shutil.copy(f"fotos/daiwa-gekkabijin/{p['id']}.webp", f"prototipo/img/d_{p['id']}.webp")
+        out.append(dict(id='d_'+p['id'], nome=nome, nomeJa=p['nome'], tipo=p['tipo'], alvo=alvo, alvoJa=alvoJa, preco=pr, spec=spec, pt=None,
+                        ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/d_{p['id']}.webp", marcaNome='DAIWA · 月下美人 GEKKABIJIN', busca='ダイワ '+p['nome']))
+    return out
 itens = []
 for o in d:
     b = o['nomeCompleto']
@@ -29,8 +51,9 @@ for o in d:
     if o['coresN']: spec.append(('Cores', f"{o['coresN']} no catálogo"))
     itens.append(dict(id=o['id'], nome=o['nome'], nomeJa=ja, tipo=tipo, alvo=ALVO.get(alvo, alvo), alvoJa=alvo,
         preco=o['preco'], spec=spec, pt=PT.get(o['id']), ja=o['descricaoJa'].replace('\n',' ')[:260], url=o['url'],
-        foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks'))
+        foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks', marcaNome='DUO · TETRA WORKS', busca='デュオ テトラワークス '+ja.replace('テトラワークス ','')))
 json.dump(itens, open('data/produtos/duo-tetraworks.json','w'), ensure_ascii=False, indent=1)
+itens += daiwa()
 dados = json.dumps(itens, ensure_ascii=False)
 html = open('ferramentas/modelo-prototipo.html', encoding='utf8').read().replace('/*DADOS*/[]', dados)
 open('prototipo/index.html','w', encoding='utf8').write(html)
