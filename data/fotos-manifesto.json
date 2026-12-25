@@ -4509,5 +4509,70 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/owner/mame-aji-dangan.webp"
+ },
+ "odz-dohitomi/range-cross-head": {
+  "produto": "odz Range Cross Head (ZH-38)",
+  "origem": "https://dohitomi.com/wp-content/uploads/2017/08/ZH-38.jpg",
+  "paginaFabricante": "https://dohitomi.com/297",
+  "sha256Original": "97c0afc2ac8cbf46b003322b298d8f5d1cf6e712bdb7cd9335718d8a2cde5c00",
+  "bytesOriginal": 73127,
+  "larguraAltura": [
+   600,
+   600
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/odz-dohitomi/range-cross-head.webp"
+ },
+ "odz-dohitomi/flow-drive-head": {
+  "produto": "odz Flow Drive Head (ZH-39)",
+  "origem": "https://dohitomi.com/wp-content/uploads/2017/07/ZH-39.jpg",
+  "paginaFabricante": "https://dohitomi.com/296",
+  "sha256Original": "7cd91317ec338f479ad867d1c3a039d9583d9d39e14e7e437cb09b255f702b64",
+  "bytesOriginal": 201523,
+  "larguraAltura": [
+   600,
+   600
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/odz-dohitomi/flow-drive-head.webp"
+ },
+ "odz-dohitomi/rush-head": {
+  "produto": "odz Rush Head (ZH-44)",
+  "origem": "https://dohitomi.com/wp-content/uploads/2017/07/ZH-44.jpg",
+  "paginaFabricante": "https://dohitomi.com/295",
+  "sha256Original": "5931dd1a34ad30e74bcedfb4c3ca36ede8c01035f7b9c363b68bdce2746acec3",
+  "bytesOriginal": 240647,
+  "larguraAltura": [
+   600,
+   600
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/odz-dohitomi/rush-head.webp"
+ },
+ "odz-dohitomi/range-shoot-head": {
+  "produto": "odz Range Shoot Head (ZH-68)",
+  "origem": "https://dohitomi.com/wp-content/uploads/2023/07/ZH-68-1.jpg",
+  "paginaFabricante": "https://dohitomi.com/4810",
+  "sha256Original": "7efd829100fb6a49202d4bb68b915956e1d52f6ad128107a7b9b51aa8a3911b9",
+  "bytesOriginal": 37094,
+  "larguraAltura": [
+   600,
+   600
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/odz-dohitomi/range-shoot-head.webp"
+ },
+ "odz-dohitomi/range-cross-head-giga": {
+  "produto": "odz Range Cross Head GIGA (ZH-38HW)",
+  "origem": "https://dohitomi.com/wp-content/uploads/2020/04/ZH-38HW-1.jpg",
+  "paginaFabricante": "https://dohitomi.com/3033",
+  "sha256Original": "e9eb4c2cd275b41dc378139b0846cdf1d4624001806ef293a57389b13629c876",
+  "bytesOriginal": 209352,
+  "larguraAltura": [
+   600,
+   600
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/odz-dohitomi/range-cross-head-giga.webp"
  }
 }

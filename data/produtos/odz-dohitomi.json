@@ -1,0 +1,156 @@
+[
+ {
+  "id": "range-cross-head",
+  "marca": "odz-dohitomi",
+  "tipo": "jighead",
+  "nome": "odz Range Cross Head (ZH-38)",
+  "nomeJa": "オッズ レンジクロスヘッド",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://dohitomi.com/297",
+  "fotoOrigem": "https://dohitomi.com/wp-content/uploads/2017/08/ZH-38.jpg",
+  "descricaoJa": "かすかなバイトも高確率でフッキングする、超シャープな針先。 左右の溝によってトゥウイッチアクション後、針先のブレが起こりにくくフッキング位置を安定して、掛ける事を可能にしました。 リフト時に抵抗が小さくて、フォール時に抵抗がかかり「スローフォール」を可能にしました。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.3",
+    "1.5",
+    "1.8",
+    "2.0",
+    "2.3"
+   ],
+   "anzol": [
+    "M(4)"
+   ],
+   "pecas": [],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "flow-drive-head",
+  "marca": "odz-dohitomi",
+  "tipo": "jighead",
+  "nome": "odz Flow Drive Head (ZH-39)",
+  "nomeJa": "オッズ フロードライブヘッド",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://dohitomi.com/296",
+  "fotoOrigem": "https://dohitomi.com/wp-content/uploads/2017/07/ZH-39.jpg",
+  "descricaoJa": "かすかなバイトも高い確率でフックアップする唯一無二の鋭い針先。 窪みが水の抵抗を受け流し、アクション後の針先を素早く安定させます。 アジの上顎にフックアップし易くなります。 リフト時に抵抗が小さくて、フォール時に抵抗がかかり「スローフォール」を可能にしました。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.2"
+   ],
+   "anzol": [
+    "S(6)"
+   ],
+   "pecas": [],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "rush-head",
+  "marca": "odz-dohitomi",
+  "tipo": "jighead",
+  "nome": "odz Rush Head (ZH-44)",
+  "nomeJa": "オッズ ラッシュヘッド",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://dohitomi.com/295",
+  "fotoOrigem": "https://dohitomi.com/wp-content/uploads/2017/07/ZH-44.jpg",
+  "descricaoJa": "ヘッド：初心者からベテランまで扱いやすく、飛距離が出やすい弾頭型形状。左右均等に切り込まれた溝によるスタビライザー効果で安定した水中姿勢をキープし、ターゲットに違和感なく食わせる。 フック：近年のタックルの進化に対応すべく新たに開発したライトゲーム専用フックを搭載。 ターゲットや状況に合わせて選べる3サイズをラインナップ！ フローリンコート仕様 ●推奨ライン L（2号）：PE M（4号）：ポリエステル、フロロカーボン、極細PE S（6号）：ポリエステル、フロロカーボン",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.5",
+    "1.8",
+    "2.0",
+    "2.5",
+    "3.0"
+   ],
+   "anzol": [
+    "L(2)",
+    "M(4)",
+    "S(6)"
+   ],
+   "pecas": [],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "range-shoot-head",
+  "marca": "odz-dohitomi",
+  "tipo": "jighead",
+  "nome": "odz Range Shoot Head (ZH-68)",
+  "nomeJa": "オッズ レンジシュートヘッド",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://dohitomi.com/4810",
+  "fotoOrigem": "https://dohitomi.com/wp-content/uploads/2023/07/ZH-68-1.jpg",
+  "descricaoJa": "遠投アジング専用設計ジグヘッド！！ ・ヘッド部の左右の溝と低重心設計で、アクション後のフォール姿勢を素早く安定させ、理想的なフッキングが決まります！ ・アジがくわえている時間が少しでも長くなるよう新たに開発した内向きポイントフック『レンジシュートフック』を搭載。バイト感知にタイムラグが生じる遠投系リグに最適です。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.4",
+    "0.5"
+   ],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "range-cross-head-giga",
+  "marca": "odz-dohitomi",
+  "tipo": "jighead",
+  "nome": "odz Range Cross Head GIGA (ZH-38HW)",
+  "nomeJa": "オッズ レンジクロスヘッド GIGA",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://dohitomi.com/3033",
+  "fotoOrigem": "https://dohitomi.com/wp-content/uploads/2020/04/ZH-38HW-1.jpg",
+  "descricaoJa": "・PEタックルでギガアジ、尺アジ狙いに最適な刺さりこみと強度を計算した線径。 ・リフト＆フォールに最適で、トゥイッチ後にすぐに姿勢が安定して上顎など口の硬い部分に刺さりやすいヘッド形状。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1.0",
+    "1.3",
+    "1.5",
+    "1.8",
+    "2.0",
+    "2.3",
+    "2.5",
+    "3.0"
+   ],
+   "anzol": [
+    "M(4)"
+   ],
+   "pecas": [],
+   "precoMin": null,
+   "precoMax": null
+  }
+ }
+]
