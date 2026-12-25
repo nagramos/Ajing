@@ -55,3 +55,6 @@ Daqui por diante: só marcas grandes, famosas, comerciais e fáceis de achar à 
 
 ## Home do Light Game (25/12/2026)
 Prévia criada (artefato "Light Game — prévia da home"), gerada de `ferramentas/home-lightgame.html`. Seções: hero, 3 passos (aprender, escolher, comprar), tipos de isca, por peixe, destaques, marcas, como achar à venda no Japão. Aguardando aprovação do Nik antes de virar página real. Nomes de marca unificados na prévia do catálogo (DAIWA, JACKALL, MAJOR CRAFT).
+
+### Home v2 (25/12/2026, pedido do Nik)
+Removidos: seção Aprender, peixes, números e passos. Home simples: tipos de isca, marcas, cards com link do fabricante e das lojas do Japão (Rakuten, Amazon, Yahoo!), busca. Fonte: `ferramentas/home-lightgame.html`.
