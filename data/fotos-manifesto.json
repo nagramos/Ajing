@@ -5341,5 +5341,96 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/bassday/range-vib-45es-azing.webp"
+ },
+ "metal-grandes/still-shad": {
+  "produto": "Major Craft Still Shad",
+  "origem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/09/STILL-SHAD_IMAGE-hook-1.png",
+  "paginaFabricante": "https://www.majorcraft.co.jp/lure/rvssd/",
+  "sha256Original": "9d5fbf030c4b961bb1daeb0469ca4f9c656224d48ddc20ca2765a721da079440",
+  "bytesOriginal": 959268,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/still-shad.webp"
+ },
+ "metal-grandes/still-pencil": {
+  "produto": "Major Craft Still Pencil",
+  "origem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/09/still-pencil.png",
+  "paginaFabricante": "https://www.majorcraft.co.jp/lure/rvspc/",
+  "sha256Original": "b789c3a89645b916d1e43b8f46879861abcf45d3a160fed40a049d740ce3c7c4",
+  "bytesOriginal": 965888,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/still-pencil.webp"
+ },
+ "metal-grandes/nano-ajimetal": {
+  "produto": "Major Craft Nano Ajimetal",
+  "origem": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal-1.png",
+  "paginaFabricante": "https://www.majorcraft.co.jp/lure/ad-ajimeta/",
+  "sha256Original": "93019118e61a6b9d73014112f8b2380bb1fdfc3657e1eb2776293e4da3a6182e",
+  "bytesOriginal": 513905,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/nano-ajimetal.webp"
+ },
+ "metal-grandes/nanorabba": {
+  "produto": "Major Craft Nanorabba (Nano Rubber)",
+  "origem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/04/nano-rubber_pake.png",
+  "paginaFabricante": "https://www.majorcraft.co.jp/lure/narb/",
+  "sha256Original": "ec26599d28fc6a371b7b2d0be580a687e4e2f0bbca7b5eceebb17c3d29547cbc",
+  "bytesOriginal": 1229010,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/nanorabba.webp"
+ },
+ "metal-grandes/nanovib": {
+  "produto": "Jackall Nanovib",
+  "origem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/11/I5A0303-1200x800.jpg",
+  "paginaFabricante": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/nanovib_1/",
+  "sha256Original": "e3576688de1061b7ed29166b9f7997d216eec37da4c8554ec982bf73f2f34fa3",
+  "bytesOriginal": 97600,
+  "larguraAltura": [
+   900,
+   600
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/nanovib.webp"
+ },
+ "metal-grandes/nanodrop": {
+  "produto": "Jackall Nanodrop",
+  "origem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2018/10/I5A0310-800x533.jpg",
+  "paginaFabricante": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/nanodrop/",
+  "sha256Original": "9e2bfd5542b8c029ac1216c4963a9e6b2c36b42ed78fd5d78272837bd58ecb05",
+  "bytesOriginal": 73678,
+  "larguraAltura": [
+   800,
+   533
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/nanodrop.webp"
+ },
+ "metal-grandes/range-metal-32es": {
+  "produto": "Bassday Range Metal 32ES",
+  "origem": "https://www.bassday.co.jp/wp-content/uploads/2026/07/c12d30c70f48438335970fffd084167d.png",
+  "paginaFabricante": "https://www.bassday.co.jp/lightsalt/range-metal-32es/",
+  "sha256Original": "bd18e982c959ecabcab10c57ab7e2453bcbf1dce274b53897fca98c61ba40d1b",
+  "bytesOriginal": 731823,
+  "larguraAltura": [
+   900,
+   326
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/range-metal-32es.webp"
  }
 }

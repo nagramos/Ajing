@@ -1,0 +1,194 @@
+[
+ {
+  "id": "still-shad",
+  "marca": "metal-grandes",
+  "tipo": "plug",
+  "nome": "Major Craft Still Shad",
+  "nomeJa": "メジャークラフト スティルシャッド",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.majorcraft.co.jp/lure/rvssd/",
+  "fotoOrigem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/09/STILL-SHAD_IMAGE-hook-1.png",
+  "descricaoJa": "巻くだけで簡単 なんでも釣れる。ワーム交換が可能。ワーム素材のボディはフックが当たっても音がせず、魚が警戒しない。スロー、ミディアムリトリーブでピリピリと動く微波動設計。",
+  "resumo": {
+   "tamanho": [
+    "60"
+   ],
+   "pesoG": [
+    "3.1"
+   ],
+   "anzol": [],
+   "pecas": [
+    "ワーム素材ボディ (troca de worm)"
+   ],
+   "precoMin": 825,
+   "precoMax": 825
+  }
+ },
+ {
+  "id": "still-pencil",
+  "marca": "metal-grandes",
+  "tipo": "plug",
+  "nome": "Major Craft Still Pencil",
+  "nomeJa": "メジャークラフト スティルペンシル",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.majorcraft.co.jp/lure/rvspc/",
+  "fotoOrigem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/09/still-pencil.png",
+  "descricaoJa": "無音（＝スティル）のルアー。ボディがワーム素材なのでフックがボディに当たっても音がせず、魚が警戒しません。ゆっくりウォブリングします。ただ引きで釣れます。",
+  "resumo": {
+   "tamanho": [
+    "50"
+   ],
+   "pesoG": [
+    "3"
+   ],
+   "anzol": [],
+   "pecas": [
+    "ワーム素材ボディ (troca de worm)"
+   ],
+   "precoMin": 825,
+   "precoMax": 825
+  }
+ },
+ {
+  "id": "nano-ajimetal",
+  "marca": "metal-grandes",
+  "tipo": "metal",
+  "nome": "Major Craft Nano Ajimetal",
+  "nomeJa": "メジャークラフト ナノアジメタル",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.majorcraft.co.jp/lure/ad-ajimeta/",
+  "fotoOrigem": "https://www.majorcraft.co.jp/wp-content/uploads/2024/11/nanoaji-metal-1.png",
+  "descricaoJa": "吸い込みやすさ抜群！ひらひらスイム＆スローフォールでアジを誘惑！日本製小アジ胴打ゴールドサビキが吸い込みバツグン。魚皮的フィルムとティンセルがセットされたアシストフック。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.6",
+    "5.0"
+   ],
+   "anzol": [],
+   "pecas": [
+    "metal jig micro com assist hook"
+   ],
+   "precoMin": 550,
+   "precoMax": 550
+  }
+ },
+ {
+  "id": "nanorabba",
+  "marca": "metal-grandes",
+  "tipo": "metal",
+  "nome": "Major Craft Nanorabba (Nano Rubber)",
+  "nomeJa": "メジャークラフト ナノラバ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.majorcraft.co.jp/lure/narb/",
+  "fotoOrigem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/04/nano-rubber_pake.png",
+  "descricaoJa": "ナノラバ 1.5g〜20g。スペアネクタイ・スペアフックあり。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1.5",
+    "20"
+   ],
+   "anzol": [],
+   "pecas": [
+    "rubber jig / bachikon"
+   ],
+   "precoMin": 649,
+   "precoMax": 649
+  }
+ },
+ {
+  "id": "nanovib",
+  "marca": "metal-grandes",
+  "tipo": "metal",
+  "nome": "Jackall Nanovib",
+  "nomeJa": "ジャッカル ナノバイブ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/nanovib_1/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2019/11/I5A0303-1200x800.jpg",
+  "descricaoJa": "薄型メタルブレード+成形ウェイト。マイクロサイズのメタルバイブ。シリコンラバーフック。1g/2g/3g。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1.0",
+    "3.0"
+   ],
+   "anzol": [],
+   "pecas": [
+    "metal vibe micro"
+   ],
+   "precoMin": 550,
+   "precoMax": 550
+  }
+ },
+ {
+  "id": "nanodrop",
+  "marca": "metal-grandes",
+  "tipo": "metal",
+  "nome": "Jackall Nanodrop",
+  "nomeJa": "ジャッカル ナノドロップ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.jackall.co.jp/saltwater/shore-casting/products/lure/azi/nanodrop/",
+  "fotoOrigem": "https://www.jackall.co.jp/saltwater/wp-content/uploads/sites/3/2018/10/I5A0310-800x533.jpg",
+  "descricaoJa": "ティアドロップ形状。平打ち金針＋ラバーのオリジナルフック。0.8〜1.5gの超軽量メタルジグ。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.8",
+    "1.5"
+   ],
+   "anzol": [],
+   "pecas": [
+    "metal jig micro (gota)"
+   ],
+   "precoMin": 550,
+   "precoMax": 550
+  }
+ },
+ {
+  "id": "range-metal-32es",
+  "marca": "metal-grandes",
+  "tipo": "metal",
+  "nome": "Bassday Range Metal 32ES",
+  "nomeJa": "バスデイ レンジメタル32ES",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.bassday.co.jp/lightsalt/range-metal-32es/",
+  "fotoOrigem": "https://www.bassday.co.jp/wp-content/uploads/2026/07/c12d30c70f48438335970fffd084167d.png",
+  "descricaoJa": "小さなボディにアイデア満載のユニークなメタルバイブ。リアフィンが揺らめいてアピール。飛ぶ・沈む・ひとくちサイズ。",
+  "resumo": {
+   "tamanho": [
+    "32"
+   ],
+   "pesoG": [
+    "5.6"
+   ],
+   "anzol": [],
+   "pecas": [
+    "metal vibe (afundante)"
+   ],
+   "precoMin": 1265,
+   "precoMax": 1265
+  }
+ }
+]
