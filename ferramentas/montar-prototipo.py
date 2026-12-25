@@ -375,6 +375,17 @@ def jackallplug():
         out.append(dict(chave='jackall-plug/'+i, id='jp_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo='plug', alvo='Mebaru', alvoJa='メバル', preco=f"¥{r['precoMin']:,} (com imposto)", spec=spec, pt=None,
                         ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/jp_{i}.webp", marcaNome='Jackall', busca='ジャッカル '+p['nomeJa'].replace('ジャッカル ','')))
     return out
+def bassday():
+    out=[]
+    for p in json.load(open('data/produtos/bassday.json')):
+        r=p['resumo']; i=p['id']
+        spec=[('Comprimento', r['tamanho'][0]+' mm'), ('Peso', r['pesoG'][0]+' g')]
+        if r['pecas']: spec.append(('Tipo', r['pecas'][0]))
+        if r['anzol'][0]: spec.append(('Anzol', r['anzol'][0]))
+        shutil.copy(f"fotos/bassday/{i}.webp", f"prototipo/img/bd_{i}.webp")
+        out.append(dict(chave='bassday/'+i, id='bd_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo='plug', alvo='Aji' if 'vib' in i else 'Mebaru', alvoJa='アジ' if 'vib' in i else 'メバル', preco=f"¥{r['precoMin']:,} (com imposto)", spec=spec, pt=None,
+                        ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/bd_{i}.webp", marcaNome='Bassday', busca='バスデイ '+p['nomeJa'].replace('バスデイ ','')))
+    return out
 itens = []
 for o in d:
     b = o['nomeCompleto']
@@ -392,7 +403,7 @@ for o in d:
         preco=o['preco'], spec=spec, pt=PT.get(o['id']), ja=o['descricaoJa'].replace('\n',' ')[:260], url=o['url'],
         foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks', chave='duo-tetraworks/'+str(o['id']), marcaNome='DUO · TETRA WORKS', busca='デュオ テトラワークス '+ja.replace('テトラワークス ','')))
 json.dump(itens, open('data/produtos/duo-tetraworks.json','w'), ensure_ascii=False, indent=1)
-itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro() + dreemup() + clearblue() + issei() + yarie() + aquawave() + azzurro() + baitbreath() + magbite() + reins() + progre() + blueblue() + monsoon() + gamakatsu() + owner() + odz() + arukazik() + junglegym() + mizar() + smith() + daiwaplug() + jackallplug()
+itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro() + dreemup() + clearblue() + issei() + yarie() + aquawave() + azzurro() + baitbreath() + magbite() + reins() + progre() + blueblue() + monsoon() + gamakatsu() + owner() + odz() + arukazik() + junglegym() + mizar() + smith() + daiwaplug() + jackallplug() + bassday()
 TR=json.load(open('data/traducoes.json'))
 for it in itens:
     k=it.get('chave')
