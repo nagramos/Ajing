@@ -1337,5 +1337,252 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/keitech/crazy-flapper.webp"
+ },
+ "tict/briliant12": {
+  "produto": "ブリリアント 1.2インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/b_briliant12_2.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/briliant12.html",
+  "sha256Original": "f5366a4219cd0b953df52e43e1ff39f0e1d7e07e85348e3295463b76eea033f2",
+  "bytesOriginal": 97310,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/briliant12.webp"
+ },
+ "tict/briliant18": {
+  "produto": "ブリリアント 1.8インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/bri18_HP01.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/briliant18.html",
+  "sha256Original": "d4ceacecbd5972e9aa587b0e6a9de99be79b76b6b4ed16c0e233987c5bcd3c6a",
+  "bytesOriginal": 75201,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/briliant18.webp"
+ },
+ "tict/briliant2": {
+  "produto": "ブリリアント 2インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/b_briliant2_2.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/briliant2.html",
+  "sha256Original": "196051df91812178876efc1bb970e537951f843aee2e0fbd0cfccb312c5e3830",
+  "bytesOriginal": 107783,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/briliant2.webp"
+ },
+ "tict/briliant25": {
+  "produto": "ブリリアント 2.5インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/b_brilliant25.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/briliant25.html",
+  "sha256Original": "f4d2c34ca15123e9a2065ed36d1dd53cc2e9e857502e174c10850823633c2e82",
+  "bytesOriginal": 121719,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/briliant25.webp"
+ },
+ "tict/briliant3": {
+  "produto": "ブリリアント 3.0インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/bri3.0_HP01.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/briliant3.html",
+  "sha256Original": "006850d940bb4049824a460cf8d8fead2746a8608d5f07110c473ffbb9cfc131",
+  "bytesOriginal": 71119,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/briliant3.webp"
+ },
+ "tict/ajibokko15": {
+  "produto": "アジボッコ 1.5インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/b_ajibokko15_1.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/ajibokko15.html",
+  "sha256Original": "6bfae83ff6ab0701a146627f98deef1de9e50da81d9e63eb7f98ccc91886764f",
+  "bytesOriginal": 111856,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/ajibokko15.webp"
+ },
+ "tict/ajibokko25": {
+  "produto": "アジボッコ 2.5インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/b_ajibokko25_1.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/ajibokko25.html",
+  "sha256Original": "e381596de5bfc2100d621569c5a72a6d40f9f1cc23e6055354ddb735801ca5ec",
+  "bytesOriginal": 125063,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/ajibokko25.webp"
+ },
+ "tict/metabo15": {
+  "produto": "メタボブリリアント 1.5インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/b_metabo15_2.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/metabo15.html",
+  "sha256Original": "2aafde261c5bd6f9cbb9fc2fffea0690f7d798e532c2d9df123d2662cb71383e",
+  "bytesOriginal": 109567,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/metabo15.webp"
+ },
+ "tict/bombshad15": {
+  "produto": "ボムシャッド 1.5インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/b_bombshad1.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/bombshad15.html",
+  "sha256Original": "18c8ac4938639f43dd4f3a4a243dc9ca18537740963bacc0739ae5f3b8eb605c",
+  "bytesOriginal": 72294,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/bombshad15.webp"
+ },
+ "tict/gyopin17": {
+  "produto": "ギョピン 1.7インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/b_gyopin17_2.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/gyopin17.html",
+  "sha256Original": "ac6cba8a448141f7f47981371f47f0b660286f16a772622ef9c24448e314c789",
+  "bytesOriginal": 99639,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/gyopin17.webp"
+ },
+ "tict/peekaboo22": {
+  "produto": "ピーカーブー 2.2インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/b_peekaboo_1.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/peekaboo22.html",
+  "sha256Original": "aa14dc58bcff2ae8e079eb11ae066e4efe0a39c8085388f3f9aecf20d5ef8403",
+  "bytesOriginal": 96934,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/peekaboo22.webp"
+ },
+ "tict/fisitnude27": {
+  "produto": "フィジット ヌード 2.7インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/b_fizitnude1.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/fisitnude27.html",
+  "sha256Original": "ee079d448dfc522feb5887aaafb53c276a1ed2b89da273c6d08cadf68fa80641",
+  "bytesOriginal": 90501,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/fisitnude27.webp"
+ },
+ "tict/fisitnude37": {
+  "produto": "フィジットヌード 3.7インチ",
+  "origem": "https://www.tict-net.com/product/usb_worm/fn3.7_HP01.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/fisitnude37.html",
+  "sha256Original": "9427f746298640ed8ade51cb0b388d0cba3bc4e73385dc0f65b256c5e0532e35",
+  "bytesOriginal": 92623,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/fisitnude37.webp"
+ },
+ "tict/azisuta": {
+  "produto": "アジスタ！Azing STANDARD",
+  "origem": "https://www.tict-net.com/product/jighead_hook/b_azisuta1.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/azisuta.html",
+  "sha256Original": "5a3eb4eb83d78f46a1bccc16207002a9ef6cd385bb64ac0c1973990c17f955d2",
+  "bytesOriginal": 204623,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/azisuta.webp"
+ },
+ "tict/azisutatg": {
+  "produto": "アジスタ TG",
+  "origem": "https://www.tict-net.com/product/jighead_hook/banner_azisutatg.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/azisutatg.html",
+  "sha256Original": "5d2f1bf3089c68428b31c6ff36df1b9792bd56cb756053412f10c47fe420dd15",
+  "bytesOriginal": 110595,
+  "larguraAltura": [
+   700,
+   200
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/azisutatg.webp"
+ },
+ "tict/bullhead": {
+  "produto": "BULL HEAD  [ブルヘッド]",
+  "origem": "https://www.tict-net.com/product/s_images/b_bullhead1.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/bullhead.html",
+  "sha256Original": "7fb078d761f847f10de6e6af36209100aaf08463b4725cdf9fef8e3d2f7b2c20",
+  "bytesOriginal": 96151,
+  "larguraAltura": [
+   300,
+   350
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/bullhead.webp"
+ },
+ "tict/mebasuta": {
+  "produto": "メバスタ！Mebaring★STAR",
+  "origem": "https://www.tict-net.com/product/jighead_hook/banner_mebasta.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/mebasuta.html",
+  "sha256Original": "5c2be088ffb95194bbc7100284e569d862314864f310a5d75306988652b35b0b",
+  "bytesOriginal": 110065,
+  "larguraAltura": [
+   700,
+   200
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/mebasuta.webp"
+ },
+ "tict/mebasuta_vc": {
+  "produto": "メバスタ！バチコン",
+  "origem": "https://www.tict-net.com/product/jighead_hook/mebasta-bachi_pagebanner.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/mebasuta_vc.html",
+  "sha256Original": "6bbadc7c724d34bd8a1c51020fac9779056200562864fd3f6c845b5dc0ae8125",
+  "bytesOriginal": 146193,
+  "larguraAltura": [
+   700,
+   200
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/mebasuta_vc.webp"
+ },
+ "tict/carokabura": {
+  "produto": "キャロかぶら",
+  "origem": "https://www.tict-net.com/product/s_images/b_carokabura1.jpg",
+  "paginaFabricante": "https://www.tict-net.com/product/carokabura.html",
+  "sha256Original": "f9e8369cde59e7767b45fc161412162e2ac99344fe83cdf3617ce243f148b951",
+  "bytesOriginal": 57491,
+  "larguraAltura": [
+   300,
+   350
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": "https://fotos-ajing.jigpedia.com/tict/carokabura.webp"
  }
 }
