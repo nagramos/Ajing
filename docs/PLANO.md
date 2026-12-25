@@ -32,3 +32,8 @@
 - Os links individuais de produto não foram verificados; só catálogos e algumas fichas.
 - Marcas citadas sem URL oficial (BG/BackLash, Maria descontinuada) ficam sem link até haver fonte.
 - Lista de marcas e modelos de 2026 deve ser reconferida contra os sites oficiais antes de publicar.
+
+## Fotos no R2 (25/12/2026)
+- Bucket `ajing-fotos` (conta Cloudflare do dono), domínio público `fotos-ajing.jigpedia.com` (Custom domain exato do bucket; nenhuma rota `*.jigpedia.com/*`).
+- Chave: `<marca>/<id>.webp`. As 13 fotos da DUO TETRA WORKS foram enviadas; o manifesto `data/fotos-manifesto.json` guarda origem, assinatura e data.
+- Certificado e propriedade do domínio ficaram "pending" logo após a criação; conferir `status` antes de usar no site.
