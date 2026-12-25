@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ajing — prévia do painel (marca-piloto DUO)</title>
+<meta name="claude:search" content="Prévia de um catálogo de iscas de silicone (worms) e jigheads para light game, mostrando a marca DUO TETRA WORKS. Dá para filtrar por tipo e por peixe-alvo, abrir a ficha de cada produto e ir à busca em lojas japonesas. Visual claro com faixa azul-escura e ondas, no estilo de uma enciclopédia. Também chamada Ajing, painel de ajing e mebaring.">
+<style>
+:root{--paper:#edf0f3;--paper-2:#dde2e9;--white:#fff;--ink:#121722;--muted:#5f6b80;--line:#d5dbe4;--indigo:#0f1f3d;--indigo-2:#1a2f57;--shu:#d4432a;--shu-soft:#f6e1dc;--ai:#2b7a8a;--sea:#6fb3bf;--foco:#f6a463;
+--fb:Meiryo,"Meiryo UI",Verdana,"Noto Sans JP",sans-serif;--e1:4px;--e2:8px;--e3:12px;--e4:16px;--e5:24px;--e6:32px;--e7:48px;--r-sm:10px;--r-md:14px;--r-lg:16px;
+--sombra-cartao:0 1px 2px rgba(15,31,61,.08),0 4px 14px rgba(15,31,61,.06);--sombra-hover:0 2px 4px rgba(15,31,61,.1),0 10px 26px rgba(15,31,61,.14);
+--seigaiha:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%236fb3bf' stroke-opacity='.16' stroke-width='1'%3E%3Ccircle cx='12' cy='24' r='12'/%3E%3Ccircle cx='12' cy='24' r='8'/%3E%3Ccircle cx='36' cy='24' r='12'/%3E%3Ccircle cx='36' cy='24' r='8'/%3E%3Ccircle cx='0' cy='12' r='12'/%3E%3Ccircle cx='24' cy='12' r='12'/%3E%3Ccircle cx='48' cy='12' r='12'/%3E%3C/g%3E%3C/svg%3E")}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--fb);line-height:1.5;font-size:15px}
+a{color:var(--ai)}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+.aviso{background:var(--shu-soft);color:#7a2616;font-size:13px;padding:8px 0;text-align:center}
+.topo{background:var(--indigo);color:#fff;border-bottom:3px solid var(--shu)}
+.topo .wrap{display:flex;align-items:center;gap:var(--e4);height:56px}
+.logo{font-weight:700;letter-spacing:.02em;color:#fff;text-decoration:none}.logo b{color:var(--shu)}
+.topo nav{margin-left:auto;display:flex;gap:var(--e4);font-size:14px}.topo nav a{color:#cfd9ea;text-decoration:none}
+.page-head{background:var(--indigo);background-image:var(--seigaiha);color:#fff;padding:var(--e6) 0 var(--e7)}
+.crumbs{font-size:13px;color:#9fb2d1;margin:0 0 var(--e3)}.crumbs a{color:#9fb2d1}
+.page-head h1{margin:0 0 var(--e2);font-size:clamp(26px,5vw,38px);line-height:1.15}
+.page-head h1 .jp{color:var(--sea);font-weight:400;font-size:.6em;margin-left:.4em}
+.page-head p{margin:0;max-width:62ch;color:#cfd9ea}
+.marca-cx{display:flex;gap:var(--e3);flex-wrap:wrap;margin-top:var(--e4);font-size:13px}
+.marca-cx span{background:rgba(255,255,255,.1);border-radius:99px;padding:4px 12px}
+.sec{padding:var(--e6) 0}
+.kicker{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 var(--e2)}.kicker .jp{color:var(--shu);margin-left:.5em}
+form.filtros{background:var(--white);border-radius:var(--r-md);padding:var(--e4);box-shadow:var(--sombra-cartao);display:grid;gap:var(--e3);margin-top:calc(var(--e6) * -1 - var(--e4))}
+.lin{display:flex;flex-wrap:wrap;gap:var(--e2);align-items:center}.lin>.rot{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;width:100%}
+.chip{font:inherit;font-size:14px;min-height:38px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ai);border-color:var(--ai);color:#fff}
+.input{font:inherit;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:var(--r-sm);width:100%;background:#fff}
+.contagem{color:var(--muted);font-size:14px;margin:var(--e5) 0 var(--e3)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:var(--e4)}
+.card{background:var(--white);border-radius:var(--r-lg);box-shadow:var(--sombra-cartao);overflow:hidden;display:flex;flex-direction:column;text-align:left;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;min-width:0}
+.card:hover{box-shadow:var(--sombra-hover)}
+.card .foto{aspect-ratio:4/3;background:#fff;border-bottom:1px solid var(--line);display:flex}
+.card img{width:100%;height:100%;object-fit:contain}
+.card .corpo{padding:var(--e3) var(--e4) var(--e4);display:grid;gap:2px}
+.mk{font-size:12px;color:var(--muted)}
+.card h3{margin:0;font-size:17px;line-height:1.25}.card h3 .jp{display:block;font-size:12px;color:var(--muted);font-weight:400}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:var(--e2)}
+.tag{font-size:12px;border-radius:99px;padding:2px 10px;background:var(--paper-2);color:var(--ink)}
+.tag.alvo{background:var(--shu-soft);color:#7a2616}.tag.tipo{background:#e3f0f2;color:#1d5662}
+.w{font-size:13px;color:var(--muted);margin-top:var(--e2)}
+.vazio-box{background:#fff;border-radius:var(--r-md);padding:var(--e6);text-align:center;color:var(--muted)}
+dialog{border:0;border-radius:var(--r-lg);padding:0;width:min(920px,calc(100% - 24px));max-height:calc(100dvh - 24px);box-shadow:0 20px 60px rgba(15,31,61,.35);color:var(--ink)}
+dialog::backdrop{background:rgba(15,31,61,.6)}
+.ficha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.ficha .f1{background:#fff;padding:var(--e4);display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--line)}
+.ficha .f1 img{width:100%;height:auto;aspect-ratio:924/470;object-fit:contain}
+.leg{font-size:12px;color:var(--muted);margin-top:var(--e2)}.leg b{color:var(--ink)}
+.ficha .f2{padding:var(--e5);display:grid;gap:var(--e4);align-content:start;min-width:0}
+.ficha h2{margin:0;font-size:24px;line-height:1.2}.ficha h2 .jp{display:block;font-size:13px;color:var(--muted);font-weight:400}
+.serve{background:var(--shu-soft);border-radius:var(--r-sm);padding:var(--e3) var(--e4)}.serve small{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7a2616}
+.serve strong{font-size:16px}.serve em{font-style:normal;color:#7a2616;font-size:12px;display:block;margin-top:2px}
+dl.spec{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:14px}dl.spec dt{color:var(--muted)}dl.spec dd{margin:0}
+.txt p{margin:0 0 6px}.txt .fonte{font-size:12px;color:var(--muted)}.txt .orig{font-size:13px;color:var(--muted);border-left:3px solid var(--line);padding-left:10px}
+.btns{display:flex;flex-wrap:wrap;gap:var(--e2)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:var(--r-sm);background:var(--shu);color:#fff;text-decoration:none;font-size:14px;border:0;font-family:inherit;cursor:pointer}
+.btn.sec2{background:var(--white);color:var(--ink);border:1px solid var(--line)}
+.jpvenda h4{margin:0 0 var(--e2);font-size:13px;color:var(--muted);font-weight:400}
+.jpvenda .btns .btn{background:var(--indigo);min-height:40px;font-size:13px}.jpvenda small{display:block;margin-top:6px;color:var(--muted);font-size:12px}
+.fechar{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.95);font-size:22px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.rodape{background:var(--indigo);color:#9fb2d1;padding:var(--e5) 0;font-size:13px;margin-top:var(--e7)}
+@media(max-width:860px){.ficha{grid-template-columns:minmax(0,1fr)}.ficha .f1{border-right:0;border-bottom:1px solid var(--line)}}
+@media(max-width:560px){.topo nav{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--e3)}.card h3{font-size:15px}.card .corpo{padding:var(--e3)}.ficha .f2{padding:var(--e4)}}
+</style></head><body>
+<div class="aviso">Prévia de layout — dados reais da DUO (TETRA WORKS), ainda sem revisão. Nada disto está publicado.</div>
+<header class="topo"><div class="wrap"><a class="logo" href="#">Ajing<b>.</b></a><nav><a href="#">Vermes</a><a href="#">Jigheads</a><a href="#">Para que serve</a><a href="#">Jigpedia</a></nav></div></header>
+<section class="page-head"><div class="wrap">
+<p class="crumbs"><a href="#">Ajing</a> › <a href="#">Marcas</a> › DUO</p>
+<h1>DUO · TETRA WORKS <span class="jp">デュオ テトラワークス</span></h1>
+<p>Linha de light game da DUO para aji e mebaru: worms (iscas de silicone) e jigheads. Cada ficha mostra para que serve, medidas e onde ver no fabricante e achar à venda no Japão.</p>
+<div class="marca-cx"><span id="n-total"></span><span>Fonte: duo-inc.co.jp</span><span>Fotos oficiais, cor principal</span></div>
+</div></section>
+<main class="wrap">
+<form class="filtros" onsubmit="return false" aria-label="Filtros">
+<div class="lin"><span class="rot">Tipo</span><button type="button" class="chip" data-f="tipo" data-v="" aria-pressed="true">Todos</button><button type="button" class="chip" data-f="tipo" data-v="worm" aria-pressed="false">Worms</button><button type="button" class="chip" data-f="tipo" data-v="jighead" aria-pressed="false">Jigheads</button></div>
+<div class="lin" id="f-alvo"><span class="rot">Para qual peixe</span></div>
+<div class="lin"><input class="input" id="busca" type="search" placeholder="Buscar pelo nome (Chop, Burny, テトラワークス…)" aria-label="Buscar"></div>
+</form>
+<p class="contagem" id="contagem" aria-live="polite"></p>
+<div class="grid" id="grade"></div>
+</main>
+<footer class="rodape"><div class="wrap">Ajing é um projeto da Jigpedia. Não vende nada e não usa links de afiliado. Fotos e textos pertencem aos fabricantes; cada ficha cita a fonte.</div></footer>
+<dialog id="dlg" aria-label="Ficha do produto"><button class="fechar" aria-label="Fechar" id="x">×</button><div id="ficha"></div></dialog>
+<script>
+const D=/*DADOS*/[];
+const q=s=>document.querySelector(s);let F={tipo:'',alvo:'',busca:''};
+const alvos=[...new Set(D.map(p=>p.alvo))];
+q('#f-alvo').insertAdjacentHTML('beforeend',['',...alvos].map(a=>`<button type="button" class="chip" data-f="alvo" data-v="${a}" aria-pressed="${a===''}">${a||'Todos'}</button>`).join(''));
+q('#n-total').textContent=D.length+' produtos nesta prévia';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function lista(){const b=F.busca.toLowerCase();const r=D.filter(p=>(!F.tipo||p.tipo===F.tipo)&&(!F.alvo||p.alvo===F.alvo)&&(!b||(p.nome+p.nomeJa).toLowerCase().includes(b)));
+q('#contagem').textContent=r.length+(r.length===1?' produto':' produtos');
+q('#grade').innerHTML=r.length?r.map(p=>`<button class="card" data-id="${p.id}"><span class="foto"><img src="${p.foto}" alt="DUO TETRA WORKS ${esc(p.nome)}" loading="lazy"></span><span class="corpo"><span class="mk">DUO · TETRA WORKS</span><h3>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h3><span class="tags"><span class="tag tipo">${p.tipo==='worm'?'Worm':'Jighead'}</span><span class="tag alvo">${esc(p.alvo)}</span></span><span class="w">${esc((p.spec.find(s=>['Comprimento','Peso','Tamanhos'].includes(s[0]))||[0,''])[1])}${p.preco?' · '+esc(p.preco)+' (c/ imposto)':''}</span></span></button>`).join(''):'<div class="vazio-box">Nenhum produto com esses filtros.</div>';}
+document.addEventListener('click',e=>{const c=e.target.closest('.chip');if(c){F[c.dataset.f]=c.dataset.v;document.querySelectorAll(`.chip[data-f="${c.dataset.f}"]`).forEach(x=>x.setAttribute('aria-pressed',x===c));lista();return}
+const k=e.target.closest('.card');if(k)abrir(D.find(p=>p.id==k.dataset.id));});
+q('#busca').addEventListener('input',e=>{F.busca=e.target.value;lista()});
+function abrir(p){const jp=encodeURIComponent('デュオ テトラワークス '+p.nomeJa.replace(/^テトラワークス\s*/,''));
+const lojas=[['Rakuten','https://search.rakuten.co.jp/search/mall/'+jp+'/'],['Amazon JP','https://www.amazon.co.jp/s?k='+jp],['Yahoo! Shopping','https://shopping.yahoo.co.jp/search?p='+jp],['YouTube','https://www.youtube.com/results?search_query='+jp]];
+q('#ficha').innerHTML=`<div class="ficha"><div class="f1"><img src="${p.foto}" alt="DUO TETRA WORKS ${esc(p.nome)}"><div class="leg"><b>DUO</b> · ${esc(p.nome)} · foto oficial do fabricante, cor principal</div></div>
+<div class="f2"><div><p class="mk" style="margin:0">DUO · TETRA WORKS · ${p.tipo==='worm'?'Worm':'Jighead'}</p><h2>${esc(p.nome)}<span class="jp">${esc(p.nomeJa)}</span></h2></div>
+<div class="serve"><small>Para que serve</small><strong>${esc(p.alvo)}</strong><em>Segundo o fabricante (categoria 「${esc(p.alvoJa)}」)</em></div>
+<dl class="spec">${p.spec.map(s=>`<dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd>`).join('')}${p.preco?`<dt>Preço de lista</dt><dd>${esc(p.preco)} (c/ imposto, no Japão)</dd>`:''}</dl>
+<div class="txt">${p.pt?`<p>${esc(p.pt)}</p><p class="fonte">Resumo do texto do fabricante, tradução livre.</p>`:`<p class="fonte">Resumo em português ainda não feito.</p>`}<p class="orig lang-ja" lang="ja">${esc(p.ja)}…</p></div>
+<div class="btns"><a class="btn" href="${p.url}" target="_blank" rel="noopener">Ver no fabricante</a></div>
+<div class="jpvenda"><h4>Achar à venda no Japão (busca em japonês)</h4><div class="btns">${lojas.map(l=>`<a class="btn" href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join('')}</div><small>Abre a busca na loja. O Ajing não vende e não mostra preços de lojas.</small></div></div></div>`;
+q('#dlg').showModal();}
+q('#x').onclick=()=>q('#dlg').close();q('#dlg').addEventListener('click',e=>{if(e.target===q('#dlg'))q('#dlg').close()});
+lista();
+</script></body></html>
