@@ -1,0 +1,171 @@
+{
+ "duo-tetraworks/13": {
+  "produto": "Chop",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/TW_chop_main-2.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/13",
+  "sha256Original": "44df610b440d576ce9ddb1bff8c13cf3562f2542a91802f1b1f6eaf634a38cdb",
+  "bytesOriginal": 60073,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/14": {
+  "produto": "Burny",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/TW_burny_main-1.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/14",
+  "sha256Original": "f572ec2fdaa48a1b83d779f8c4ad6cc7281958342d73963749e74dd1d869ad41",
+  "bytesOriginal": 50540,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/15": {
+  "produto": "Pipin",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1722218503/TW_pipin.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/15",
+  "sha256Original": "c553b3a7ca02d453acbc9249957346a96c8bf9ed4cf7b70618b892dc64156d79",
+  "bytesOriginal": 16849,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/16": {
+  "produto": "Deliy",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1722217124/TW_Deliy_main.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/16",
+  "sha256Original": "8cfb7255d0a86f09af6c12b3d65a5666cabd10469a496df3933d2ebdd925aabf",
+  "bytesOriginal": 23755,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/17": {
+  "produto": "MOVVY",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/01/TW_MOVVY_main.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/17",
+  "sha256Original": "507543bb1de89f38b495c376cf7a2edcd8f619632363cd540242997314b34fc9",
+  "bytesOriginal": 25595,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/18": {
+  "produto": "GRAPPER",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/01/grapper_S505.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/18",
+  "sha256Original": "3ebc57950423ae130a37368e757e5388811a7d686bebe554a2c951bacd8d0c2e",
+  "bytesOriginal": 45599,
+  "larguraAltura": [
+   680,
+   250
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/19": {
+  "produto": "UBER",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/TW_UBER_main.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/19",
+  "sha256Original": "7345fb8345b5c5ca1b53a825cfef9c67501c9632a62fc5be98a98c19e76beccb",
+  "bytesOriginal": 49918,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/20": {
+  "produto": "BOKEBOKE",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/10/TW_BOKEBOKE_main_2.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/20",
+  "sha256Original": "0ea306510fdaa46e91f2db83857e720b220023c4e695d6f9297a4e9193cd8037",
+  "bytesOriginal": 35057,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/161": {
+  "produto": "Jam",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1723771824/TW_Jam_main.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/161",
+  "sha256Original": "0a8d1ece7085b901fc081f008d9a999b0abe4b899c75bc7dfbfca95b18aa55b1",
+  "bytesOriginal": 25847,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/162": {
+  "produto": "Fuse",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1724824400/TW_FUSE_main.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/162",
+  "sha256Original": "f1f4f6b47ce76c41bc0638d4b3e20e4a6fede168a6234e3a81870fdd51e2fbbf",
+  "bytesOriginal": 28929,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/21": {
+  "produto": "SnipHead",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/TW_sniphead-3.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/21",
+  "sha256Original": "ef005156b663cdef5d19525225cf99f13dde8854913559019e921a76e5b41224",
+  "bytesOriginal": 46814,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/22": {
+  "produto": "PeasHead",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/TW_Peashead_main-1.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/22",
+  "sha256Original": "4aa5bad676c4c76ce6344e114b9d7a909aafe95d30b1aaa5247c85ae510c20a3",
+  "bytesOriginal": 40676,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ },
+ "duo-tetraworks/166": {
+  "produto": "SnipHead TG",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1731132098/TW_snipheadTG_main.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/166",
+  "sha256Original": "f15a1edf4fc46d996e1892110bf463ccecddb71712cfb806690de983f5d16baf",
+  "bytesOriginal": 20894,
+  "larguraAltura": [
+   900,
+   458
+  ],
+  "copiadoEm": "2026-12-25",
+  "r2": null
+ }
+}
