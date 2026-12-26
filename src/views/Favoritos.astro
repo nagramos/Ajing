@@ -1,0 +1,70 @@
+---
+// Iscas Favoritas: lista guardada só no navegador (localStorage "ajing:favs"), compartilhável por link (?l=).
+import Base from '../layouts/Base.astro';
+import { textos, rota } from '../lib/i18n.js';
+const { lang = 'pt' } = Astro.props;
+const T = textos(lang), ja = lang === 'ja';
+const cfg = { lang, indice: rota(lang, '/indice.json'), base: rota(lang, '/favoritos/'), home: rota(lang, '/'),
+  T: { banner: T.favBanner('#'), salvarTudo: T.favSalvarTudo, salvou: T.favSalvou, ver: T.favVer, erro: T.favErro, copiar: T.favCopiarLink, copiado: T.favLinkCopiado, fav: T.favCoracao, filtroTodos: T.favFiltroTodos } };
+---
+<Base lang={lang} title={T.favTitulo} description={T.favDesc} caminho="/favoritos/" ativo="favoritos" noindex={true}>
+  <div class="faixa-topo" slot="head"><div class="wrap page-head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{T.nomeSite}</a> › {T.favoritos}</div>
+    <h1>{T.favTitulo}</h1><p>{T.favSub}</p>
+  </div></div>
+  <main class="wrap" id="conteudo">
+    <div class="fv-banner" id="fv-banner" hidden><p id="fv-banner-txt"></p><button type="button" class="btn" id="fv-importar"></button></div>
+    <div class="vazio-box" id="fv-vazio" hidden><strong id="fv-vazio-t">{T.favVazioT}</strong>{T.favVazio}<div class="linha"><a class="btn" href={rota(lang, '/')}>{T.verIscas}</a></div></div>
+    <noscript><p class="aviso">{T.semJs}</p></noscript>
+    <div class="grid" id="fv-grid"></div>
+    <p class="fv-acoes" id="fv-acoes" hidden><button type="button" class="btn ghost" id="fv-copiar" style="display:inline-flex;padding:0 20px">{T.favCopiarLink}</button></p>
+  </main>
+  <script type="application/json" id="fv-cfg" set:html={JSON.stringify(cfg)}></script>
+  <script>
+    const C = JSON.parse(document.getElementById('fv-cfg').textContent), T = C.T, ja = C.lang === 'ja';
+    const $ = id => document.getElementById(id);
+    const E = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const pre = ja ? '/ja' : '';
+    const params = new URLSearchParams(location.search), compartilhada = params.has('l');
+    const lerIds = () => compartilhada
+      ? [...new Set((params.get('l') || '').split(',').filter(x => window.ajFav.ok(x)))].slice(0, 200).reverse()
+      : window.ajFav.ler().slice().reverse();
+    const card = p => {
+      const nome = ja ? (p.nj || p.n) : p.n, sub = !ja && p.nj && p.nj !== p.n ? `<span class="ja" lang="ja">${E(p.nj)}</span>` : '';
+      return `<article class="card"><a class="abrir" href="${pre}/iscas/${E(p.c)}/"><span class="img${p.fd ? ' escuro' : ''}"${p.fd ? ` style="background:${E(p.fd)}"` : ''}><img src="${E(p.f)}" alt="${E(p.m + ' ' + p.n)}" loading="lazy" decoding="async"></span><span class="body"><span class="mk">${E(p.m)}</span><h3${ja ? ' lang="ja"' : ''}>${E(nome)}</h3>${sub}<span class="w">${E(p.r) || '&nbsp;'}</span></span></a><button type="button" class="fav" data-fav="${E(p.c)}" aria-pressed="false" aria-label="${T.fav}" title="${T.fav}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 5 6 5c2 0 3.3 1 4 2.2h4C14.7 6 16 5 18 5c3.3 0 5.1 3.4 3.6 6.8C19.5 16.4 12 21 12 21z"/></svg></button></article>`;
+    };
+    let mapa = null;
+    async function monta() {
+      const ids = lerIds();
+      if (!ids.length) { $('fv-grid').innerHTML = ''; $('fv-vazio').hidden = compartilhada ? false : false; $('fv-acoes').hidden = true; return; }
+      if (!mapa) { try { const r = await fetch(C.indice); mapa = new Map((await r.json()).map(p => [p.c, p])); } catch (e) { $('fv-vazio-t').textContent = T.erro; $('fv-vazio').hidden = false; return; } }
+      const itens = ids.map(x => mapa.get(x)).filter(Boolean);
+      $('fv-grid').innerHTML = itens.map(card).join('');
+      $('fv-vazio').hidden = itens.length > 0;
+      $('fv-acoes').hidden = compartilhada || !itens.length;
+      document.dispatchEvent(new Event('ajrender'));
+    }
+    if (compartilhada) {
+      const ids = lerIds();
+      if (ids.length) {
+        $('fv-banner').hidden = false; $('fv-banner-txt').textContent = T.banner.replace('#', String(ids.length)); $('fv-importar').textContent = T.salvarTudo;
+        $('fv-importar').addEventListener('click', () => {
+          const meus = window.ajFav.ler(); ids.slice().reverse().forEach(x => { if (!meus.includes(x)) meus.push(x); }); window.ajFav.gravar(meus); window.ajFav.pinta();
+          $('fv-banner-txt').innerHTML = `${E(T.salvou)} <a href="${E(C.base)}">${E(T.ver)}</a>`; $('fv-importar').hidden = true;
+        });
+      }
+      monta();
+    } else {
+      monta();
+      // ao desmarcar o coração, o card sai da lista
+      document.addEventListener('ajfav', e => { if (!e.detail.salvo) { document.querySelectorAll(`#fv-grid [data-fav="${CSS.escape(e.detail.id)}"]`).forEach(b => b.closest('.card').remove()); if (!$('fv-grid').children.length) monta(); } });
+      $('fv-copiar').addEventListener('click', async () => {
+        const l = window.ajFav.ler(); if (!l.length) return;
+        const url = `${location.origin}${C.base}?l=${l.map(encodeURIComponent).join(',')}`;
+        if (navigator.share) { navigator.share({ title: document.title, url }).catch(() => {}); return; }
+        const b = $('fv-copiar'), antes = b.textContent;
+        try { await navigator.clipboard.writeText(url); b.textContent = T.copiado; setTimeout(() => (b.textContent = antes), 2000); } catch (e) { prompt(T.copiar, url); }
+      });
+    }
+  </script>
+</Base>

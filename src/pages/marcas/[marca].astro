@@ -1,0 +1,12 @@
+---
+import ListaIscas from '../../views/ListaIscas.astro';
+import { marcas, iscasDaMarca, marcaJa, buscasJapao } from '../../lib/dados.js';
+import { textos, rota } from '../../lib/i18n.js';
+export function getStaticPaths() { return marcas.map(m => ({ params: { marca: m.slug }, props: { m } })); }
+const { m } = Astro.props;
+const lang = 'pt', T = textos(lang);
+const nome = lang === 'ja' ? marcaJa[m.slug] : m.nome;
+const lista = iscasDaMarca(m.slug);
+const jsonld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: T.iscasDa(nome), url: 'https://ajing.jigpedia.com' + rota(lang, `/marcas/${m.slug}/`), inLanguage: lang === 'ja' ? 'ja' : 'pt-BR' };
+---
+<ListaIscas lang={lang} titulo={T.iscasDa(nome)} desc={T.marcaDesc(nome, m.total)} caminho={`/marcas/${m.slug}/`} ativo="marcas" lista={lista} cabeca={nome} extra={buscasJapao(marcaJa[m.slug])} jsonld={jsonld} />

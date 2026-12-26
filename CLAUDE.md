@@ -11,3 +11,9 @@ Regras permanentes:
 - Mostrar prévia e discutir antes de mudar layout.
 - Nunca criar rota `*.jigpedia.com/*` ou `jigpedia.com/*` para o Worker deste projeto, nem Custom domain no apex jigpedia.com. O endereço do painel é um Custom domain EXATO de subdomínio, configurado no `wrangler.jsonc` deste projeto (ver docs/ECOSSISTEMA.md no repositório projeto-jig).
 - Não vender nem usar link afiliado sem decisão explícita do Nik (o Jigpedia não vende nada).
+
+Site (Fase 1, Astro): ver docs/FASE1-SITE.md.
+- Comandos: `npm run build` (gera `dist/`; o Worker publica essa pasta), `npm run dev`, `npm run validar` (dados) e `npm run dados` (regenera `data/consolidado/`).
+- O site lê só `data/consolidado/*.json`. Nunca editar esses arquivos à mão: mude `data/produtos`, `traducoes.json` ou as ferramentas e rode `npm run dados`.
+- PT na raiz, JA em `/ja/`. Toda frase nova de interface entra em `src/lib/i18n.js` nos dois idiomas no mesmo PR.
+- Limite de 20.000 arquivos por versão: conferir `find dist -type f | wc -l` antes de PR que adicione páginas.
