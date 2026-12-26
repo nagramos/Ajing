@@ -1,414 +1,301 @@
 [
  {
   "id": 13,
-  "nome": "Chop",
-  "nomeJa": "テトラワークス チョップ",
-  "tipo": "worm",
-  "alvo": "Aji e Mebaru",
-  "alvoJa": "アジ・メバル",
-  "preco": "¥660",
-  "spec": [
-   [
-    "Comprimento",
-    "35mm"
-   ],
-   [
-    "Na embalagem",
-    "12 unid."
-   ],
-   [
-    "Cores",
-    "24 no catálogo"
-   ]
-  ],
-  "pt": "Ligado ao aji muito escolado. Com o anel inclinado voltado para cima, afunda devagar; voltado para baixo, afunda mais rápido e sobe menos. De lado, deixa a correnteza virar o worm (deriva). Cauda plana que se mexe com movimentos mínimos da vara.",
-  "ja": "激スレアジ一撃スペシャル！！ 斜めのリングが上を向くようにセットすればスローフォール仕様、逆に下を向くようにすればフォール速度が速く、浮き上がりにくい設定で使うことが可能。左右のどちらかに向けてセットすれば、潮の流れによって反転させられるドリフト仕様にも！1つのワームでありながらジグヘッドの刺し方1つで様々な使い方が出来る優れ物となっている。フラットなテールは微細なロッドワークでも動く様になっているので、自在に操り狙ったアジを引きずりだす事ができる。ボディの後方に2本の深めのリブを設けたことで、抵抗なく吸い込んでく",
   "url": "https://www.duo-inc.co.jp/product/13",
-  "foto": "img/13.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/TW_chop_main-2.jpg",
+  "nome": "Chop",
+  "nomeCompleto": "TETRA WORKS Chop",
+  "nomeJa": "テトラワークス チョップ",
+  "categoria": [
+   "ライトゲーム",
+   "ソフトベイト",
+   "アジ・メバル"
+  ],
+  "preco": "¥660",
+  "coresN": 24,
+  "comprimento": "35mm",
+  "pecas": "12本入り",
+  "peso": null,
+  "tamanho": null,
+  "anzol": null,
+  "descricaoJa": "激スレアジ一撃スペシャル！！ 斜めのリングが上を向くようにセットすればスローフォール仕様、逆に下を向くようにすればフォール速度が速く、浮き上がりにくい設定で使うことが可能。左右のどちらかに向けてセットすれば、潮の流れによって反転させられるドリフト仕様にも！1つのワームでありながらジグヘッドの刺し方1つで様々な使い方が出来る優れ物となっている。フラットなテールは微細なロッドワークでも動く様になっているので、自在に操り狙ったアジを引きずりだす事ができる。ボディの後方に2本の深めのリブを設けたことで、抵抗なく吸い込んでくれる設計となっている。 S523 UVアカアミっこ",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/13",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス チョップ"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/TW_chop_main-2.jpg"
  },
  {
   "id": 14,
-  "nome": "Burny",
-  "nomeJa": "テトラワークス バーニー",
-  "tipo": "worm",
-  "alvo": "Aji e Mebaru",
-  "alvoJa": "アジ・メバル",
-  "preco": "¥660",
-  "spec": [
-   [
-    "Comprimento",
-    "42mm"
-   ],
-   [
-    "Na embalagem",
-    "12 unid."
-   ],
-   [
-    "Cores",
-    "23 no catálogo"
-   ]
-  ],
-  "pt": "Cauda dupla achatada. Em recolhimento as duas caudas ficam coladas e dão vibração sutil; na queda ou na pausa se abrem. Serve para água turva, aji ativo ou quando há muito aji mas poucas batidas.",
-  "ja": "アジ爆釣ツインテール 扁平ボディのツインテール形状。一見かなりアピールが強く見えると思うが、リトリーブ中はピタッとくっ付き、ツインテールならではの微波動アピール！さらにフォール中や止めた時には二本が離れてアピールもしてくれる。また、ツインテール形状のため、吸い込みも良く、アタルけど乗らない！そんな状況の時も活躍してくれる。濁りが強い時やアジの活性が高い時、大量のアジがいるのにアタリが遠いシチュエーションなど、様々なシチュエーションに対応！強めなロッドワークでは左右にスイングする様なアクションも演出できるので、喰わせ",
   "url": "https://www.duo-inc.co.jp/product/14",
-  "foto": "img/14.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/TW_burny_main-1.jpg",
+  "nome": "Burny",
+  "nomeCompleto": "TETRA WORKS Burny",
+  "nomeJa": "テトラワークス バーニー",
+  "categoria": [
+   "ライトゲーム",
+   "ソフトベイト",
+   "アジ・メバル"
+  ],
+  "preco": "¥660",
+  "coresN": 23,
+  "comprimento": "42mm",
+  "pecas": "12本入り",
+  "peso": null,
+  "tamanho": null,
+  "anzol": null,
+  "descricaoJa": "アジ爆釣ツインテール 扁平ボディのツインテール形状。一見かなりアピールが強く見えると思うが、リトリーブ中はピタッとくっ付き、ツインテールならではの微波動アピール！さらにフォール中や止めた時には二本が離れてアピールもしてくれる。また、ツインテール形状のため、吸い込みも良く、アタルけど乗らない！そんな状況の時も活躍してくれる。濁りが強い時やアジの活性が高い時、大量のアジがいるのにアタリが遠いシチュエーションなど、様々なシチュエーションに対応！強めなロッドワークでは左右にスイングする様なアクションも演出できるので、喰わせのナチュラルから魅せるハイアピールまで対応可能なオールラウンドモデルとなっている。",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/14",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス バーニー"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/TW_burny_main-1.jpg"
  },
  {
   "id": 15,
-  "nome": "Pipin",
-  "nomeJa": "テトラワークス ピピン",
-  "tipo": "worm",
-  "alvo": "Aji e Mebaru",
-  "alvoJa": "アジ・メバル",
-  "preco": "¥660",
-  "spec": [
-   [
-    "Comprimento",
-    "45mm"
-   ],
-   [
-    "Na embalagem",
-    "12 unid."
-   ],
-   [
-    "Cores",
-    "24 no catálogo"
-   ]
-  ],
-  "pt": "Reto para aji que engole inteiro. Corpo de seção quadrada que pega água, o que permite deriva. Dorso plano dá estabilidade e melhora o fisgamento; três anéis na ponta da cauda reagem com um pequeno atraso.",
-  "ja": "アジ丸呑み専用ストレート！！ パッと見るとありきたりなストレートワームとも見受けられる形状だが、このピピンのボディは四角い断面形状に設計しているため、水を受け抵抗が増し、ストレートワームでは、やりにくかったドリフトも可能になっている。また、背腹があるのも特徴的。フラットになっている背中面は姿勢の安定とフッキング率をUP！尻上がりとなっている腹面はテール姿勢の安定と水抜けの良さを考えて設計されている。テールの先端に付いた３つのリングはロッドアクションに反応し、ワンテンポ遅れて動く様になるため、より滑らかなナチュラルア",
   "url": "https://www.duo-inc.co.jp/product/15",
-  "foto": "img/15.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1722218503/TW_pipin.jpg",
+  "nome": "Pipin",
+  "nomeCompleto": "TETRA WORKS Pipin",
+  "nomeJa": "テトラワークス ピピン",
+  "categoria": [
+   "ライトゲーム",
+   "ソフトベイト",
+   "アジ・メバル"
+  ],
+  "preco": "¥660",
+  "coresN": 24,
+  "comprimento": "45mm",
+  "pecas": "12本入り",
+  "peso": null,
+  "tamanho": null,
+  "anzol": null,
+  "descricaoJa": "アジ丸呑み専用ストレート！！ パッと見るとありきたりなストレートワームとも見受けられる形状だが、このピピンのボディは四角い断面形状に設計しているため、水を受け抵抗が増し、ストレートワームでは、やりにくかったドリフトも可能になっている。また、背腹があるのも特徴的。フラットになっている背中面は姿勢の安定とフッキング率をUP！尻上がりとなっている腹面はテール姿勢の安定と水抜けの良さを考えて設計されている。テールの先端に付いた３つのリングはロッドアクションに反応し、ワンテンポ遅れて動く様になるため、より滑らかなナチュラルアクションを演出可能になっている。フォール中にもボディが折れ曲がらず、リアルなベイトフィッシュシルエットで沈むことでアジに違和感を与えません。 S503 しらすっこ",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/15",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス ピピン"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1722218503/TW_pipin.jpg"
  },
  {
   "id": 16,
-  "nome": "Deliy",
-  "nomeJa": "テトラワークス デリー",
-  "tipo": "worm",
-  "alvo": "Aji e Mebaru",
-  "alvoJa": "アジ・メバル",
-  "preco": "¥660",
-  "spec": [
-   [
-    "Comprimento",
-    "63mm"
-   ],
-   [
-    "Na embalagem",
-    "12 unid."
-   ],
-   [
-    "Cores",
-    "21 no catálogo"
-   ]
-  ],
-  "pt": "Reto de boa sucção para aji grande. Corpo afina até a cauda e se dobra bem, o que ajuda a sucção e o fisgamento. Corpo achatado, pode ser espetado na vertical ou na horizontal.",
-  "ja": "吸い込み抜群形状デカアジ一撃ストレート「デリー」誕生!! 大型アジ対応の新形状ワーム「デリー」一見ボリューム感があるような見た目にはしっかりとした理由がある。 ボディの途中からテールに向かって細くなり、ボディ後部にはシェイプを作ることにより、よく曲がる様になっている。この形状によりアジが吸い込みやすく、フッキングが抜群に決まりやすい。さらに、テール部サイドの小さなフィンは、動かしたい時には動き、喰わせのステイ時には止まるアクションも！ しっかりと水を受ける扁平ボディは縦刺し・横刺しと刺し方を変えればシチュエーション",
   "url": "https://www.duo-inc.co.jp/product/16",
-  "foto": "img/16.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1722217124/TW_Deliy_main.jpg",
+  "nome": "Deliy",
+  "nomeCompleto": "TETRA WORKS Deliy",
+  "nomeJa": "テトラワークス デリー",
+  "categoria": [
+   "ライトゲーム",
+   "ソフトベイト",
+   "アジ・メバル"
+  ],
+  "preco": "¥660",
+  "coresN": 21,
+  "comprimento": "63㎜",
+  "pecas": "12本",
+  "peso": null,
+  "tamanho": null,
+  "anzol": null,
+  "descricaoJa": "吸い込み抜群形状デカアジ一撃ストレート「デリー」誕生!! 大型アジ対応の新形状ワーム「デリー」一見ボリューム感があるような見た目にはしっかりとした理由がある。 ボディの途中からテールに向かって細くなり、ボディ後部にはシェイプを作ることにより、よく曲がる様になっている。この形状によりアジが吸い込みやすく、フッキングが抜群に決まりやすい。さらに、テール部サイドの小さなフィンは、動かしたい時には動き、喰わせのステイ時には止まるアクションも！ しっかりと水を受ける扁平ボディは縦刺し・横刺しと刺し方を変えればシチュエーションに合わせた使い方を選ぶことが出来る様な形状に仕上げている。",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/16",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス デリー"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1722217124/TW_Deliy_main.jpg"
  },
  {
   "id": 17,
-  "nome": "MOVVY",
-  "nomeJa": "テトラワークス モビー",
-  "tipo": "worm",
-  "alvo": "Aji e Mebaru",
-  "alvoJa": "アジ・メバル",
-  "preco": "¥660",
-  "spec": [
-   [
-    "Comprimento",
-    "50mm"
-   ],
-   [
-    "Na embalagem",
-    "10 unid."
-   ],
-   [
-    "Cores",
-    "13 no catálogo"
-   ]
-  ],
-  "pt": null,
-  "ja": "独自のモビーセッティングで新感覚モビームーブアクション！ 新感覚ソルトワーム「モビー」の登場。 ありそうでなかった“バイブレーションワーム”モビーは独自の形状により 誰でも簡単にプルプルとバイブレーションアクションをさせる事が可能になりました。 ピンテールやシャッドテールでは口を使わない魚も初めて見るこの波動にイチコロです！ わざとバランスを崩すようにボディはやや非対称にしていることにより ロッドアクションなしでも突発的な千鳥アクションをしてくれる為誰でも喰わせ間を作る事が出来ます！ テトラワークススナイプヘッドの",
   "url": "https://www.duo-inc.co.jp/product/17",
-  "foto": "img/17.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/01/TW_MOVVY_main.jpg",
+  "nome": "MOVVY",
+  "nomeCompleto": "TETRA WORKS MOVVY",
+  "nomeJa": "テトラワークス モビー",
+  "categoria": [
+   "ライトゲーム",
+   "ソフトベイト",
+   "アジ・メバル"
+  ],
+  "preco": "¥660",
+  "coresN": 13,
+  "comprimento": "50ｍｍ",
+  "pecas": "10本",
+  "peso": null,
+  "tamanho": null,
+  "anzol": null,
+  "descricaoJa": "独自のモビーセッティングで新感覚モビームーブアクション！ 新感覚ソルトワーム「モビー」の登場。 ありそうでなかった“バイブレーションワーム”モビーは独自の形状により 誰でも簡単にプルプルとバイブレーションアクションをさせる事が可能になりました。 ピンテールやシャッドテールでは口を使わない魚も初めて見るこの波動にイチコロです！ わざとバランスを崩すようにボディはやや非対称にしていることにより ロッドアクションなしでも突発的な千鳥アクションをしてくれる為誰でも喰わせ間を作る事が出来ます！ テトラワークススナイプヘッドのMサイズLサイズとの相性抜群です！ ノッコミメバルを是非「モビー」で！！",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/17",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス モビー"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/01/TW_MOVVY_main.jpg"
  },
  {
   "id": 18,
-  "nome": "GRAPPER",
-  "nomeJa": "テトラワークス グラッパー",
-  "tipo": "worm",
-  "alvo": "Peixes de fundo rochoso (根魚)",
-  "alvoJa": "根魚",
-  "preco": "¥660",
-  "spec": [
-   [
-    "Comprimento",
-    "45mm"
-   ],
-   [
-    "Na embalagem",
-    "10 unid."
-   ],
-   [
-    "Cores",
-    "13 no catálogo"
-   ]
-  ],
-  "pt": null,
-  "ja": "根魚大好きマイクログラブ「グラッパー」極薄テールなのにアピール抜群！ 特徴的な逆三角形ボディは綺麗に水流を受け流しスイミング姿勢を安定させることが出来ます。 極薄テールは少しのリトリーブでも動き根魚を魅了！尚且つフッキングもバッチリと決めることが出来ます！ テトラワークススナイプヘッドとの相性もバッチリでSサイズ〜Lサイズまで使用出来ます。 真冬の根魚ゲームに最適なマイクログラブ「グラッパー」を是非！！ S TAFF REPORT スタッフレポート TETRA WORKS GRAPPER を使用したレポート、または",
   "url": "https://www.duo-inc.co.jp/product/18",
-  "foto": "img/18.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/01/grapper_S505.jpg",
+  "nome": "GRAPPER",
+  "nomeCompleto": "TETRA WORKS GRAPPER",
+  "nomeJa": "テトラワークス グラッパー",
+  "categoria": [
+   "ライトゲーム",
+   "ソフトベイト",
+   "根魚"
+  ],
+  "preco": "¥660",
+  "coresN": 13,
+  "comprimento": "45mm",
+  "pecas": "10本",
+  "peso": null,
+  "tamanho": null,
+  "anzol": null,
+  "descricaoJa": "根魚大好きマイクログラブ「グラッパー」極薄テールなのにアピール抜群！ 特徴的な逆三角形ボディは綺麗に水流を受け流しスイミング姿勢を安定させることが出来ます。 極薄テールは少しのリトリーブでも動き根魚を魅了！尚且つフッキングもバッチリと決めることが出来ます！ テトラワークススナイプヘッドとの相性もバッチリでSサイズ〜Lサイズまで使用出来ます。 真冬の根魚ゲームに最適なマイクログラブ「グラッパー」を是非！！",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/18",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス グラッパー"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2019/01/grapper_S505.jpg"
  },
  {
   "id": 19,
-  "nome": "UBER",
-  "nomeJa": "テトラワークス ウーバー",
-  "tipo": "worm",
-  "alvo": "Aji e Mebaru",
-  "alvoJa": "アジ・メバル",
-  "preco": "¥660",
-  "spec": [
-   [
-    "Comprimento",
-    "50mm"
-   ],
-   [
-    "Na embalagem",
-    "10 unid."
-   ],
-   [
-    "Cores",
-    "13 no catálogo"
-   ]
-  ],
-  "pt": null,
-  "ja": "思わず飛びつく美波動シャッドテール「ウーバー」誕生！ この「ウーバー」はただのシャッドテールワームではない。様々なこだわりを込 め作り上げたワームとなる。 ボディはベイトフィッシュを連想させる尻上がり流線形ボディでボディ両サイドに凹みをデザイン。 この凹みで水流を捉え不用意なボディのスイングアクションを抑えスイム姿勢を安定させることが出来る。 テール部の下半面のみに設置したリブは捕食者が吸い込んだ時にしっかりと 口に収まるように設計。 リブがあることによりテールが受ける水流を抑えヒラヒラとテールのみがアピールし捕食",
   "url": "https://www.duo-inc.co.jp/product/19",
-  "foto": "img/19.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/TW_UBER_main.jpg",
+  "nome": "UBER",
+  "nomeCompleto": "TETRA WORKS UBER",
+  "nomeJa": "テトラワークス ウーバー",
+  "categoria": [
+   "ライトゲーム",
+   "ソフトベイト",
+   "アジ・メバル"
+  ],
+  "preco": "¥660",
+  "coresN": 13,
+  "comprimento": "50mm",
+  "pecas": "10本",
+  "peso": null,
+  "tamanho": null,
+  "anzol": null,
+  "descricaoJa": "思わず飛びつく美波動シャッドテール「ウーバー」誕生！ この「ウーバー」はただのシャッドテールワームではない。様々なこだわりを込 め作り上げたワームとなる。 ボディはベイトフィッシュを連想させる尻上がり流線形ボディでボディ両サイドに凹みをデザイン。 この凹みで水流を捉え不用意なボディのスイングアクションを抑えスイム姿勢を安定させることが出来る。 テール部の下半面のみに設置したリブは捕食者が吸い込んだ時にしっかりと 口に収まるように設計。 リブがあることによりテールが受ける水流を抑えヒラヒラとテールのみがアピールし捕食モードに誘い込む。",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/19",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス ウーバー"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/08/TW_UBER_main.jpg"
  },
  {
   "id": 20,
-  "nome": "BOKEBOKE",
-  "nomeJa": "テトラワークス ボケボケ",
-  "tipo": "worm",
-  "alvo": "Kurodai (garoupa-preta japonesa)",
-  "alvoJa": "クロダイ",
-  "preco": "¥660",
-  "spec": [
-   [
-    "Comprimento",
-    "48mm"
-   ],
-   [
-    "Na embalagem",
-    "6 unid."
-   ],
-   [
-    "Anzol",
-    "recomendado #6～#8"
-   ],
-   [
-    "Cores",
-    "8 no catálogo"
-   ]
-  ],
-  "pt": null,
-  "ja": "フリーリグにも最適！高浮力“エラストマー素材”採用！！ 高浮力“エラストマー素材” を採用している為、フリーリグやジグヘッドでもワームがボトムで立ち｢根掛かり｣を軽減。 更にボトムでチヌが食べやすい姿勢となる為、｢ガッチリとバイト｣してきます。 フォール中・ズル引き中には｢ボケボケの脚｣がブルブルと動き、まさに甲殻類が逃げ惑う波動を演出！ また、伸びのある素材(エラストマー)の為、天敵の｢フグアタック｣でもワームがボロボロになるリスクも軽減されます。 CEOダイアリー プライバシーポリシー 会社概要 リクルート お",
   "url": "https://www.duo-inc.co.jp/product/20",
-  "foto": "img/20.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/10/TW_BOKEBOKE_main_2.jpg",
+  "nome": "BOKEBOKE",
+  "nomeCompleto": "TETRA WORKS BOKEBOKE",
+  "nomeJa": "テトラワークス ボケボケ",
+  "categoria": [
+   "ライトゲーム",
+   "ソフトベイト",
+   "クロダイ"
+  ],
+  "preco": "¥660",
+  "coresN": 8,
+  "comprimento": "48mm",
+  "pecas": "6本",
+  "peso": null,
+  "tamanho": null,
+  "anzol": "推奨フック/#6～#8",
+  "descricaoJa": "フリーリグにも最適！高浮力“エラストマー素材”採用！！ 高浮力“エラストマー素材” を採用している為、フリーリグやジグヘッドでもワームがボトムで立ち｢根掛かり｣を軽減。 更にボトムでチヌが食べやすい姿勢となる為、｢ガッチリとバイト｣してきます。 フォール中・ズル引き中には｢ボケボケの脚｣がブルブルと動き、まさに甲殻類が逃げ惑う波動を演出！ また、伸びのある素材(エラストマー)の為、天敵の｢フグアタック｣でもワームがボロボロになるリスクも軽減されます。",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/20",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス ボケボケ"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/10/TW_BOKEBOKE_main_2.jpg"
  },
  {
   "id": 161,
-  "nome": "Jam",
-  "nomeJa": "テトラワークス ジャム",
-  "tipo": "worm",
-  "alvo": "Aji e Mebaru",
-  "alvoJa": "アジ・メバル",
-  "preco": "¥660",
-  "spec": [
-   [
-    "Comprimento",
-    "76mm"
-   ],
-   [
-    "Na embalagem",
-    "12 unid."
-   ],
-   [
-    "Cores",
-    "19 no catálogo"
-   ]
-  ],
-  "pt": null,
-  "ja": "大型アジを狙う為に 設計された3inワーム 斜めリブはジグヘッドの刺し方の違いによる使用法が可能。 リブの形状は抵抗を受けたい前半は大きめ、深く吸い込ませたいボディ後半は小さめの設計。 サイドからみると4：6のバランスでくびれを設置。 この形状変化は、誘いのアクション後、アジが捕食し易い姿勢を取り、吸い込みの際フックのすぐ後ろまで折れ曲がる様になっている。 さらに、テールの先端部にのみボリュームを持たせ、フォール・リフト中にテール先端部だけがプルプルと動きバイトに持ち込みます。 また、フックを刺す位置にはワームの裂",
   "url": "https://www.duo-inc.co.jp/product/161",
-  "foto": "img/161.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1723771824/TW_Jam_main.jpg",
+  "nome": "Jam",
+  "nomeCompleto": "TETRAWORKS Jam",
+  "nomeJa": "テトラワークス ジャム",
+  "categoria": [
+   "ライトゲーム",
+   "ソフトベイト",
+   "アジ・メバル"
+  ],
+  "preco": "¥660",
+  "coresN": 19,
+  "comprimento": "76㎜",
+  "pecas": "12本入り",
+  "peso": null,
+  "tamanho": null,
+  "anzol": null,
+  "descricaoJa": "大型アジを狙う為に 設計された3inワーム 斜めリブはジグヘッドの刺し方の違いによる使用法が可能。 リブの形状は抵抗を受けたい前半は大きめ、深く吸い込ませたいボディ後半は小さめの設計。 サイドからみると4：6のバランスでくびれを設置。 この形状変化は、誘いのアクション後、アジが捕食し易い姿勢を取り、吸い込みの際フックのすぐ後ろまで折れ曲がる様になっている。 さらに、テールの先端部にのみボリュームを持たせ、フォール・リフト中にテール先端部だけがプルプルと動きバイトに持ち込みます。 また、フックを刺す位置にはワームの裂け・ズレを軽減するリブも設置。 従来のテトラワークス製品と同じマテリアルでありながらボディコア部のみ硬め。 ロングワームで起き易いワームの絡みつきを抑える為と、アクション後の姿勢をよくする為である。",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/161",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス ジャム"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1723771824/TW_Jam_main.jpg"
  },
  {
   "id": 162,
-  "nome": "Fuse",
-  "nomeJa": "テトラワークス ヒューズ",
-  "tipo": "worm",
-  "alvo": "Aji e Mebaru",
-  "alvoJa": "アジ・メバル",
-  "preco": "¥660",
-  "spec": [
-   [
-    "Comprimento",
-    "40mm"
-   ],
-   [
-    "Na embalagem",
-    "12 unid."
-   ],
-   [
-    "Cores",
-    "19 no catálogo"
-   ]
-  ],
-  "pt": null,
-  "ja": "キレキレダートがアジを狂わし捕食スイッチON！ 食い渋るアジにはダートアクションが効果的。 キレのあるダートアクションで捕食スイッチを入れアジを狂わし、喰わせのステイでバイトに持ち込む。 使い方はワインドと同じ様に、少しのラインスラッグを作りロッドで弾く様にアクションさせ、喰わせのステイはラインを張らず緩めずのゼロテン状態がオススメ。 テール形状はフィッシュテールで、ダート時には尾びれを振り逃げ惑うベイトフィッシュを演出。 また、テール上部のみを幅広くしており、フォール中もテールがなびく様になっている。 マテリアル",
   "url": "https://www.duo-inc.co.jp/product/162",
-  "foto": "img/162.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1724824400/TW_FUSE_main.jpg",
+  "nome": "Fuse",
+  "nomeCompleto": "TETRAWORKS Fuse",
+  "nomeJa": "テトラワークス ヒューズ",
+  "categoria": [
+   "ライトゲーム",
+   "ソフトベイト",
+   "アジ・メバル"
+  ],
+  "preco": "¥660",
+  "coresN": 19,
+  "comprimento": "40㎜",
+  "pecas": "12本",
+  "peso": null,
+  "tamanho": null,
+  "anzol": null,
+  "descricaoJa": "キレキレダートがアジを狂わし捕食スイッチON！ 食い渋るアジにはダートアクションが効果的。 キレのあるダートアクションで捕食スイッチを入れアジを狂わし、喰わせのステイでバイトに持ち込む。 使い方はワインドと同じ様に、少しのラインスラッグを作りロッドで弾く様にアクションさせ、喰わせのステイはラインを張らず緩めずのゼロテン状態がオススメ。 テール形状はフィッシュテールで、ダート時には尾びれを振り逃げ惑うベイトフィッシュを演出。 また、テール上部のみを幅広くしており、フォール中もテールがなびく様になっている。 マテリアルは従来のテトラワークスアジワームと比べ硬く設定し、アクション時のエラーを軽減。",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/162",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス ヒューズ"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1724824400/TW_FUSE_main.jpg"
  },
  {
   "id": 21,
-  "nome": "SnipHead",
-  "nomeJa": "テトラワークス スナイプヘッド",
-  "tipo": "jighead",
-  "alvo": "Aji e Mebaru",
-  "alvoJa": "アジ・メバル",
-  "preco": "¥605",
-  "spec": [
-   [
-    "Anzol",
-    "SS／12.5mm, S／14.5mm, M／17.5mm, L／19.5mm"
-   ]
-  ],
-  "pt": "Anzol japonês com cabeça de formato exclusivo, amassado no corpo para dar brilho (flash) e segurar o worm sem deslizar. Olhal interno e boca aberta para fisgar com pouco movimento de vara.",
-  "ja": "唯一無二！！ 完全オリジナルの日本製フックは胴打ち加工がされているので、\bフラッシング効果があり、クリアー系カラーとの相性抜群！さらに幅広部分がワームをホールドし、ズレを軽減できる。こだわりの\b内側に入ったアイの角度・オープンゲイプは絶妙なバランスで設計され少しのロッドワークでもフッキングする。まさに全てが計算しつくされた唯一無二のジグヘッドとなっている。 ■サイズ/SS:12.5mm、S:14.5ｍｍ、M:17.5ｍｍ、L:19.5ｍｍ　■入数/5本　■本体価格 : ¥506(税込) SS　0.15g、0.3g、",
   "url": "https://www.duo-inc.co.jp/product/21",
-  "foto": "img/21.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/TW_sniphead-3.jpg",
+  "nome": "SnipHead",
+  "nomeCompleto": "TETRA WORKS SnipHead",
+  "nomeJa": "テトラワークス スナイプヘッド",
+  "categoria": [
+   "ライトゲーム",
+   "フック・アクセサリー",
+   "アジ・メバル"
+  ],
+  "preco": "¥605",
+  "coresN": 0,
+  "comprimento": null,
+  "pecas": "5本入り",
+  "peso": "0.15 g a 3.0 g",
+  "tamanho": "SS 12.5 mm / S 14.5 mm / M 17.5 mm / L 19.5 mm",
+  "anzol": null,
+  "descricaoJa": "唯一無二！！ 完全オリジナルの日本製フックは胴打ち加工がされているので、\bフラッシング効果があり、クリアー系カラーとの相性抜群！さらに幅広部分がワームをホールドし、ズレを軽減できる。こだわりの\b内側に入ったアイの角度・オープンゲイプは絶妙なバランスで設計され少しのロッドワークでもフッキングする。まさに全てが計算しつくされた唯一無二のジグヘッドとなっている。 ■サイズ/SS:12.5mm、S:14.5ｍｍ、M:17.5ｍｍ、L:19.5ｍｍ ■入数/5本 ■本体価格 : ¥506(税込) SS 0.15g、0.3g、0.5g、0.8g、1.0g S 0.3g、0.5g、0.8g、1.0g M 0.3g、0.5g、0.8g、1.0g、1.2g、1.5g L 0.3g、0.5g、0.8g、1.0g、1.5g、1.2g、1.8g、2.0g、2.5g、3.0g",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/21",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス スナイプヘッド"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/TW_sniphead-3.jpg"
  },
  {
   "id": 22,
-  "nome": "PeasHead",
-  "nomeJa": "テトラワークス ピースヘッド",
-  "tipo": "jighead",
-  "alvo": "Aji e Mebaru",
-  "alvoJa": "アジ・メバル",
-  "preco": "¥605",
-  "spec": [
-   [
-    "Na embalagem",
-    "5 unid."
-   ],
-   [
-    "Peso",
-    "0.3g～3.0g"
-   ],
-   [
-    "Tamanhos",
-    "SS/S/M/L"
-   ]
-  ],
-  "pt": "Cabeça em formato de ervilha, mais larga na frente. Mantém o rumo em linha reta, ao contrário da SnipHead (boa em deriva). Fácil de manter na profundidade, indicada para quem começa no ajing.",
-  "ja": "グリーンピースの様なお豆型形状 !! 楕円形状のヘッドは水を受ける正面側の面は広くなっており、しっかりとした抵抗感を感じられる。 真横側の面は円形状となっている為、横からの流れの抵抗を受け流せる。 ドリフトが得意なスナイプヘッドとは真逆の直進性に優れたヘッド形状となっている為、 初めてアジングを行う方でもレンジをキープしやすく扱いやすい。 ■サイズ/SS:12.5mm、S:14.5ｍｍ、M:17.5ｍｍ、L:19.5ｍｍ　■入数/5本　■本体価格 /¥506(税込) SS　0.3g/0.5g/0.8g/1.0g S",
   "url": "https://www.duo-inc.co.jp/product/22",
-  "foto": "img/22.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/TW_Peashead_main-1.jpg",
+  "nome": "PeasHead",
+  "nomeCompleto": "TETRA WORKS PeasHead",
+  "nomeJa": "テトラワークス ピースヘッド",
+  "categoria": [
+   "ライトゲーム",
+   "フック・アクセサリー",
+   "アジ・メバル"
+  ],
+  "preco": "¥605",
+  "coresN": 0,
+  "comprimento": null,
+  "pecas": "5本",
+  "peso": "0.3 g a 3.0 g",
+  "tamanho": "SS 12.5 mm / S 14.5 mm / M 17.5 mm / L 19.5 mm",
+  "anzol": null,
+  "descricaoJa": "グリーンピースの様なお豆型形状 !! 楕円形状のヘッドは水を受ける正面側の面は広くなっており、しっかりとした抵抗感を感じられる。 真横側の面は円形状となっている為、横からの流れの抵抗を受け流せる。 ドリフトが得意なスナイプヘッドとは真逆の直進性に優れたヘッド形状となっている為、 初めてアジングを行う方でもレンジをキープしやすく扱いやすい。 ■サイズ/SS:12.5mm、S:14.5ｍｍ、M:17.5ｍｍ、L:19.5ｍｍ ■入数/5本 ■本体価格 /¥506(税込) SS 0.3g/0.5g/0.8g/1.0g S 0.3g/0.5g/0.8g/1.0g/1.2g/1.5g M 0.3g/0.5g/0.8g/1.0g/1.2g/1.5g L 1.5g/2.0g/2.5g/3.0g",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/22",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス ピースヘッド"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2022/09/TW_Peashead_main-1.jpg"
  },
  {
   "id": 166,
-  "nome": "SnipHead TG",
-  "nomeJa": "テトラワークス スナイプヘッド TG",
-  "tipo": "jighead",
-  "alvo": "Aji e Mebaru",
-  "alvoJa": "アジ・メバル",
-  "preco": "¥770～¥1,100",
-  "spec": [
-   [
-    "Na embalagem",
-    "0.5g～3.0g: 3 unid. / 5.0g: 2 unid."
-   ],
-   [
-    "Peso",
-    "0.5～5.0g"
-   ],
-   [
-    "Anzol",
-    "SS/S/M/L"
-   ]
-  ],
-  "pt": null,
-  "ja": "スモールシルエット・高比重・高感度 従来のスナイプヘッドと同様の八の字型を採用。 横からの流れの影響を受けるフラット面があるためドリフトも可能。 高比重タングステン合金を使用し、鉛に比べて約30%シルエットが小さく、キャスト時の抵抗が少ない為、飛距離も伸ばす事が出来る。 硬度の高いタングステン素材で、ボトムタッチやアジからのバイトも高感度に感じ取ることが出来る。 フックは従来のスナイプヘッド同様の金針フックを採用している為掛かりも抜群。 タングステンモデルの出番が多いディープエリアに対応するヘビーウエイトもラインナ",
   "url": "https://www.duo-inc.co.jp/product/166",
-  "foto": "img/166.jpg",
-  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1731132098/TW_snipheadTG_main.jpg",
+  "nome": "SnipHead TG",
+  "nomeCompleto": "TETRA WORKS SnipHead TG",
+  "nomeJa": "テトラワークス スナイプヘッド TG",
+  "categoria": [
+   "ライトゲーム",
+   "フック・アクセサリー",
+   "アジ・メバル"
+  ],
+  "preco": "¥770～¥1,100",
+  "coresN": 0,
+  "comprimento": null,
+  "pecas": "0.5g～3.0g: 3本 / 5.0g: 2本",
+  "peso": "0.5～5.0g",
+  "tamanho": null,
+  "anzol": "SS/S/M/L",
+  "descricaoJa": "スモールシルエット・高比重・高感度 従来のスナイプヘッドと同様の八の字型を採用。 横からの流れの影響を受けるフラット面があるためドリフトも可能。 高比重タングステン合金を使用し、鉛に比べて約30%シルエットが小さく、キャスト時の抵抗が少ない為、飛距離も伸ばす事が出来る。 硬度の高いタングステン素材で、ボトムタッチやアジからのバイトも高感度に感じ取ることが出来る。 フックは従来のスナイプヘッド同様の金針フックを採用している為掛かりも抜群。 タングステンモデルの出番が多いディープエリアに対応するヘビーウエイトもラインナップに登場！ ■サイズ/ SS(0.5g/0.8g/1.0g/1.2g/1.5g) S(0.5g/0.8g/1.0g/1.2g/1.5g/2.0g) M(0.5g/0.8g/1.0g/1.2g/1.5g/2.0g/2.5g/3.0g/5.0g) L(2.0g/2.5g/3.0g/5.0g) ■本体価格 : 0.5g/0.８g ： ¥700（税込¥770） 1.0g/1.2g ： ¥730（税込¥803） 1.5g ： ¥760（税込¥836） 2.0g ： ¥800（税込¥880） 2.5g ： ¥850（税込¥935） 3.0g ： ¥900（税込¥990） 5.0g ： ¥1,000（税込¥1,100）",
   "marca": "duo-tetraworks",
   "chave": "duo-tetraworks/166",
-  "marcaNome": "DUO · TETRA WORKS",
-  "busca": "デュオ テトラワークス スナイプヘッド TG"
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/products/main_images/1731132098/TW_snipheadTG_main.jpg"
  }
 ]

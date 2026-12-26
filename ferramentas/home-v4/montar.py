@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Monta a home do Light Game a partir do catálogo completo.
+"""Monta a home do Light Game a partir do dado único do site.
 
-Entrada: a lista D de prototipo/index.html, data/fotos-manifesto.json e modelo.html.
+Entrada: data/consolidado/iscas.json (gerado por ferramentas/consolidar.py) e modelo.html.
 Saída (pasta escolhida): index.html, dados.js, fontes/, img/ e, com --baixar, fotos/.
 A prévia publicada usa --previa --baixar --pacotes (poucos arquivos; fotos carregadas por marca).
 
+  python3 ferramentas/consolidar.py                               # antes: atualiza o dado único
   python3 ferramentas/home-v4/montar.py SAIDA --previa --baixar   # prévia com fotos locais
   python3 ferramentas/home-v4/montar.py prototipo-home           # site: fotos do R2
 """
@@ -22,52 +23,15 @@ ap.add_argument('--baixar', action='store_true', help='baixa as fotos do R2 para
 a = ap.parse_args()
 saida = pathlib.Path(a.saida)
 
-html = (RAIZ / 'prototipo/index.html').read_text(encoding='utf8')
-ini = html.index('[', re.search(r'const D=\[', html).start())
-D, _ = json.JSONDecoder().raw_decode(html[ini:])
-fotos = json.loads((RAIZ / 'data/fotos-manifesto.json').read_text(encoding='utf8'))
+D = json.loads((RAIZ / 'data/consolidado/iscas.json').read_text(encoding='utf8'))
 
-# nome curto para chips e cards; o nome completo (com a linha) aparece na ficha
-CURTO = {'DUO · TETRA WORKS': 'DUO', 'Gamakatsu (Yoihime)': 'Gamakatsu', 'odz (Dohitomi)': 'odz', 'Arukazik Japan': 'Arukazik'}
-ALVO = {'Mebaru e Aji': 'Aji e Mebaru'}
-
-
-def sem_marca(nome, marca):
-    """Tira a marca repetida do começo do nome (o card já mostra a marca)."""
-    curto = re.sub(r'^%s\s+' % re.escape(marca), '', nome, flags=re.I)
-    return curto or nome
-
-
-def resumo(spec):
-    """Uma linha para o card: tamanho; sem tamanho, peso."""
-    d = dict(spec)
-    for k in ('Comprimento', 'Tamanho', 'Tamanhos', 'Peso', 'Pesos'):
-        v = d.get(k)
-        if not v:
-            continue
-        partes = v.split(' / ')
-        if len(partes) > 2:
-            return f'{partes[0]} a {partes[-1]}'
-        itens = v.split(', ')
-        if len(itens) > 2:
-            return f'{itens[0]} a {itens[-1]}'
-        return v
-    return ''
-
-
-out, sem_foto = [], []
+out = []
 for p in D:
-    f = fotos.get(p['chave'], {}).get('r2')
-    if not f:
-        sem_foto.append(p['chave'])
-        continue
-    m = CURTO.get(p['marcaNome'], p['marcaNome'])
     out.append(dict(
-        n=sem_marca(p['nome'], m), nj=p['nomeJa'], m=m, ml=p['marcaNome'], t=p['tipo'], k0=p['chave'],
-        f=f'fotos/{p["chave"]}.webp' if a.previa else f, r2=f, r=resumo(p['spec']), al=ALVO.get(p['alvo'], p['alvo']),
-        sp=p['spec'], pr=p['preco'], pt=p['pt'], ja=p['ja'], u=p['url'], b=p['busca']))
-if sem_foto:
-    sys.exit(f'sem foto no manifesto: {sem_foto}')
+        n=p['nomeCurto'], nj=p['nomeJa'], m=p['marca'], ml=p['marcaNome'], t=p['tipo'], k0=p['chave'],
+        f=f'fotos/{p["chave"]}.webp' if a.previa else p['foto'], r2=p['foto'], r=p['resumoCard'], al=p['alvo'],
+        sp=p['spec'], pr=p['preco'] or ('preço aberto' if p['precoAberto'] else ''), pt=p['pt'], ja=p['jaCurto'] or '',
+        u=p['url'], b=p['busca']))
 
 saida.mkdir(parents=True, exist_ok=True)
 for pasta in ('fontes', 'img'):

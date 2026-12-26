@@ -634,7 +634,9 @@
    600
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/mellow-ring.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/mellow-ring.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#0d0d0d"
  },
  "jackall/pekering": {
   "produto": "PEKERING",
@@ -647,7 +649,9 @@
    600
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/pekering.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/pekering.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#151515"
  },
  "jackall/pekering_tidemax": {
   "produto": "PEKERING TIDE MAX",
@@ -660,7 +664,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/pekering_tidemax.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/pekering_tidemax.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#414041"
  },
  "jackall/peketail-tidepepper-2": {
   "produto": "PEKETAIL TIDEPEPPER 2\"",
@@ -673,7 +679,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/peketail-tidepepper-2.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/peketail-tidepepper-2.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#424143"
  },
  "jackall/amiami": {
   "produto": "AMIAMI",
@@ -686,7 +694,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/amiami.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/amiami.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#4c4a4c"
  },
  "jackall/tidebeat": {
   "produto": "TIDEBEAT",
@@ -699,7 +709,9 @@
    600
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/tidebeat.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/tidebeat.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#383639"
  },
  "jackall/tidecurly": {
   "produto": "TIDE CURLY",
@@ -712,7 +724,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/tidecurly.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/tidecurly.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#1e1d22"
  },
  "jackall/kibikibinago": {
   "produto": "キビキビナ～ゴ2\"",
@@ -725,7 +739,9 @@
    530
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/kibikibinago.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/kibikibinago.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#454344"
  },
  "jackall/deka-kibinago-4755": {
   "produto": "DEKAキビナ～ゴ2.5\"",
@@ -738,7 +754,9 @@
    553
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/deka-kibinago-4755.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/deka-kibinago-4755.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#514f51"
  },
  "jackall/lghead-type-swim": {
   "produto": "LG HEAD Type SWIM",
@@ -751,7 +769,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/lghead-type-swim.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/lghead-type-swim.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#383a3f"
  },
  "jackall/lghead-type-swim_thick-shaft": {
   "produto": "LG HEAD Type SWIM 太軸",
@@ -764,7 +784,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/lghead-type-swim_thick-shaft.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/lghead-type-swim_thick-shaft.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#343336"
  },
  "jackall/lghead-type-dart": {
   "produto": "LG HEAD Type DART",
@@ -777,7 +799,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/lghead-type-dart.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/lghead-type-dart.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#2d2b2e"
  },
  "jackall/lghead-type-tg": {
   "produto": "LG HEAD Type TG",
@@ -790,7 +814,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/lghead-type-tg.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/lghead-type-tg.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#3c3b3f"
  },
  "jackall/tideringhead": {
   "produto": "TIDE RING HEAD",
@@ -803,7 +829,9 @@
    590
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/tideringhead.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/tideringhead.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#3d3b3c"
  },
  "jackall/ajimamemicro_jh": {
   "produto": "AJIMAMEMICRO JIGHEAD",
@@ -816,7 +844,9 @@
    431
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall/ajimamemicro_jh.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall/ajimamemicro_jh.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#303032"
  },
  "ecogear/aji_shokunin_aji_must": {
   "produto": "Aji Must",
@@ -829,7 +859,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/ecogear/aji_shokunin_aji_must.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/ecogear/aji_shokunin_aji_must.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#205464"
  },
  "ecogear/aji_shokunin_aji_must-lb": {
   "produto": "Aji Must Lb",
@@ -842,7 +874,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/ecogear/aji_shokunin_aji_must-lb.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/ecogear/aji_shokunin_aji_must-lb.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#205464"
  },
  "ecogear/aji_shokunin_soft_sansun": {
   "produto": "Soft Sansun",
@@ -855,7 +889,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/ecogear/aji_shokunin_soft_sansun.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/ecogear/aji_shokunin_soft_sansun.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#265969"
  },
  "ecogear/mebaru_shokunin_mebadart": {
   "produto": "Mebadart",
@@ -868,7 +904,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/ecogear/mebaru_shokunin_mebadart.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/ecogear/mebaru_shokunin_mebadart.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#743c36"
  },
  "ecogear/mebaru_shokunin_minnow_ss": {
   "produto": "Minnow Ss",
@@ -881,7 +919,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/ecogear/mebaru_shokunin_minnow_ss.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/ecogear/mebaru_shokunin_minnow_ss.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#863b36"
  },
  "ecogear/mebaru_shokunin_power_shirasu": {
   "produto": "Power Shirasu",
@@ -894,7 +934,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/ecogear/mebaru_shokunin_power_shirasu.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/ecogear/mebaru_shokunin_power_shirasu.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#863b36"
  },
  "ecogear/mebaru_shokunin_straw_tail_grub": {
   "produto": "Straw Tail Grub",
@@ -907,7 +949,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/ecogear/mebaru_shokunin_straw_tail_grub.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/ecogear/mebaru_shokunin_straw_tail_grub.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#863b36"
  },
  "ecogear/ecogear_jukusei_aqua_katsu-aji_straight": {
   "produto": "Jukusei Aqua Katsu Aji Straight",
@@ -1206,7 +1250,9 @@
    599
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/xesta/creepy-hog.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/xesta/creepy-hog.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#4f4b51"
  },
  "xesta/star-head-touch-down": {
   "produto": "Star Head Touch Down",
@@ -1284,7 +1330,9 @@
    459
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/xesta/barret-rib-head.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/xesta/barret-rib-head.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#17191a"
  },
  "keitech/easy-shaker": {
   "produto": "Easy Shaker",
@@ -1349,7 +1397,9 @@
    400
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/briliant12.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/briliant12.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#231717"
  },
  "tict/briliant18": {
   "produto": "ブリリアント 1.8インチ",
@@ -1375,7 +1425,9 @@
    400
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/briliant2.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/briliant2.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#231717"
  },
  "tict/briliant25": {
   "produto": "ブリリアント 2.5インチ",
@@ -1388,7 +1440,9 @@
    400
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/briliant25.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/briliant25.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#231717"
  },
  "tict/briliant3": {
   "produto": "ブリリアント 3.0インチ",
@@ -1414,7 +1468,9 @@
    400
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/ajibokko15.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/ajibokko15.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#231717"
  },
  "tict/ajibokko25": {
   "produto": "アジボッコ 2.5インチ",
@@ -1427,7 +1483,9 @@
    400
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/ajibokko25.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/ajibokko25.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#231717"
  },
  "tict/metabo15": {
   "produto": "メタボブリリアント 1.5インチ",
@@ -1440,7 +1498,9 @@
    400
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/metabo15.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/metabo15.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#231717"
  },
  "tict/bombshad15": {
   "produto": "ボムシャッド 1.5インチ",
@@ -1453,7 +1513,9 @@
    400
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/bombshad15.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/bombshad15.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#241818"
  },
  "tict/gyopin17": {
   "produto": "ギョピン 1.7インチ",
@@ -1466,7 +1528,9 @@
    400
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/gyopin17.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/gyopin17.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#231717"
  },
  "tict/peekaboo22": {
   "produto": "ピーカーブー 2.2インチ",
@@ -1479,7 +1543,9 @@
    400
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/peekaboo22.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/peekaboo22.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#231717"
  },
  "tict/fisitnude27": {
   "produto": "フィジット ヌード 2.7インチ",
@@ -1492,7 +1558,9 @@
    400
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/fisitnude27.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/fisitnude27.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#231717"
  },
  "tict/fisitnude37": {
   "produto": "フィジットヌード 3.7インチ",
@@ -1518,7 +1586,9 @@
    400
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/azisuta.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/azisuta.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#181d17"
  },
  "tict/azisutatg": {
   "produto": "アジスタ TG",
@@ -1531,7 +1601,9 @@
    200
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/tict/azisutatg.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/tict/azisutatg.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#22488a"
  },
  "tict/bullhead": {
   "produto": "BULL HEAD  [ブルヘッド]",
@@ -1622,7 +1694,9 @@
    322
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/octpus30.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/octpus30.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#302c2e"
  },
  "34-thirty-four/plankton": {
   "produto": "PLANKTON",
@@ -1791,7 +1865,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/zerogra-head.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/34-thirty-four/zerogra-head.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#131312"
  },
  "34-thirty-four/the-mame": {
   "produto": "ザ豆",
@@ -1869,7 +1945,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/dreemup/maccam.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/dreemup/maccam.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#252424"
  },
  "dreemup/deka-maccam": {
   "produto": "DEKA maccam",
@@ -1895,7 +1973,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/dreemup/glilin.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/dreemup/glilin.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#313332"
  },
  "dreemup/dart8": {
   "produto": "DART8",
@@ -1908,7 +1988,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/dreemup/dart8.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/dreemup/dart8.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#515252"
  },
  "dreemup/petit-shad": {
   "produto": "Petit SHAD",
@@ -1921,7 +2003,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/dreemup/petit-shad.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/dreemup/petit-shad.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#2b2b2b"
  },
  "dreemup/pixy-shad": {
   "produto": "Pixy SHAD",
@@ -1947,7 +2031,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/dreemup/lean-shad.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/dreemup/lean-shad.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#5b5b5b"
  },
  "dreemup/dorizarie": {
   "produto": "DORIZARIE",
@@ -1960,7 +2046,9 @@
    450
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/dreemup/dorizarie.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/dreemup/dorizarie.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#4d4d4d"
  },
  "dreemup/dd-head25": {
   "produto": "DD-HEAD25",
@@ -2168,7 +2256,9 @@
    350
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/clearblue/sikorohead_soku.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/clearblue/sikorohead_soku.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#0351a3"
  },
  "clearblue/saikoroheadmini": {
   "produto": "サイコロヘッドMini",
@@ -2220,7 +2310,9 @@
    484
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/clearblue/saikorohead_tough-tg.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/clearblue/saikorohead_tough-tg.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#691e1e"
  },
  "clearblue/saikorohead_aceex": {
   "produto": "サイコロヘッドACE-EX",
@@ -2233,7 +2325,9 @@
    463
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/clearblue/saikorohead_aceex.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/clearblue/saikorohead_aceex.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#7b3d8f"
  },
  "clearblue/saikorohead_acetgex": {
   "produto": "サイコロヘッドACE TG EX",
@@ -2285,7 +2379,9 @@
    484
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/clearblue/saikorohead_jr-tg.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/clearblue/saikorohead_jr-tg.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#1d472f"
  },
  "clearblue/pechankohead_tgex": {
   "produto": "ぺちゃんこヘッドTG EX",
@@ -3234,7 +3330,9 @@
    114
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/needle.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/needle.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#010101"
  },
  "bait-breath/needle-real-fry": {
   "produto": "Needle Real Fry 2\"",
@@ -3247,7 +3345,9 @@
    180
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/needle-real-fry.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/needle-real-fry.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#6b671e"
  },
  "bait-breath/fish-tail-sw": {
   "produto": "Fish Tail SW",
@@ -3260,7 +3360,9 @@
    603
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/fish-tail-sw.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/fish-tail-sw.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#3e3d3e"
  },
  "bait-breath/ikacyu": {
   "produto": "Ikacyu",
@@ -3273,7 +3375,9 @@
    441
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/ikacyu.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/ikacyu.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#0a0105"
  },
  "bait-breath/fish-tail-ringer": {
   "produto": "Fish Tail Ringer 2\"",
@@ -3299,7 +3403,9 @@
    474
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/aj-r.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/bait-breath/aj-r.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#5e2e52"
  },
  "bait-breath/st-r": {
   "produto": "ST-R 2.1\"",
@@ -3637,7 +3743,9 @@
    703
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/reins/w1130.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/reins/w1130.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#3d3b39"
  },
  "reins/w1131": {
   "produto": "チビアジアダー 再入荷",
@@ -3767,7 +3875,9 @@
    703
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/reins/w1294.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/reins/w1294.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#363a3c"
  },
  "reins/w1319": {
   "produto": "O.S.Pコラボワーム ドライブS.AJ　追加カラー",
@@ -3780,7 +3890,9 @@
    703
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/reins/w1319.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/reins/w1319.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#1d1e21"
  },
  "reins/w1350": {
   "produto": "2.5”アジシラッシュMID",
@@ -3819,7 +3931,9 @@
    499
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/reins/w563.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/reins/w563.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#3e3b3a"
  },
  "reins/w566": {
   "produto": "アジアダースキニー",
@@ -4092,7 +4206,9 @@
    703
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/reins/w990.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/reins/w990.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#292827"
  },
  "progre/aji-milk-streamer20": {
   "produto": "Aji Milk Streamer 20",
@@ -4144,7 +4260,9 @@
    560
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/progre/mega-milk-noodle.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/progre/mega-milk-noodle.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#000000"
  },
  "progre/bb-micro-search": {
   "produto": "Bug-Bullet Micro Search",
@@ -4222,7 +4340,9 @@
    452
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/progre/mega-milk-krill.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/progre/mega-milk-krill.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#000000"
  },
  "progre/mega-milk-jaco": {
   "produto": "Mega Milk Jaco",
@@ -4248,7 +4368,9 @@
    284
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/progre/bb-search-l.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/progre/bb-search-l.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#070707"
  },
  "progre/bb-sureajie": {
   "produto": "Bug-Bullet Sureajie",
@@ -4742,7 +4864,9 @@
    675
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/mizar/terns-head.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/mizar/terns-head.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#424344"
  },
  "smith/mpensolid": {
   "produto": "Smith Mebapen Solid",
@@ -5158,7 +5282,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/abbey-solid-55s.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/abbey-solid-55s.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#282928"
  },
  "jackall-plug/abbey-pencil-slim60s": {
   "produto": "Jackall Abbey Pencil Slim 60S",
@@ -5171,7 +5297,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/abbey-pencil-slim60s.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/abbey-pencil-slim60s.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#272628"
  },
  "jackall-plug/abbey-minnow-38sf": {
   "produto": "Jackall Abbey Minnow 38SF",
@@ -5184,7 +5312,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/abbey-minnow-38sf.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/abbey-minnow-38sf.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#373739"
  },
  "jackall-plug/riserbait-004": {
   "produto": "Jackall Riserbait 004",
@@ -5197,7 +5327,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/riserbait-004.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/riserbait-004.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#595759"
  },
  "jackall-plug/muteballminnow": {
   "produto": "Jackall Muteball Minnow 38F",
@@ -5210,7 +5342,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/muteballminnow.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/muteballminnow.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#302f30"
  },
  "jackall-plug/mutepencil": {
   "produto": "Jackall Muteball Pencil 38F",
@@ -5223,7 +5357,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/mutepencil.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/jackall-plug/mutepencil.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#353436"
  },
  "bassday/beat-eat-47s": {
   "produto": "Bassday Beat Eat 47S",
@@ -5405,7 +5541,9 @@
    600
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/nanovib.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/nanovib.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#5b5a5d"
  },
  "metal-grandes/nanodrop": {
   "produto": "Jackall Nanodrop",
@@ -5418,7 +5556,9 @@
    533
   ],
   "copiadoEm": "2026-12-25",
-  "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/nanodrop.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/nanodrop.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#343335"
  },
  "metal-grandes/range-metal-32es": {
   "produto": "Bassday Range Metal 32ES",
@@ -5912,7 +6052,9 @@
    432
   ],
   "copiadoEm": "2026-12-26",
-  "r2": "https://fotos-ajing.jigpedia.com/q34plug/link50.webp"
+  "r2": "https://fotos-ajing.jigpedia.com/q34plug/link50.webp",
+  "fundoEscuro": true,
+  "fundoCor": "#030302"
  },
  "magbite-plug/baron-dor": {
   "produto": "Magbite Baron d'Or",
