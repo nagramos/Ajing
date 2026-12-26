@@ -1,0 +1,383 @@
+[
+ {
+  "slug": "daiwa",
+  "nome": "DAIWA",
+  "nomeCompleto": "DAIWA",
+  "total": 54,
+  "tipos": {
+   "worm": 26,
+   "jighead": 9,
+   "plug": 17,
+   "metal": 2
+  }
+ },
+ {
+  "slug": "reins",
+  "nome": "Reins",
+  "nomeCompleto": "Reins",
+  "total": 41,
+  "tipos": {
+   "jighead": 4,
+   "worm": 37
+  }
+ },
+ {
+  "slug": "issei-umitaro",
+  "nome": "Issei Umitaro",
+  "nomeCompleto": "Issei Umitaro",
+  "total": 26,
+  "tipos": {
+   "worm": 10,
+   "jighead": 12,
+   "plug": 3,
+   "metal": 1
+  }
+ },
+ {
+  "slug": "clear-blue",
+  "nome": "Clear Blue",
+  "nomeCompleto": "Clear Blue",
+  "total": 25,
+  "tipos": {
+   "worm": 12,
+   "jighead": 12,
+   "plug": 1
+  }
+ },
+ {
+  "slug": "34",
+  "nome": "34",
+  "nomeCompleto": "34",
+  "total": 23,
+  "tipos": {
+   "worm": 13,
+   "jighead": 8,
+   "plug": 2
+  }
+ },
+ {
+  "slug": "jackall",
+  "nome": "JACKALL",
+  "nomeCompleto": "JACKALL",
+  "total": 23,
+  "tipos": {
+   "worm": 9,
+   "jighead": 6,
+   "plug": 6,
+   "metal": 2
+  }
+ },
+ {
+  "slug": "aqua-wave",
+  "nome": "Aqua Wave",
+  "nomeCompleto": "Aqua Wave",
+  "total": 22,
+  "tipos": {
+   "worm": 13,
+   "jighead": 3,
+   "plug": 5,
+   "metal": 1
+  }
+ },
+ {
+  "slug": "duo",
+  "nome": "DUO",
+  "nomeCompleto": "DUO · TETRA WORKS",
+  "total": 21,
+  "tipos": {
+   "worm": 10,
+   "jighead": 3,
+   "plug": 7,
+   "metal": 1
+  }
+ },
+ {
+  "slug": "tict",
+  "nome": "TICT",
+  "nomeCompleto": "TICT",
+  "total": 21,
+  "tipos": {
+   "worm": 13,
+   "jighead": 6,
+   "metal": 1,
+   "plug": 1
+  }
+ },
+ {
+  "slug": "magbite",
+  "nome": "Magbite",
+  "nomeCompleto": "Magbite",
+  "total": 20,
+  "tipos": {
+   "worm": 13,
+   "jighead": 5,
+   "plug": 2
+  }
+ },
+ {
+  "slug": "azzurro",
+  "nome": "Azzurro",
+  "nomeCompleto": "Azzurro",
+  "total": 18,
+  "tipos": {
+   "worm": 17,
+   "jighead": 1
+  }
+ },
+ {
+  "slug": "ecogear",
+  "nome": "ECOGEAR",
+  "nomeCompleto": "ECOGEAR",
+  "total": 16,
+  "tipos": {
+   "worm": 12,
+   "jighead": 4
+  }
+ },
+ {
+  "slug": "major-craft",
+  "nome": "MAJOR CRAFT",
+  "nomeCompleto": "MAJOR CRAFT",
+  "total": 14,
+  "tipos": {
+   "worm": 2,
+   "jighead": 5,
+   "plug": 2,
+   "metal": 5
+  }
+ },
+ {
+  "slug": "smith",
+  "nome": "Smith",
+  "nomeCompleto": "Smith",
+  "total": 14,
+  "tipos": {
+   "plug": 14
+  }
+ },
+ {
+  "slug": "dreem-up",
+  "nome": "Dreem-Up",
+  "nomeCompleto": "Dreem-Up",
+  "total": 13,
+  "tipos": {
+   "worm": 8,
+   "jighead": 5
+  }
+ },
+ {
+  "slug": "progre",
+  "nome": "Progre",
+  "nomeCompleto": "Progre",
+  "total": 13,
+  "tipos": {
+   "worm": 8,
+   "jighead": 5
+  }
+ },
+ {
+  "slug": "yarie",
+  "nome": "Yarie",
+  "nomeCompleto": "Yarie",
+  "total": 12,
+  "tipos": {
+   "worm": 4,
+   "jighead": 8
+  }
+ },
+ {
+  "slug": "gamakatsu",
+  "nome": "Gamakatsu",
+  "nomeCompleto": "Gamakatsu (Yoihime)",
+  "total": 11,
+  "tipos": {
+   "worm": 6,
+   "jighead": 5
+  }
+ },
+ {
+  "slug": "xesta",
+  "nome": "XESTA",
+  "nomeCompleto": "XESTA",
+  "total": 11,
+  "tipos": {
+   "worm": 6,
+   "jighead": 4,
+   "metal": 1
+  }
+ },
+ {
+  "slug": "bassday",
+  "nome": "Bassday",
+  "nomeCompleto": "Bassday",
+  "total": 10,
+  "tipos": {
+   "plug": 9,
+   "metal": 1
+  }
+ },
+ {
+  "slug": "bait-breath",
+  "nome": "Bait Breath",
+  "nomeCompleto": "Bait Breath",
+  "total": 8,
+  "tipos": {
+   "worm": 8
+  }
+ },
+ {
+  "slug": "owner",
+  "nome": "Owner",
+  "nomeCompleto": "Owner",
+  "total": 8,
+  "tipos": {
+   "jighead": 8
+  }
+ },
+ {
+  "slug": "palms",
+  "nome": "PALMS",
+  "nomeCompleto": "PALMS",
+  "total": 8,
+  "tipos": {
+   "plug": 5,
+   "metal": 3
+  }
+ },
+ {
+  "slug": "rudie-s",
+  "nome": "Rudie's",
+  "nomeCompleto": "Rudie's",
+  "total": 8,
+  "tipos": {
+   "plug": 3,
+   "metal": 4,
+   "jighead": 1
+  }
+ },
+ {
+  "slug": "jungle-gym",
+  "nome": "Jungle Gym",
+  "nomeCompleto": "Jungle Gym",
+  "total": 7,
+  "tipos": {
+   "jighead": 6,
+   "metal": 1
+  }
+ },
+ {
+  "slug": "arukazik",
+  "nome": "Arukazik",
+  "nomeCompleto": "Arukazik Japan",
+  "total": 6,
+  "tipos": {
+   "jighead": 4,
+   "worm": 2
+  }
+ },
+ {
+  "slug": "megabass",
+  "nome": "Megabass",
+  "nomeCompleto": "Megabass",
+  "total": 6,
+  "tipos": {
+   "plug": 5,
+   "metal": 1
+  }
+ },
+ {
+  "slug": "hayabusa",
+  "nome": "Hayabusa",
+  "nomeCompleto": "Hayabusa",
+  "total": 5,
+  "tipos": {
+   "jighead": 1,
+   "metal": 4
+  }
+ },
+ {
+  "slug": "odz",
+  "nome": "odz",
+  "nomeCompleto": "odz (Dohitomi)",
+  "total": 5,
+  "tipos": {
+   "jighead": 5
+  }
+ },
+ {
+  "slug": "ima",
+  "nome": "ima",
+  "nomeCompleto": "ima",
+  "total": 4,
+  "tipos": {
+   "plug": 3,
+   "metal": 1
+  }
+ },
+ {
+  "slug": "keitech",
+  "nome": "KEITECH",
+  "nomeCompleto": "KEITECH",
+  "total": 4,
+  "tipos": {
+   "worm": 4
+  }
+ },
+ {
+  "slug": "blueblue",
+  "nome": "BlueBlue",
+  "nomeCompleto": "BlueBlue",
+  "total": 3,
+  "tipos": {
+   "worm": 1,
+   "jighead": 1,
+   "metal": 1
+  }
+ },
+ {
+  "slug": "jackson",
+  "nome": "Jackson",
+  "nomeCompleto": "Jackson",
+  "total": 3,
+  "tipos": {
+   "metal": 1,
+   "plug": 2
+  }
+ },
+ {
+  "slug": "zipbaits",
+  "nome": "Zipbaits",
+  "nomeCompleto": "Zipbaits",
+  "total": 2,
+  "tipos": {
+   "plug": 2
+  }
+ },
+ {
+  "slug": "mizar",
+  "nome": "Mizar",
+  "nomeCompleto": "Mizar",
+  "total": 1,
+  "tipos": {
+   "jighead": 1
+  }
+ },
+ {
+  "slug": "monsoon",
+  "nome": "Monsoon",
+  "nomeCompleto": "Monsoon",
+  "total": 1,
+  "tipos": {
+   "worm": 1
+  }
+ },
+ {
+  "slug": "tackle-house",
+  "nome": "Tackle House",
+  "nomeCompleto": "Tackle House",
+  "total": 1,
+  "tipos": {
+   "metal": 1
+  }
+ }
+]

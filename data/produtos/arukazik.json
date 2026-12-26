@@ -11,11 +11,22 @@
   ],
   "url": "https://arukazik.com/jackupper/",
   "fotoOrigem": "https://arukazik.com/wp/wp-content/uploads/2019/10/jackupper_top.jpg",
-  "descricaoJa": "",
+  "descricaoJa": "『Ar.ヘッドジャックアッパー』は、鯵を釣るために生み出されたエサ釣用の“アジ鈎”をベースに、アジング用ジグヘッドとして進化させました。フッキング性能の向上をはかるだけでなく、アジが吸込みやすく上顎に刺さりやすいように設計。【鯵には、“アジ鈎”!!】それがアルカジックジャパンの導き出した結論です！ ●ファインワイヤー採用により、鋭い刺さりと吸込みの良さを実現。貫通性に優れ、フッキング時の総合強度を確保 ●アジ鈎をベースにした形状は、フックポイントをネムらせることで、吸込まれすぎても上顎にフッキングしやすい設計",
   "resumo": {
    "tamanho": [],
-   "pesoG": [],
-   "anzol": [],
+   "pesoG": [
+    "0.4",
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.3",
+    "1.5"
+   ],
+   "anzol": [
+    "#6",
+    "#8",
+    "#10"
+   ],
    "pecas": [],
    "precoMin": null,
    "precoMax": null
@@ -32,11 +43,17 @@
   ],
   "url": "https://arukazik.com/jackupperhv/",
   "fotoOrigem": "https://arukazik.com/wp/wp-content/uploads/2019/10/jackupperhv_main.jpg",
-  "descricaoJa": "",
+  "descricaoJa": "アジを強く意識した『ジャックアッパー』の形状をベースに細さと強度の最大公約数から導き出した線径のワイヤーを採用。フィールドから導き出したウエイトの2.0g・2.5g・3.5gをラインアップ。例えば、激流のボトム付近で「ストーン」とした縦の動きにしか反応しない、セレクティブなパターンの大型アジを攻略するためのアイテムです。また、ジャックアッパーの鋭く刺さるフッキング性能を継承。",
   "resumo": {
    "tamanho": [],
-   "pesoG": [],
-   "anzol": [],
+   "pesoG": [
+    "2.0",
+    "2.5",
+    "3.5"
+   ],
+   "anzol": [
+    "#7"
+   ],
    "pecas": [],
    "precoMin": null,
    "precoMax": null
@@ -53,11 +70,19 @@
   ],
   "url": "https://arukazik.com/roundrock/",
   "fotoOrigem": "https://arukazik.com/wp/wp-content/uploads/2021/04/roundrock-img.jpg",
-  "descricaoJa": "",
+  "descricaoJa": "鈎は魚との唯一の接点！だからこそ信頼のおけるものを使いたい。魚をかけることを追求し、研究しつくされて生まれてきた様々な「鈎」。しかし、奇をてらうようなカタチのものは時の流れと共に淘汰されていきます。理にかなっているからこそ、スタンダードとして存在する。『ラウンドロック』のコンセプトは、ここにあるのです。",
   "resumo": {
    "tamanho": [],
-   "pesoG": [],
-   "anzol": [],
+   "pesoG": [
+    "0.4",
+    "0.6",
+    "1.0",
+    "1.5"
+   ],
+   "anzol": [
+    "#4",
+    "#6"
+   ],
    "pecas": [],
    "precoMin": null,
    "precoMax": null
@@ -74,11 +99,23 @@
   ],
   "url": "https://arukazik.com/multirock/",
   "fotoOrigem": "https://arukazik.com/wp/wp-content/uploads/2019/10/multirock_top.jpg",
-  "descricaoJa": "",
+  "descricaoJa": "ライトゲームでは、実に様々なターゲットと出会うことが出来ます。アジ、メバルはもちろん、サバやカマス、小型の根魚など、ライトゲームは多くの魚たちと触れ合います。魚種ごとの食性や、時には同魚種でもコンディションの違いによって異なるアプローチを求められるシーンは決して少なくありません。『マルチロック』のヘッドに備えた2つのアイは、そんな幅広いライトゲームシーンに対応する「拡張性」を発揮します。",
   "resumo": {
    "tamanho": [],
-   "pesoG": [],
-   "anzol": [],
+   "pesoG": [
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.3",
+    "1.5",
+    "2.0",
+    "3.0",
+    "5.0"
+   ],
+   "anzol": [
+    "#4",
+    "#6"
+   ],
    "pecas": [],
    "precoMin": null,
    "precoMax": null

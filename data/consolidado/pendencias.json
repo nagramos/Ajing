@@ -1,0 +1,1376 @@
+[
+ {
+  "chave": "duo-tetraworks/18",
+  "nome": "GRAPPER",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Peixes de fundo rochoso (根魚)"
+ },
+ {
+  "chave": "duo-tetraworks/20",
+  "nome": "BOKEBOKE",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Kurodai (garoupa-preta japonesa)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/nmoyr33",
+  "nome": "Gekkabijin Chibiuo 42",
+  "tipo": "nota de revisão",
+  "detalhe": "Peso 14 g conforme a tabela oficial (標準自重, 9 cores, todas iguais). Conferido na página em 26/12/2026; valor alto para 42 mm, então vale revisar antes de destacar o peso na ficha."
+ },
+ {
+  "chave": "daiwa-gekkabijin/1iim8a8",
+  "nome": "Gekka Bijin Bibibeam Kiwami",
+  "tipo": "foto muito larga",
+  "detalhe": "750×239 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/du5dyjs",
+  "nome": "Gekkabijin Beam Stick Kiwami",
+  "tipo": "foto muito larga",
+  "detalhe": "750×184 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/8o6exan",
+  "nome": "Gekkabijin Chibi Roll",
+  "tipo": "foto muito larga",
+  "detalhe": "900×257 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/9lbocwr",
+  "nome": "Gekkabijin Hedge",
+  "tipo": "foto muito larga",
+  "detalhe": "900×231 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/a2mroil",
+  "nome": "Gekkabijin Ajing Beam",
+  "tipo": "foto muito larga",
+  "detalhe": "750×218 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/h5ky4ug",
+  "nome": "Gekkabijin Ajing Beam Batikon Custom",
+  "tipo": "foto muito larga",
+  "detalhe": "750×229 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/g6pqtb4",
+  "nome": "Gekkabijin Ajingbeam FAT",
+  "tipo": "foto muito larga",
+  "detalhe": "750×161 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/epecxf5",
+  "nome": "Gekkabijin Beamstick",
+  "tipo": "foto muito larga",
+  "detalhe": "750×149 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/rr8e0og",
+  "nome": "Gekkabijin Dual Beam",
+  "tipo": "nota de revisão",
+  "detalhe": "Tabela oficial: as 3 últimas cores vêm sem tamanho/入数/素材; valem os da linha de cima (conferido na página em 26/12/2026)."
+ },
+ {
+  "chave": "daiwa-gekkabijin/jjoiu5n",
+  "nome": "Gekkabijin Pin Beam",
+  "tipo": "foto muito larga",
+  "detalhe": "900×263 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/acnbnh1",
+  "nome": "Gekkabijin Shirasubeam",
+  "tipo": "foto muito larga",
+  "detalhe": "750×139 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/u2rumzj",
+  "nome": "Aji Hunter Worm Ring",
+  "tipo": "foto muito larga",
+  "detalhe": "750×233 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/9nozpei",
+  "nome": "Aji Hunter Worm Shirasu",
+  "tipo": "foto muito larga",
+  "detalhe": "750×220 px (proporção > 3:1)"
+ },
+ {
+  "chave": "daiwa-gekkabijin/c3bsecb",
+  "nome": "Mebaru Hunter Worm Shad",
+  "tipo": "foto muito larga",
+  "detalhe": "750×191 px (proporção > 3:1)"
+ },
+ {
+  "chave": "jackall/tideringhead",
+  "nome": "Tide Ring HEAD",
+  "tipo": "texto PT curto",
+  "detalhe": "Cabeça de zinco."
+ },
+ {
+  "chave": "ecogear/aji_shokunin_aji_must",
+  "nome": "Aji Must",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/aji_shokunin_aji_must-lb",
+  "nome": "Aji Must Lb",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/aji_shokunin_soft_sansun",
+  "nome": "Soft Sansun",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/mebaru_shokunin_mebadart",
+  "nome": "Mebadart",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/mebaru_shokunin_minnow_ss",
+  "nome": "Minnow Ss",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/mebaru_shokunin_power_shirasu",
+  "nome": "Power Shirasu",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/mebaru_shokunin_straw_tail_grub",
+  "nome": "Straw Tail Grub",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/ecogear_jukusei_aqua_katsu-aji_straight",
+  "nome": "Jukusei Aqua Katsu Aji Straight",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/ecogear_jukusei_aqua_katsu-aji_komushi",
+  "nome": "Jukusei Aqua Katsu Aji Komushi",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/ecogear_jukusei_aqua_katsu-mebaru_minnow",
+  "nome": "Jukusei Aqua Katsu Mebaru Minnow",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/ecogear-jukusei-aqua-shirasu",
+  "nome": "Jukusei Aqua Shirasu",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/ecogear_jukusei_aqua_st_grub",
+  "nome": "Jukusei Aqua St Grub",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/aji_chon_head",
+  "nome": "Aji Chon Head",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/shirasu_head",
+  "nome": "Shirasu Head",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/shirasu_head_fine",
+  "nome": "Shirasu Head Fine",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/ecogear_jig_head",
+  "nome": "Ecogear Jig Head",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "xesta/velvet-star-2022",
+  "nome": "Velvet Star 2022",
+  "tipo": "foto pequena",
+  "detalhe": "300×300 px"
+ },
+ {
+  "chave": "xesta/ajing-needle-2022",
+  "nome": "Ajing Needle 2022",
+  "tipo": "foto pequena",
+  "detalhe": "300×300 px"
+ },
+ {
+  "chave": "xesta/creepy-hog",
+  "nome": "Creepy Hog",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "xesta/creepy-hog",
+  "nome": "Creepy Hog",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Chinu e Rockfish"
+ },
+ {
+  "chave": "xesta/bullet-rib-head-tg",
+  "nome": "Bullet Rib Head TG",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "keitech/swing-impact",
+  "nome": "Swing Impact",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Modelo de bass, tamanhos pequenos em light game"
+ },
+ {
+  "chave": "keitech/shad-impact",
+  "nome": "Shad Impact",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Modelo de bass, tamanhos pequenos em light game"
+ },
+ {
+  "chave": "keitech/crazy-flapper",
+  "nome": "Crazy Flapper",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Modelo de bass, tamanhos pequenos em light game"
+ },
+ {
+  "chave": "tict/briliant12",
+  "nome": "Brilliant 1.2",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/briliant18",
+  "nome": "Brilliant 1.8",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/briliant2",
+  "nome": "Brilliant 2",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/briliant25",
+  "nome": "Brilliant 2.5",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/briliant3",
+  "nome": "Brilliant 3.0",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/ajibokko15",
+  "nome": "Ajibokko 1.5",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/ajibokko25",
+  "nome": "Ajibokko 2.5",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/metabo15",
+  "nome": "Metabo Brilliant 1.5",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/bombshad15",
+  "nome": "Bomb Shad 1.5",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/gyopin17",
+  "nome": "Gyopin 1.7",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/peekaboo22",
+  "nome": "Peek-a-Boo 2.2",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/fisitnude27",
+  "nome": "Fizit Nude 2.7",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/fisitnude37",
+  "nome": "Fizit Nude 3.7",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/azisutatg",
+  "nome": "Azista! TG",
+  "tipo": "foto muito larga",
+  "detalhe": "700×200 px (proporção > 3:1)"
+ },
+ {
+  "chave": "tict/bullhead",
+  "nome": "Bull Head",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "tict/mebasuta",
+  "nome": "Mebasta!",
+  "tipo": "foto muito larga",
+  "detalhe": "700×200 px (proporção > 3:1)"
+ },
+ {
+  "chave": "tict/mebasuta_vc",
+  "nome": "Mebasta! Bachikon",
+  "tipo": "foto muito larga",
+  "detalhe": "700×200 px (proporção > 3:1)"
+ },
+ {
+  "chave": "tict/carokabura",
+  "nome": "Caro Kabura",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "34-thirty-four/jr",
+  "nome": "Jr. 1.3",
+  "tipo": "foto muito larga",
+  "detalhe": "700×150 px (proporção > 3:1)"
+ },
+ {
+  "chave": "34-thirty-four/octpus",
+  "nome": "Octopus 1.8",
+  "tipo": "foto muito larga",
+  "detalhe": "700×150 px (proporção > 3:1)"
+ },
+ {
+  "chave": "34-thirty-four/medusa",
+  "nome": "Medusa 2.8",
+  "tipo": "foto muito larga",
+  "detalhe": "700×150 px (proporção > 3:1)"
+ },
+ {
+  "chave": "34-thirty-four/seadragon",
+  "nome": "Sea Dragon 3.0",
+  "tipo": "foto muito larga",
+  "detalhe": "900×299 px (proporção > 3:1)"
+ },
+ {
+  "chave": "34-thirty-four/beady",
+  "nome": "Beady 3.0",
+  "tipo": "foto muito larga",
+  "detalhe": "900×290 px (proporção > 3:1)"
+ },
+ {
+  "chave": "34-thirty-four/komame",
+  "nome": "Komame-chan",
+  "tipo": "foto muito larga",
+  "detalhe": "900×276 px (proporção > 3:1)"
+ },
+ {
+  "chave": "34-thirty-four/bkhead",
+  "nome": "B.K Head",
+  "tipo": "foto muito larga",
+  "detalhe": "900×200 px (proporção > 3:1)"
+ },
+ {
+  "chave": "dreemup/maccam",
+  "nome": "maccam",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/deka-maccam",
+  "nome": "DEKA maccam",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/glilin",
+  "nome": "GLILIN",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/dart8",
+  "nome": "DART8",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/petit-shad",
+  "nome": "Petit SHAD",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/pixy-shad",
+  "nome": "Pixy SHAD",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/lean-shad",
+  "nome": "Lean SHAD",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/dorizarie",
+  "nome": "DORIZARIE",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/dd-head25",
+  "nome": "DD-HEAD25",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/peaky-head",
+  "nome": "PEAKY-HEAD",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/masa-head-dart",
+  "nome": "MOSA-HEAD/DART",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/mosa-head-pro",
+  "nome": "MOSA-HEAD/PRO",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "dreemup/mosa-head-giga",
+  "nome": "MOSA-HEAD/GIGA",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/ajeel2-0inch",
+  "nome": "Ajeel（アジール）2.0inch",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/fuwari-1-8inch",
+  "nome": "フワリー1.8inch",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/kunoji-1-2inch",
+  "nome": "クノジー1.2inch",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/rexy2-0inch",
+  "nome": "Rexy（レクシー）2.0inch",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/ringbonbon1-6inch",
+  "nome": "リングボンボン1.6inch",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/ringbonbon2-8inch",
+  "nome": "リングボンボン2.8inch",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/sexy-b3-0",
+  "nome": "セクシービー3.0inch",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/sexy-bsupersoft_2inch",
+  "nome": "Sexy-B SuperSoft（セクシービースーパーソフト）2.0inch",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/sexy-bsupersoft_2inch",
+  "nome": "Sexy-B SuperSoft（セクシービースーパーソフト）2.0inch",
+  "tipo": "foto muito larga",
+  "detalhe": "591×105 px (proporção > 3:1)"
+ },
+ {
+  "chave": "clearblue/shaddy-2inch",
+  "nome": "シャッディー2.0inch",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/mizoon2-0",
+  "nome": "ミゾーン2.0インチ",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/namii2-0",
+  "nome": "ナミィ2.0インチ",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/curlymonster2-0inch",
+  "nome": "CurlyMonster（カーリーモンスター）2.0inch",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/sikorohead",
+  "nome": "サイコロヘッド",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/sikorohead_soku",
+  "nome": "サイコロヘッドSOKU",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/saikoroheadmini",
+  "nome": "サイコロヘッドMini",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/saikorohead_jr",
+  "nome": "サイコロヘッドJr",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/saikorohead_jr-tg",
+  "nome": "サイコロヘッドJr-TG",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/saikorohead_fine",
+  "nome": "サイコロヘッドFine",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/saikorohead_tough",
+  "nome": "サイコロヘッドTough",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/saikorohead_tough-tg",
+  "nome": "サイコロヘッドTough-TG",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "clearblue/saikorohead_aceex",
+  "nome": "サイコロヘッドACE-EX",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "issei-umitaro/956",
+  "nome": "Jaco Bug",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Rockfish"
+ },
+ {
+  "chave": "issei-umitaro/64977",
+  "nome": "Han-Han Trailer",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Rockfish"
+ },
+ {
+  "chave": "issei-umitaro/66828",
+  "nome": "Neuo Mushi Heavy Salt",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Rockfish"
+ },
+ {
+  "chave": "issei-umitaro/523",
+  "nome": "Neuo Dama",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Rockfish"
+ },
+ {
+  "chave": "issei-umitaro/71009",
+  "nome": "Neuo Dama L.G. Football",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Rockfish"
+ },
+ {
+  "chave": "issei-umitaro/66970",
+  "nome": "Neuo Dama Kobari",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Rockfish"
+ },
+ {
+  "chave": "issei-umitaro/519",
+  "nome": "Swimming Neuo Dama",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Rockfish"
+ },
+ {
+  "chave": "issei-umitaro/515",
+  "nome": "Neuo Dama Spin",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Rockfish"
+ },
+ {
+  "chave": "issei-umitaro/515",
+  "nome": "Neuo Dama Spin",
+  "tipo": "jighead acima de 9 g",
+  "detalhe": "até 28 g (a regra de 9 g do dono vale para metal; conferir se este entra)"
+ },
+ {
+  "chave": "yarie/Ajibaku18",
+  "nome": "Ajibaku Worm 1.8",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "yarie/Ajibaku20",
+  "nome": "Ajibaku Worm 2.0",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "yarie/Ajibaku28",
+  "nome": "Ajibaku Worm 2.8",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "yarie/AmiBaits09",
+  "nome": "Ami Baits 0.9",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "yarie/Hook_567AjimebagachJHND",
+  "nome": "Ajimeba Gachi JH ND",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "yarie/Hook_615MiniminiJH",
+  "nome": "Minimini JH Neo Keeper",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "yarie/Hook_616_619MebaryHayagakeJH",
+  "nome": "Mebary Hayagake JH",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "yarie/Hook_617MebaryBarblessJH",
+  "nome": "Mebary Barbless JH",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "yarie/Hook_634_635AjimebaRiderJH",
+  "nome": "Ajimeba Rider JH",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "yarie/Hook_637AjimebaGachiJH",
+  "nome": "Ajimeba Gachi JH",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "yarie/Hook_645_646AjibakuJH",
+  "nome": "Ajibaku JH",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "yarie/Hook_647AjimebaAmiJH",
+  "nome": "Ajimeba Ami JH",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "aqua-wave/aw-lock-head",
+  "nome": "A.W. LOCK HEAD",
+  "tipo": "jighead acima de 9 g",
+  "detalhe": "até 10 g (a regra de 9 g do dono vale para metal; conferir se este entra)"
+ },
+ {
+  "chave": "azzurro/4549106082214",
+  "nome": "Tetsuwan Light Game Worm AZW-N",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079931",
+  "nome": "Tetsuwan Light Game Worm AZW-M",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079870",
+  "nome": "Tetsuwan Light Game Worm AZW-L",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079818",
+  "nome": "Tetsuwan Light Game Worm AZW-K",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079757",
+  "nome": "Tetsuwan Light Game Worm AZW-J",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079696",
+  "nome": "Tetsuwan Light Game Worm AZW-I",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079634",
+  "nome": "Tetsuwan Light Game Worm AZW-H",
+  "tipo": "card sem medida",
+  "detalhe": "não há tamanho, peso, anzol nem embalagem na fonte coletada"
+ },
+ {
+  "chave": "azzurro/4549106079634",
+  "nome": "Tetsuwan Light Game Worm AZW-H",
+  "tipo": "sem spec",
+  "detalhe": "nenhuma medida estruturada"
+ },
+ {
+  "chave": "azzurro/4549106079634",
+  "nome": "Tetsuwan Light Game Worm AZW-H",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079573",
+  "nome": "Tetsuwan Light Game Worm AZW-G",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079511",
+  "nome": "Tetsuwan Light Game Worm AZW-F",
+  "tipo": "card sem medida",
+  "detalhe": "não há tamanho, peso, anzol nem embalagem na fonte coletada"
+ },
+ {
+  "chave": "azzurro/4549106079511",
+  "nome": "Tetsuwan Light Game Worm AZW-F",
+  "tipo": "sem spec",
+  "detalhe": "nenhuma medida estruturada"
+ },
+ {
+  "chave": "azzurro/4549106079511",
+  "nome": "Tetsuwan Light Game Worm AZW-F",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079450",
+  "nome": "Tetsuwan Light Game Worm AZW-E",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079399",
+  "nome": "Tetsuwan Light Game Worm AZW-D",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079337",
+  "nome": "Tetsuwan Light Game Worm AZW-C",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079276",
+  "nome": "Tetsuwan Light Game Worm AZW-B",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106079214",
+  "nome": "Tetsuwan Light Game Worm AZW-A",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106085710",
+  "nome": "Tetsuwan Light Premium",
+  "tipo": "card sem medida",
+  "detalhe": "não há tamanho, peso, anzol nem embalagem na fonte coletada"
+ },
+ {
+  "chave": "azzurro/4549106085710",
+  "nome": "Tetsuwan Light Premium",
+  "tipo": "sem spec",
+  "detalhe": "nenhuma medida estruturada"
+ },
+ {
+  "chave": "azzurro/4549106085710",
+  "nome": "Tetsuwan Light Premium",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106058509",
+  "nome": "Tetsuwan Light Premium Short",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106081309",
+  "nome": "Tetsuwan Light Premium Long",
+  "tipo": "card sem medida",
+  "detalhe": "não há tamanho, peso, anzol nem embalagem na fonte coletada"
+ },
+ {
+  "chave": "azzurro/4549106081309",
+  "nome": "Tetsuwan Light Premium Long",
+  "tipo": "sem spec",
+  "detalhe": "nenhuma medida estruturada"
+ },
+ {
+  "chave": "azzurro/4549106081309",
+  "nome": "Tetsuwan Light Premium Long",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "azzurro/4549106106101",
+  "nome": "Tetsuwan Light Jighead TG mini",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "bait-breath/needle",
+  "nome": "Needle 2.5\" / 3\"",
+  "tipo": "link sem https",
+  "detalhe": "o site do fabricante só responde em http"
+ },
+ {
+  "chave": "bait-breath/needle",
+  "nome": "Needle 2.5\" / 3\"",
+  "tipo": "foto muito larga",
+  "detalhe": "885×114 px (proporção > 3:1)"
+ },
+ {
+  "chave": "bait-breath/needle-real-fry",
+  "nome": "Needle Real Fry 2\"",
+  "tipo": "link sem https",
+  "detalhe": "o site do fabricante só responde em http"
+ },
+ {
+  "chave": "bait-breath/needle-real-fry",
+  "nome": "Needle Real Fry 2\"",
+  "tipo": "foto pequena",
+  "detalhe": "179×180 px"
+ },
+ {
+  "chave": "bait-breath/fish-tail-sw",
+  "nome": "Fish Tail SW",
+  "tipo": "link sem https",
+  "detalhe": "o site do fabricante só responde em http"
+ },
+ {
+  "chave": "bait-breath/ikacyu",
+  "nome": "Ikacyu",
+  "tipo": "link sem https",
+  "detalhe": "o site do fabricante só responde em http"
+ },
+ {
+  "chave": "bait-breath/fish-tail-ringer",
+  "nome": "Fish Tail Ringer 2\"",
+  "tipo": "link sem https",
+  "detalhe": "o site do fabricante só responde em http"
+ },
+ {
+  "chave": "bait-breath/fish-tail-ringer",
+  "nome": "Fish Tail Ringer 2\"",
+  "tipo": "foto pequena",
+  "detalhe": "190×220 px"
+ },
+ {
+  "chave": "bait-breath/aj-r",
+  "nome": "AJ-R",
+  "tipo": "link sem https",
+  "detalhe": "o site do fabricante só responde em http"
+ },
+ {
+  "chave": "bait-breath/st-r",
+  "nome": "ST-R 2.1\"",
+  "tipo": "link sem https",
+  "detalhe": "o site do fabricante só responde em http"
+ },
+ {
+  "chave": "bait-breath/st-r",
+  "nome": "ST-R 2.1\"",
+  "tipo": "foto muito larga",
+  "detalhe": "900×284 px (proporção > 3:1)"
+ },
+ {
+  "chave": "bait-breath/lugy",
+  "nome": "Lugy 3\"",
+  "tipo": "link sem https",
+  "detalhe": "o site do fabricante só responde em http"
+ },
+ {
+  "chave": "reins/j114",
+  "nome": "Aji Meba Jig Head",
+  "tipo": "sem texto japonês",
+  "detalhe": "a página oficial coletada não trouxe descrição"
+ },
+ {
+  "chave": "reins/w582",
+  "nome": "Shaku Aji Swamp",
+  "tipo": "sem texto japonês",
+  "detalhe": "a página oficial coletada não trouxe descrição"
+ },
+ {
+  "chave": "reins/w603",
+  "nome": "Aji Adder Pro",
+  "tipo": "foto pequena",
+  "detalhe": "160×18 px"
+ },
+ {
+  "chave": "reins/w603",
+  "nome": "Aji Adder Pro",
+  "tipo": "foto muito larga",
+  "detalhe": "160×18 px (proporção > 3:1)"
+ },
+ {
+  "chave": "reins/w641",
+  "nome": "Hira Aji Adder",
+  "tipo": "foto pequena",
+  "detalhe": "160×34 px"
+ },
+ {
+  "chave": "reins/w641",
+  "nome": "Hira Aji Adder",
+  "tipo": "foto muito larga",
+  "detalhe": "160×34 px (proporção > 3:1)"
+ },
+ {
+  "chave": "progre/aji-milk-squid15",
+  "nome": "Aji Milk Squid 15",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/aji-milk-squid15",
+  "nome": "Aji Milk Squid 15",
+  "tipo": "foto muito larga",
+  "detalhe": "869×201 px (proporção > 3:1)"
+ },
+ {
+  "chave": "progre/aji-milk-microbait17",
+  "nome": "Aji Milk Microbait 17",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/aji-milk-microbait17",
+  "nome": "Aji Milk Microbait 17",
+  "tipo": "foto muito larga",
+  "detalhe": "868×147 px (proporção > 3:1)"
+ },
+ {
+  "chave": "progre/aji-milk-streamer20",
+  "nome": "Aji Milk Streamer 20",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/aji-milk-streamer20",
+  "nome": "Aji Milk Streamer 20",
+  "tipo": "foto muito larga",
+  "detalhe": "900×212 px (proporção > 3:1)"
+ },
+ {
+  "chave": "progre/aji-milk-bachi25",
+  "nome": "Aji Milk Bachi 25",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/aji-milk-bachi25",
+  "nome": "Aji Milk Bachi 25",
+  "tipo": "foto muito larga",
+  "detalhe": "900×221 px (proporção > 3:1)"
+ },
+ {
+  "chave": "progre/aji-milk-shirasu30",
+  "nome": "Aji Milk Shirasu 30",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/aji-milk-shirasu30",
+  "nome": "Aji Milk Shirasu 30",
+  "tipo": "foto muito larga",
+  "detalhe": "900×216 px (proporção > 3:1)"
+ },
+ {
+  "chave": "progre/mega-milk-krill",
+  "nome": "Mega Milk Krill",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/mega-milk-jaco",
+  "nome": "Mega Milk Jaco",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/mega-milk-noodle",
+  "nome": "Mega Milk Noodle",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/bb-micro-search",
+  "nome": "Bug-Bullet Micro Search",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/bb-search-r",
+  "nome": "Bug-Bullet Search Regular",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/bb-search-l",
+  "nome": "Bug-Bullet Search Large",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/bb-search-l",
+  "nome": "Bug-Bullet Search Large",
+  "tipo": "foto muito larga",
+  "detalhe": "900×284 px (proporção > 3:1)"
+ },
+ {
+  "chave": "progre/bb-inazuma-dart",
+  "nome": "Bug-Bullet Inazuma Dart",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "progre/bb-sureajie",
+  "nome": "Bug-Bullet Sureajie",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "monsoon/bb-eel",
+  "nome": "Monsoon BB-EEL",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "gamakatsu/army-shad18",
+  "nome": "Yoihime Army Shad 1.8\"",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "gamakatsu/round",
+  "nome": "Yoihime Round",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "owner/wangan-pro-head",
+  "nome": "Owner JH-70 Wangan Pro Head",
+  "tipo": "jighead acima de 9 g",
+  "detalhe": "até 10 g (a regra de 9 g do dono vale para metal; conferir se este entra)"
+ },
+ {
+  "chave": "arukazik/jackupper",
+  "nome": "Arukazik Ar.Head Jack Upper",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "arukazik/jackupper-hw",
+  "nome": "Arukazik Ar.Head Jack Upper HW",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "arukazik/round-rock",
+  "nome": "Arukazik Ar.Head Round Rock",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "arukazik/round-rock",
+  "nome": "Arukazik Ar.Head Round Rock",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Light rock"
+ },
+ {
+  "chave": "arukazik/multi-rock",
+  "nome": "Arukazik Ar.Head Multi Rock",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "arukazik/multi-rock",
+  "nome": "Arukazik Ar.Head Multi Rock",
+  "tipo": "alvo fora de aji/mebaru",
+  "detalhe": "Light rock"
+ },
+ {
+  "chave": "arukazik/nama-jako-pt",
+  "nome": "Arukazik Nama Jako PT (艶じゃこPT)",
+  "tipo": "sem texto japonês",
+  "detalhe": "a página oficial coletada não trouxe descrição"
+ },
+ {
+  "chave": "arukazik/nama-jako-pt",
+  "nome": "Arukazik Nama Jako PT (艶じゃこPT)",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "arukazik/nama-jako-pt",
+  "nome": "Arukazik Nama Jako PT (艶じゃこPT)",
+  "tipo": "texto PT provisório",
+  "detalhe": "menciona \"preencher depois\""
+ },
+ {
+  "chave": "arukazik/nama-jako-st",
+  "nome": "Arukazik Nama Jako ST (艶じゃこST)",
+  "tipo": "sem texto japonês",
+  "detalhe": "a página oficial coletada não trouxe descrição"
+ },
+ {
+  "chave": "arukazik/nama-jako-st",
+  "nome": "Arukazik Nama Jako ST (艶じゃこST)",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "arukazik/nama-jako-st",
+  "nome": "Arukazik Nama Jako ST (艶じゃこST)",
+  "tipo": "texto PT provisório",
+  "detalhe": "menciona \"preencher depois\""
+ },
+ {
+  "chave": "hayabusa/aji-lock-round",
+  "nome": "Hayabusa Aji Lock Round (FS211)",
+  "tipo": "sem preço de tabela",
+  "detalhe": "preço aberto (o fabricante não publica)"
+ },
+ {
+  "chave": "ima/collet-45",
+  "nome": "ima Collet 45",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ima/meba-kosuke-35f",
+  "nome": "ima meba Kosuke 35F",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ima/sasuke-sf-50",
+  "nome": "ima sasuke SF-50",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "zipbaits/rigge-35",
+  "nome": "Zipbaits Rigge 35 (F / SS)",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "zipbaits/zbl-raphael",
+  "nome": "Zipbaits ZBL Raphael",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "issei/ame-pen-55",
+  "nome": "ISSEI Umitaro Ame Pen 55",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "q34plug/bm45",
+  "nome": "34 B★M45",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "q34plug/link50",
+  "nome": "34 LINK 50",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "metal2/daiwa-prisoner",
+  "nome": "DAIWA Gekkabijin Prisoner",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "metal2/daiwa-crusader-gekiatsu",
+  "nome": "DAIWA Crusader Geki-Atsu Salt",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "metal2/mc-jigpara-micro",
+  "nome": "Major Craft Jigpara Micro",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "metal2/mc-jigpara-micro-swim",
+  "nome": "Major Craft Jigpara Micro Swim",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "metal2/hayabusa-mame-makimaki",
+  "nome": "Hayabusa Jack Eye Mame Maki Maki",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "metal2/tict-maetel-mini",
+  "nome": "TICT Maetel Mini",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "metal2/tackle-house-shores-jig",
+  "nome": "Tackle House Shores Jig",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "metal2/tackle-house-shores-jig",
+  "nome": "Tackle House Shores Jig",
+  "tipo": "foto pequena",
+  "detalhe": "240×168 px"
+ },
+ {
+  "chave": "metal2/rudies-gyoshi-metal-hirari",
+  "nome": "Rudie's Gyoshi Metal Hirari",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "metal2/rudies-gyoshi-metal-tsuranuki",
+  "nome": "Rudie's Gyoshi Metal Tsuranuki",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "metal2/blueblue-searide-mini",
+  "nome": "BlueBlue SeaRide Mini",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "metal2/xesta-after-burner-mini",
+  "nome": "XESTA After Burner Mini",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "plugs3/tict-flopper-38",
+  "nome": "TICT Flopper 38",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "plugs3/clearblue-ajict-38",
+  "nome": "Clear Blue AJICT 38",
+  "tipo": "sem preço de tabela",
+  "detalhe": "não coletado"
+ },
+ {
+  "chave": "ecogear/iwashi_head",
+  "nome": "Iwashi Head",
+  "tipo": "foto sem isca",
+  "detalhe": "está no manifesto mas não entra no catálogo"
+ },
+ {
+  "chave": "ecogear/3d_jig_head",
+  "nome": "3D Jig Head",
+  "tipo": "foto sem isca",
+  "detalhe": "está no manifesto mas não entra no catálogo"
+ },
+ {
+  "chave": "ecogear/power_dart_head",
+  "nome": "Power Dart Head",
+  "tipo": "foto sem isca",
+  "detalhe": "está no manifesto mas não entra no catálogo"
+ }
+]
