@@ -4455,7 +4455,7 @@
    350,
    634
   ],
-  "copiadoEm": "2026-12-25",
+  "copiadoEm": "2026-12-26",
   "r2": "https://fotos-ajing.jigpedia.com/owner/aji-dangan.webp"
  },
  "owner/mebaru-dangan": {
@@ -4468,7 +4468,7 @@
    400,
    733
   ],
-  "copiadoEm": "2026-12-25",
+  "copiadoEm": "2026-12-26",
   "r2": "https://fotos-ajing.jigpedia.com/owner/mebaru-dangan.webp"
  },
  "owner/nagare-dangan": {
@@ -4494,7 +4494,7 @@
    350,
    635
   ],
-  "copiadoEm": "2026-12-25",
+  "copiadoEm": "2026-12-26",
   "r2": "https://fotos-ajing.jigpedia.com/owner/balancer-head.webp"
  },
  "owner/mame-aji-dangan": {
@@ -4507,7 +4507,7 @@
    350,
    634
   ],
-  "copiadoEm": "2026-12-25",
+  "copiadoEm": "2026-12-26",
   "r2": "https://fotos-ajing.jigpedia.com/owner/mame-aji-dangan.webp"
  },
  "odz-dohitomi/range-cross-head": {
@@ -5432,5 +5432,57 @@
   ],
   "copiadoEm": "2026-12-25",
   "r2": "https://fotos-ajing.jigpedia.com/metal-grandes/range-metal-32es.webp"
+ },
+ "owner/mebaru-shot": {
+  "produto": "Owner JH-82 Mebaru Shot",
+  "origem": "https://www.owner.co.jp/search/img-p/11566/01.jpg",
+  "paginaFabricante": "https://www.owner.co.jp/search/727/",
+  "sha256Original": "a08ddfd49d5076afce749a16d47228bd205f767d4c786fb52fe694fc2116641b",
+  "bytesOriginal": 72531,
+  "larguraAltura": [
+   350,
+   643
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/owner/mebaru-shot.webp"
+ },
+ "hayabusa/aji-lock-round": {
+  "produto": "Hayabusa Aji Lock Round (FS211)",
+  "origem": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS211.png",
+  "paginaFabricante": "https://www.hayabusa.co.jp/hayabusa/products/FS211/",
+  "sha256Original": "a427e118c3c6dbb1d67d3191fabf1d021ab5754aa494fa9e656ee42e3e30728b",
+  "bytesOriginal": 140334,
+  "larguraAltura": [
+   728,
+   728
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/hayabusa/aji-lock-round.webp"
+ },
+ "owner/cross-head": {
+  "produto": "Owner JH-86 Cross Head",
+  "origem": "https://www.owner.co.jp/search/img-p/11681/01.jpg",
+  "paginaFabricante": "https://www.owner.co.jp/search/812/",
+  "sha256Original": "abe9770170e32edd0f3260e9a3dee5333c8b61c280fc26afe143e32906b51504",
+  "bytesOriginal": 85024,
+  "larguraAltura": [
+   350,
+   635
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/owner/cross-head.webp"
+ },
+ "owner/wangan-pro-head": {
+  "produto": "Owner JH-70 Wangan Pro Head",
+  "origem": "https://www.owner.co.jp/search/img-p/12343/01.jpg",
+  "paginaFabricante": "https://www.owner.co.jp/search/30620/",
+  "sha256Original": "5fcb59ef3a1d85d0b35497f067d836eef43b359b5ce708fc3bd486c42e49f49c",
+  "bytesOriginal": 271710,
+  "larguraAltura": [
+   350,
+   641
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/owner/wangan-pro-head.webp"
  }
 }

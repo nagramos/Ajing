@@ -145,5 +145,94 @@
    "precoMin": 420,
    "precoMax": 420
   }
+ },
+ {
+  "id": "mebaru-shot",
+  "marca": "owner",
+  "tipo": "jighead",
+  "nome": "Owner JH-82 Mebaru Shot",
+  "nomeJa": "オーナー JH-82 メバルショット",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.owner.co.jp/search/727/",
+  "fotoOrigem": "https://www.owner.co.jp/search/img-p/11566/01.jpg",
+  "descricaoJa": "極小設計されたアイは、ヘッド部とのスキ間をギリギリまで詰め、バランス向上とライントラブル回避を実現しています。鋭い刺さりはもちろんのこと、わずかにメバル弾丸よりも線材径が太いため、バレにくさでは「メバル弾丸」を大きくしのぐ専用フック。 カサゴに効くグローやレッドのバリエーションも見逃せません。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.9",
+    "1.8",
+    "3.5"
+   ],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": 420,
+   "precoMax": 420
+  }
+ },
+ {
+  "id": "cross-head",
+  "marca": "owner",
+  "tipo": "jighead",
+  "nome": "Owner JH-86 Cross Head",
+  "nomeJa": "オーナー JH-86 クロスヘッド",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.owner.co.jp/search/812/",
+  "fotoOrigem": "https://www.owner.co.jp/search/img-p/11681/01.jpg",
+  "descricaoJa": "カサゴからセイゴまで。ULゲーム万能。 「クロスヘッド」という名のジグヘッドです。ヘッドウエイトは軽めですが、少し太軸のハリが特徴です。 ですから、チヌにも使えます。また、尺メバルの抜き上げも可能です。海のULゲーム全魚種の「交差点」に位置する絶妙さ。ですから「クロスヘッド」なのです。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1",
+    "1.5",
+    "2",
+    "2.5",
+    "3",
+    "4"
+   ],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": 450,
+   "precoMax": 450
+  }
+ },
+ {
+  "id": "wangan-pro-head",
+  "marca": "owner",
+  "tipo": "jighead",
+  "nome": "Owner JH-70 Wangan Pro Head",
+  "nomeJa": "オーナー JH-70 湾岸プロヘッド",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.owner.co.jp/search/30620/",
+  "fotoOrigem": "https://www.owner.co.jp/search/img-p/12343/01.jpg",
+  "descricaoJa": "これだけで全て出来る！ 「出来ない事は何もない」湾岸ライトSW最強ヘッド！ ●強くしゃくればダートするヘキサゴン断面ヘッド。 ●タダ巻きでは素直な直進リトリーブ。 ●ウェイト刻印入り ●アイ形状は大き目のU型。スナップらくらく。 ●3ｇ以上は上下アイを搭載！フック向き上下逆転可能！サポートフック装着も可能。 ●指で持ちやすいフラットサイド。 ●1ｇ以下のフックは中軸設定、良型アジ・メバルにばっちり対応。2g以上は細軸設定。 ●ワームを刺しやすい！ストレートポイント。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.6",
+    "0.8",
+    "1.0",
+    "1.2",
+    "1.5",
+    "2.0",
+    "3.0",
+    "4.0",
+    "5.0",
+    "7.0",
+    "10"
+   ],
+   "anzol": [],
+   "pecas": [],
+   "precoMin": 450,
+   "precoMax": 550
+  }
  }
 ]

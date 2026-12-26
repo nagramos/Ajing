@@ -1,0 +1,37 @@
+[
+ {
+  "id": "aji-lock-round",
+  "marca": "hayabusa",
+  "tipo": "jighead",
+  "nome": "Hayabusa Aji Lock Round (FS211)",
+  "nomeJa": "ハヤブサ アジロック ラウンド",
+  "categoria": [
+   "アジング"
+  ],
+  "url": "https://www.hayabusa.co.jp/hayabusa/products/FS211/",
+  "fotoOrigem": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS211.png",
+  "descricaoJa": "アジング専用ジグヘッド アジロック ラウンド。袋入り4個入、鈎色 上黒。",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.3",
+    "0.5",
+    "0.75",
+    "1",
+    "1.25",
+    "1.5",
+    "2"
+   ],
+   "anzol": [
+    "#10",
+    "#8",
+    "#6"
+   ],
+   "pecas": [
+    "4個入"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ }
+]
