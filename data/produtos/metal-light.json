@@ -718,5 +718,105 @@
    "precoMin": 570,
    "precoMax": 570
   }
+ },
+ {
+  "id": "blueblue-searide-mini",
+  "marca": "metal2",
+  "marcaNome": "BlueBlue",
+  "tipo": "metal",
+  "nome": "BlueBlue SeaRide Mini",
+  "nomeJa": "ブルーブルー シーライドミニ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.bluebluefishing.com/item/detail/004618/",
+  "fotoOrigem": "https://www.bluebluefishing.com/files_thumbnail/item_searaid_min_renewal2023_searidemini_01_w500px_h172px.png",
+  "descricaoJa": "ロッドを軽くあおって巻くだけでダートするシーライドを、ライトソルト向けに再設計。独自のバランスの超スロー水平フォールで「喰わせの間」を作る。",
+  "busca": "ブルーブルー シーライドミニ",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "3",
+    "6",
+    "9",
+    "15"
+   ],
+   "anzol": [],
+   "pecas": [
+    "jig dart e slow fall"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "xesta-after-burner-mini",
+  "marca": "metal2",
+  "marcaNome": "XESTA",
+  "tipo": "metal",
+  "nome": "XESTA After Burner Mini",
+  "nomeJa": "ゼスタ アフターバーナー ミニ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://xesta.jp/after-burner-mini/",
+  "fotoOrigem": "https://xesta.jp/wp/wp-content/uploads/2024/09/image1.jpg",
+  "descricaoJa": "スーパーライトショアジギング用小型メタルジグの決定版がフルリニューアル。ボディ形状を再設計して飛行姿勢とスイム姿勢を安定させ、ティンセル付き専用アシストフックで食わせ能力を向上。",
+  "busca": "ゼスタ アフターバーナー ミニ",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "3",
+    "5",
+    "7",
+    "12",
+    "15"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro jig SLS"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "ima-gun-kichi",
+  "marca": "metal2",
+  "marcaNome": "ima",
+  "tipo": "metal",
+  "nome": "ima GUN KICHI (5-12 g)",
+  "nomeJa": "ima ガン吉",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.ima-ams.co.jp/imag/information/imanews/201907_2",
+  "fotoOrigem": "https://www.ima-ams.co.jp/wp2020/wp-content/uploads/2019/05/IMAG_imaHEADLINER_201907_gunkichi_image.png",
+  "descricaoJa": "万能ライトメタルジグ。小型モデル5g/7g/12gはティンセル付きのツインアシストフックが付属し、根掛かり軽減とフッキング率向上を考慮した仕様。五目のライトゲームに。",
+  "busca": "ima ガン吉",
+  "precoTxt": "¥600 (5 g; sem imposto)",
+  "resumo": {
+   "tamanho": [
+    "41",
+    "45",
+    "55"
+   ],
+   "pesoG": [
+    "5",
+    "7",
+    "12"
+   ],
+   "anzol": [],
+   "pecas": [
+    "metal jig com assist"
+   ],
+   "precoMin": 600,
+   "precoMax": 600
+  }
  }
 ]
