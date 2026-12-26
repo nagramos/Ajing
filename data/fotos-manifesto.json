@@ -5484,5 +5484,96 @@
   ],
   "copiadoEm": "2026-12-26",
   "r2": "https://fotos-ajing.jigpedia.com/owner/wangan-pro-head.webp"
+ },
+ "duo-plug/bivi": {
+  "produto": "DUO Tetra Works Bivi",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1752716694/TW_BIVI_CZA0886.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/182",
+  "sha256Original": "42023e66757f21f1bc502a07c7443e4ffc709854f94d651e16dab22c0f1f923d",
+  "bytesOriginal": 21918,
+  "larguraAltura": [
+   680,
+   250
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/duo-plug/bivi.webp"
+ },
+ "duo-plug/furafura": {
+  "produto": "DUO Tetra Works Furafura",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1787559671/FURA_CCC1019.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/9",
+  "sha256Original": "ba8f798fdfed4556720f7f31e4db480a2a671660b1ea949829cfb764c510c98e",
+  "bytesOriginal": 21238,
+  "larguraAltura": [
+   680,
+   250
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/duo-plug/furafura.webp"
+ },
+ "duo-plug/toto": {
+  "produto": "DUO Tetra Works Toto",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1787559414/TOTO42_CCC1019.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/3",
+  "sha256Original": "144b66163945280a83f620071b2fcdf41a222b3a36e848ee8aaa134884af97e0",
+  "bytesOriginal": 20099,
+  "larguraAltura": [
+   680,
+   250
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/duo-plug/toto.webp"
+ },
+ "duo-plug/toto-fat": {
+  "produto": "DUO Tetra Works Toto Fat",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1794655888/TOTOFAT_F_CCC1019.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/2",
+  "sha256Original": "28ca6440ee1648bbc3581252bb47235a8670fdd0f4b85251f0c774438b471a35",
+  "bytesOriginal": 29865,
+  "larguraAltura": [
+   680,
+   250
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/duo-plug/toto-fat.webp"
+ },
+ "duo-plug/toto-slim": {
+  "produto": "DUO Tetra Works Toto Slim",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784802963/TOTOSM_CCC1019.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/1",
+  "sha256Original": "fbc51ccfbc03e86aa4c42f2e3380063df74e9f19636016c89a4f17ff96ad0490",
+  "bytesOriginal": 20799,
+  "larguraAltura": [
+   680,
+   250
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/duo-plug/toto-slim.webp"
+ },
+ "duo-plug/yurameki": {
+  "produto": "DUO Tetra Works Yurameki",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1787559084/MEKI_CCC1019.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/5",
+  "sha256Original": "e3b361e9d1f961bd4910ad0278435a2c998ebaac8177093d4486476dda390463",
+  "bytesOriginal": 20680,
+  "larguraAltura": [
+   680,
+   250
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/duo-plug/yurameki.webp"
+ },
+ "duo-plug/yurapen": {
+  "produto": "DUO Tetra Works Yurapen",
+  "origem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1787558680/PEN_CCC1019.jpg",
+  "paginaFabricante": "https://www.duo-inc.co.jp/product/6",
+  "sha256Original": "03cf292398d5d343e3f8d1f45c1259f177045b2c447a3edda984b47fe845f93d",
+  "bytesOriginal": 22014,
+  "larguraAltura": [
+   680,
+   250
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/duo-plug/yurapen.webp"
  }
 }

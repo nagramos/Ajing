@@ -1,0 +1,212 @@
+[
+ {
+  "id": "bivi",
+  "marca": "duo-plug",
+  "tipo": "plug",
+  "nome": "DUO Tetra Works Bivi",
+  "nomeJa": "DUO テトラワークス ビビ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.duo-inc.co.jp/product/182",
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1752716694/TW_BIVI_CZA0886.jpg",
+  "descricaoJa": "中空ボディの本格派マイクロバイブレーション。",
+  "resumo": {
+   "tamanho": [
+    "40"
+   ],
+   "pesoG": [
+    "3.8"
+   ],
+   "anzol": [
+    "#14"
+   ],
+   "pecas": [
+    "vibration plug"
+   ],
+   "precoMin": 1375,
+   "precoMax": 1375
+  }
+ },
+ {
+  "id": "furafura",
+  "marca": "duo-plug",
+  "tipo": "plug",
+  "nome": "DUO Tetra Works Furafura",
+  "nomeJa": "DUO テトラワークス フラフラ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.duo-inc.co.jp/product/9",
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1787559671/FURA_CCC1019.jpg",
+  "descricaoJa": "ハイプレッシャー時の切札！捕食本能を 刺激するスーパーナチュラルアクション！ スローリトリーブではボディを僅かに揺らす位のナチュラルロール、 リトリーブスピードを上げるとロールにテールスウィングが加わったスネークアクションへと変化。 多彩なアクションでバイトを誘います。 マグネット固定式重心移動システムで飛距離も抜群。",
+  "resumo": {
+   "tamanho": [
+    "48"
+   ],
+   "pesoG": [
+    "2.3"
+   ],
+   "anzol": [
+    "#12"
+   ],
+   "pecas": [
+    "slow sinking pencil"
+   ],
+   "precoMin": 1375,
+   "precoMax": 1375
+  }
+ },
+ {
+  "id": "toto",
+  "marca": "duo-plug",
+  "tipo": "plug",
+  "nome": "DUO Tetra Works Toto",
+  "nomeJa": "DUO テトラワークス トト",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.duo-inc.co.jp/product/3",
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1787559414/TOTO42_CCC1019.jpg",
+  "descricaoJa": "様々なフィッシュイーターを魅了するスタンダードSミノー トト42はテトラワークスシリーズの中で最も扱い易いスタンダードなシンキングミノー。 タイトなローリングアクションと優れたレンジキープ力で、港内はもちろん流れが強く足場の高い磯場のポイントまで、様々なフィールドに対応可能です。 扁平低重心ボデイが生み出すレスポンスに優れたスイムアクションは、メバル狙いのスローリトリーブから、メッキ狙いの高速トゥイッチまでキッチリと演出。 ビギナーからエキスパートまで使い手を選ばず、多彩なターゲットを魅了します。",
+  "resumo": {
+   "tamanho": [
+    "42"
+   ],
+   "pesoG": [
+    "2.8"
+   ],
+   "anzol": [
+    "#12"
+   ],
+   "pecas": [
+    "micro minnow"
+   ],
+   "precoMin": 1375,
+   "precoMax": 1375
+  }
+ },
+ {
+  "id": "toto-fat",
+  "marca": "duo-plug",
+  "tipo": "plug",
+  "nome": "DUO Tetra Works Toto Fat",
+  "nomeJa": "DUO テトラワークス トトファット",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.duo-inc.co.jp/product/2",
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1794655888/TOTOFAT_F_CCC1019.jpg",
+  "descricaoJa": "小粒なファットボディが生み出すブリブリアクションが、波動で寄せて喰わせる！ TOTOシリーズ最小の35mmボディのTOTO FAT35。ただ小さいだけではなくファットボディが生み出すブリブリアクションは波動で魚を寄せ、しっかりと口を使わせる！これにこだわり完成した。デッドスローでもしっかりと水を捉え、波紋を描きながらアピール。べた凪ではTOPとしても使用可能なフローティングタイプ。 S TAFF REPORT スタッフレポート",
+  "resumo": {
+   "tamanho": [
+    "35"
+   ],
+   "pesoG": [
+    "1.8"
+   ],
+   "anzol": [
+    "#14"
+   ],
+   "pecas": [
+    "fat micro minnow"
+   ],
+   "precoMin": 1375,
+   "precoMax": 1375
+  }
+ },
+ {
+  "id": "toto-slim",
+  "marca": "duo-plug",
+  "tipo": "plug",
+  "nome": "DUO Tetra Works Toto Slim",
+  "nomeJa": "DUO テトラワークス トトスリム",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.duo-inc.co.jp/product/1",
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1784802963/TOTOSM_CCC1019.jpg",
+  "descricaoJa": "飛距離抜群の重心移動搭載トトスリム50S 登場! ターゲットに合わせたアクション変化が出来るトトスリム50S。 ファーストリトリーブではローリングアクションでパニックとなり逃げ惑うベイトフィッシュを演出。 喰わせのスローリトリーブでフラフラスイングとなり、弱ったベイトフィッシュを演出することが可能。 スリムボディに重心移動搭載なので飛距離も抜群となっている。",
+  "resumo": {
+   "tamanho": [
+    "50"
+   ],
+   "pesoG": [
+    "2.4"
+   ],
+   "anzol": [
+    "#14"
+   ],
+   "pecas": [
+    "slim minnow"
+   ],
+   "precoMin": 1375,
+   "precoMax": 1375
+  }
+ },
+ {
+  "id": "yurameki",
+  "marca": "duo-plug",
+  "tipo": "plug",
+  "nome": "DUO Tetra Works Yurameki",
+  "nomeJa": "DUO テトラワークス ユラメキ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.duo-inc.co.jp/product/5",
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1787559084/MEKI_CCC1019.jpg",
+  "descricaoJa": "圧倒的な飛距離を実現するシンキングペンシル。 ユラメキは全長48mm・重量6.3gの高比重ボディが生み出す圧倒的なキャスト性能を備えるシンキングペンシル。 遠投ポイントや強風下はもちろん、広範囲を効率よく探るサーチベイトとしても威力を発揮します。 また、高比重ボディは飛距離だけでなく、シンキングペンシルの欠点であるボディの浮き上がりを抑え、幅広いレンジ調整を可能とします。 スローリトリーブでテールをユラユラと振る艶めかしいアクションは、メバルなどの小物だけでなく、ハイプレッシャー下のスレたシーバスにも効果的です。",
+  "resumo": {
+   "tamanho": [
+    "48"
+   ],
+   "pesoG": [
+    "6.3"
+   ],
+   "anzol": [
+    "#12"
+   ],
+   "pecas": [
+    "sinking pencil pesado"
+   ],
+   "precoMin": 1375,
+   "precoMax": 1375
+  }
+ },
+ {
+  "id": "yurapen",
+  "marca": "duo-plug",
+  "tipo": "plug",
+  "nome": "DUO Tetra Works Yurapen",
+  "nomeJa": "DUO テトラワークス ユラペン",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.duo-inc.co.jp/product/6",
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/product_color_variants/product_images/1787558680/PEN_CCC1019.jpg",
+  "descricaoJa": "小刻みな首振りアクションでバイトを誘う 軽いショートトウィッチからの小刻みな首振りアクションで 興奮のトップゲームを！ また強めのトウィッチ＆ジャークで水中へダイブさせ、 ユラユラと浮かせることにより",
+  "resumo": {
+   "tamanho": [
+    "48"
+   ],
+   "pesoG": [
+    "2.5"
+   ],
+   "anzol": [
+    "#12"
+   ],
+   "pecas": [
+    "surface pencil"
+   ],
+   "precoMin": 1375,
+   "precoMax": 1375
+  }
+ }
+]
