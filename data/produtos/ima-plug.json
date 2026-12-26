@@ -1,0 +1,92 @@
+[
+ {
+  "id": "collet-45",
+  "marca": "ima",
+  "tipo": "plug",
+  "nome": "ima Collet 45",
+  "nomeJa": "アイマ コレット45",
+  "categoria": [
+   "メバリング"
+  ],
+  "url": "https://ima-ams.co.jp/product/products/detail/108",
+  "fotoOrigem": "https://ima-ams.co.jp/product/html/upload/save_image/CL45_image.png",
+  "descricaoJa": "スイム姿勢やフォール姿勢にこだわったローリングアクションのシンキングペンシル。ジグヘッドで攻めにくいシャローや、ミノーで届かないストラクチャー周りにも効果的。",
+  "busca": "アイマ コレット45",
+  "resumo": {
+   "tamanho": [
+    "45"
+   ],
+   "pesoG": [
+    "2.5"
+   ],
+   "anzol": [
+    "#16"
+   ],
+   "pecas": [
+    "sinking pencil (rolling)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "meba-kosuke-35f",
+  "marca": "ima",
+  "tipo": "plug",
+  "nome": "ima meba Kosuke 35F",
+  "nomeJa": "アイマ メバ コウスケ35F",
+  "categoria": [
+   "メバリング"
+  ],
+  "url": "https://ima-ams.co.jp/product/products/detail/53",
+  "fotoOrigem": "https://ima-ams.co.jp/product/html/upload/save_image/MKK35_image.png",
+  "descricaoJa": "kosukeをメバル用にダウンサイジング。表層を意識した魚に効くシャローミノーで、遠投性能に優れ、大きなリップで水噛みがよく手元に情報が伝わる。",
+  "busca": "アイマ メバコウスケ35F",
+  "resumo": {
+   "tamanho": [
+    "35"
+   ],
+   "pesoG": [
+    "2.2"
+   ],
+   "anzol": [
+    "#14"
+   ],
+   "pecas": [
+    "minnow raso flutuante"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "sasuke-sf-50",
+  "marca": "ima",
+  "tipo": "plug",
+  "nome": "ima sasuke SF-50",
+  "nomeJa": "アイマ サスケ SF-50",
+  "categoria": [
+   "メバリング"
+  ],
+  "url": "https://ima-ams.co.jp/product/products/detail/48",
+  "fotoOrigem": "https://ima-ams.co.jp/product/html/upload/save_image/SKF50_image.png",
+  "descricaoJa": "人気のsasukeシリーズの最小モデル。アクションの安定感が抜群で、アジング・メバリングでピンポイント攻略にも活躍する。船陰や明暗の境でライズするターゲットの目の前に通せばバイトを誘発。",
+  "busca": "アイマ サスケ SF-50",
+  "resumo": {
+   "tamanho": [
+    "50"
+   ],
+   "pesoG": [
+    "1.5"
+   ],
+   "anzol": [
+    "#12"
+   ],
+   "pecas": [
+    "minnow flutuante (wobbling e rolling)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ }
+]

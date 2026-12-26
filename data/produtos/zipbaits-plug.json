@@ -1,0 +1,62 @@
+[
+ {
+  "id": "rigge-35",
+  "marca": "zipbaits",
+  "tipo": "plug",
+  "nome": "Zipbaits Rigge 35 (F / SS)",
+  "nomeJa": "ジップベイツ リッジ35 F/SS",
+  "categoria": [
+   "メバリング"
+  ],
+  "url": "https://zipbaits.com/lightsalt_cat/rigge35/",
+  "fotoOrigem": "https://zipbaits.com/wp-content/uploads/2026/06/09209d2f1525904319a6b90ae33039dc.png",
+  "descricaoJa": "サイズと重量を疑うほど気持ちのよい飛距離とアキュラシーを実現。精緻なスイミングコントロールが可能で、アクション感度に優れ、バイトもはっきり伝わる。ジップベイツ独創のマグ・ドライブを搭載。メバル攻略に必携のミノー。",
+  "busca": "ジップベイツ リッジ35",
+  "resumo": {
+   "tamanho": [
+    "35"
+   ],
+   "pesoG": [
+    "2.0",
+    "2.2"
+   ],
+   "anzol": [],
+   "pecas": [
+    "minnow (flutuante e slow sinking)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "zbl-raphael",
+  "marca": "zipbaits",
+  "tipo": "plug",
+  "nome": "Zipbaits ZBL Raphael",
+  "nomeJa": "ジップベイツ ZBL ラファエル",
+  "categoria": [
+   "メバリング",
+   "アジング"
+  ],
+  "url": "https://zipbaits.com/lightsalt_cat/zbl-raphael-2/",
+  "fotoOrigem": "https://zipbaits.com/wp-content/uploads/2026/06/be699c7e0b3f9b8da7ac58a2d1887d38.png",
+  "descricaoJa": "スモールプラグらしからぬ圧倒的な飛距離が特徴。ボディをファットでやや偏平にして、フォーリングバイブレーションを発生。スロージャークでボディを振りながらのダートも。",
+  "busca": "ジップベイツ ZBL ラファエル",
+  "resumo": {
+   "tamanho": [
+    "45"
+   ],
+   "pesoG": [
+    "4.5"
+   ],
+   "anzol": [
+    "#14"
+   ],
+   "pecas": [
+    "sinking minnow (dart e falling vibration)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ }
+]

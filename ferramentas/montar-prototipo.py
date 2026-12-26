@@ -442,6 +442,21 @@ def rudies():
         out.append(dict(chave='rudies/'+i, id='rd_'+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo='Aji e Mebaru', alvoJa='アジ・メバル', preco=f"¥{r['precoMin']:,} (sem imposto)", spec=spec, pt=None,
                         ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/rd_{i}.webp", marcaNome="Rudie's", busca='ルーディーズ '+p['busca']))
     return out
+def plugs2():
+    out=[]
+    cfg=[('ima-plug','ima','ima','ima_','アイマ '),('palms-plug','palms','PALMS','pap_','パームス '),('zipbaits-plug','zipbaits','Zipbaits','zbp_','ジップベイツ '),('issei-plug','issei','Issei Umitaro','isp_','海太郎 ')]
+    for fa,dirm,mn,pf,bp in cfg:
+        for p in json.load(open(f'data/produtos/{fa}.json')):
+            r=p['resumo']; i=p['id']; w=r['pesoG']
+            spec=[('Comprimento', ' / '.join(r['tamanho'])+' mm')] if r['tamanho'] else []
+            spec.append(('Peso' if len(w)==1 else 'Pesos', ' / '.join(w)+' g'))
+            if r['anzol']: spec.append(('Anzol', r['anzol'][0]))
+            spec.append(('Tipo', r['pecas'][0]))
+            shutil.copy(f"fotos/{dirm}/{i}.webp", f"prototipo/img/{pf}{i}.webp")
+            pr=r['precoMin']
+            out.append(dict(chave=dirm+'/'+i, id=pf+i, nome=p['nome'], nomeJa=p['nomeJa'], tipo=p['tipo'], alvo='Aji e Mebaru', alvoJa='アジ・メバル', preco=(f"¥{pr:,} (sem imposto)" if pr else None), spec=spec, pt=None,
+                            ja=p['descricaoJa'][:260], url=p['url'], foto=f"img/{pf}{i}.webp", marcaNome=mn, busca=p['busca']))
+    return out
 itens = []
 for o in d:
     b = o['nomeCompleto']
@@ -459,7 +474,7 @@ for o in d:
         preco=o['preco'], spec=spec, pt=PT.get(o['id']), ja=o['descricaoJa'].replace('\n',' ')[:260], url=o['url'],
         foto=f"img/{o['id']}.jpg", fotoOrigem=A+ORIGEM[o['id']], marca='duo-tetraworks', chave='duo-tetraworks/'+str(o['id']), marcaNome='DUO · TETRA WORKS', busca='デュオ テトラワークス '+ja.replace('テトラワークス ','')))
 json.dump(itens, open('data/produtos/duo-tetraworks.json','w'), ensure_ascii=False, indent=1)
-itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro() + dreemup() + clearblue() + issei() + yarie() + aquawave() + azzurro() + baitbreath() + magbite() + reins() + progre() + blueblue() + monsoon() + gamakatsu() + owner() + odz() + arukazik() + junglegym() + mizar() + smith() + daiwaplug() + jackallplug() + bassday() + metalgrandes() + hayabusa() + duoplug() + megabass() + rudies()
+itens += daiwa() + jackall() + ecogear() + majorcraft() + xesta() + keitech() + tict() + trintaquatro() + dreemup() + clearblue() + issei() + yarie() + aquawave() + azzurro() + baitbreath() + magbite() + reins() + progre() + blueblue() + monsoon() + gamakatsu() + owner() + odz() + arukazik() + junglegym() + mizar() + smith() + daiwaplug() + jackallplug() + bassday() + metalgrandes() + hayabusa() + duoplug() + megabass() + rudies() + plugs2()
 TR=json.load(open('data/traducoes.json'))
 for it in itens:
     k=it.get('chave')

@@ -1,0 +1,149 @@
+[
+ {
+  "id": "bitarts-mebapro",
+  "marca": "palms",
+  "tipo": "plug",
+  "nome": "PALMS BitArts MebaPro",
+  "nomeJa": "パームス ビットアーツ メバプロ",
+  "categoria": [
+   "メバリング",
+   "アジング"
+  ],
+  "url": "https://www.palmsjapan.com/lures/product/?name=bitarts-mebapro",
+  "fotoOrigem": "https://www.palmsjapan.com/lures/product/bitarts-mebapro/img/product.jpg",
+  "descricaoJa": "39mmのタイニーサイズながら、テールプロップとワイドウォブリングで強烈にアピール。小粒のシルエットでバイトをためらわせない。メバルのほか小型ハタやクロダイも狙える。",
+  "busca": "パームス メバプロ",
+  "resumo": {
+   "tamanho": [
+    "39"
+   ],
+   "pesoG": [
+    "3.5"
+   ],
+   "anzol": [],
+   "pecas": [
+    "hélice na cauda (wobbling largo)"
+   ],
+   "precoMin": 1320,
+   "precoMax": 1320
+  }
+ },
+ {
+  "id": "bitarts-lipless-degree",
+  "marca": "palms",
+  "tipo": "plug",
+  "nome": "PALMS BitArts Lipless Degree",
+  "nomeJa": "パームス ビットアーツ リップレスディグリー",
+  "categoria": [
+   "メバリング",
+   "アジング"
+  ],
+  "url": "https://www.palmsjapan.com/lures/product/?name=bitarts-lipless-degree",
+  "fotoOrigem": "https://www.palmsjapan.com/lures/product/bitarts-lipless-degree/img/product.jpg",
+  "descricaoJa": "喰わせるためのマイクロシンキングペンシル。圧倒的な飛距離と高いレスポンスを融合したリップレスモデル。リアルベイトカラーからアミ喰い対応色までラインナップ。",
+  "busca": "パームス リップレスディグリー",
+  "resumo": {
+   "tamanho": [
+    "50"
+   ],
+   "pesoG": [
+    "5.3"
+   ],
+   "anzol": [],
+   "pecas": [
+    "sinking pencil sem lábio"
+   ],
+   "precoMin": 1320,
+   "precoMax": 1320
+  }
+ },
+ {
+  "id": "bitarts-mildred-salt",
+  "marca": "palms",
+  "tipo": "plug",
+  "nome": "PALMS BitArts Mildred Salt",
+  "nomeJa": "パームス ビットアーツ ミルドレッドソルト",
+  "categoria": [
+   "メバリング",
+   "アジング"
+  ],
+  "url": "https://www.palmsjapan.com/lures/product/?name=bitarts-mildred-salt",
+  "fotoOrigem": "https://www.palmsjapan.com/lures/product/bitarts-mildred-salt/img/product.jpg",
+  "descricaoJa": "固定重心のジョイントミノー。着水後の素早い立ち上がりと、艶かしい泳ぎ、飛距離を両立。高強度リップでボトムコンタクトの誘いも得意。ビットアーツ初のジョイントモデル。",
+  "busca": "パームス ミルドレッドソルト",
+  "resumo": {
+   "tamanho": [
+    "48",
+    "58"
+   ],
+   "pesoG": [
+    "2.7",
+    "4.5"
+   ],
+   "anzol": [],
+   "pecas": [
+    "minnow articulado (peso fixo)"
+   ],
+   "precoMin": 1320,
+   "precoMax": 1320
+  }
+ },
+ {
+  "id": "bitarts-miura",
+  "marca": "palms",
+  "tipo": "plug",
+  "nome": "PALMS BitArts Miura",
+  "nomeJa": "パームス ビットアーツ ミューラ",
+  "categoria": [
+   "メバリング",
+   "アジング"
+  ],
+  "url": "https://www.palmsjapan.com/lures/product/?name=bitarts-miura",
+  "fotoOrigem": "https://www.palmsjapan.com/lures/product/bitarts-miura/img/product.jpg",
+  "descricaoJa": "魅惑のロールアクションで勝負する小型シャローランナー。膝下ほどの水深でも攻められる設計で、タングステンボールの固定ウェイトにより飛距離も安定。メバルを中心に、マイクロベイトパターンのシーバスや河川のクロダイにも。",
+  "busca": "パームス ミューラ",
+  "resumo": {
+   "tamanho": [
+    "50"
+   ],
+   "pesoG": [
+    "4.0"
+   ],
+   "anzol": [],
+   "pecas": [
+    "shallow runner (rolling)"
+   ],
+   "precoMin": 1500,
+   "precoMax": 1500
+  }
+ },
+ {
+  "id": "bitarts-subream-mebarutune",
+  "marca": "palms",
+  "tipo": "plug",
+  "nome": "PALMS BitArts Subream Mebaru Tune",
+  "nomeJa": "パームス ビットアーツ サブリーム メバルチューン",
+  "categoria": [
+   "メバリング",
+   "アジング"
+  ],
+  "url": "https://www.palmsjapan.com/lures/product/?name=bitarts-subream-mebarutune",
+  "fotoOrigem": "https://www.palmsjapan.com/lures/product/bitarts-subream-mebarutune/img/product.jpg",
+  "descricaoJa": "インセクトルアーをベースに、ウエイト・フック・カラーをメバルゲーム専用にチューン。極小リップで必要以上のアクションを抑え、水面直下を微振動の引き波で誘う。",
+  "busca": "パームス サブリーム メバルチューン",
+  "resumo": {
+   "tamanho": [
+    "40"
+   ],
+   "pesoG": [
+    "2.5"
+   ],
+   "anzol": [],
+   "pecas": [
+    "inseto de superfície/subsuperfície"
+   ],
+   "precoMin": 1320,
+   "precoMax": 1320
+  }
+ }
+]

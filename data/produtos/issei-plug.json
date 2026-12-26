@@ -1,0 +1,97 @@
+[
+ {
+  "id": "ame-minnow-48mr",
+  "marca": "issei",
+  "tipo": "plug",
+  "nome": "ISSEI Umitaro Ame Minnow 48MR",
+  "nomeJa": "海太郎 アメミノー 48MR",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://issei.tv/umitaro/57474.html",
+  "fotoOrigem": "https://issei.tv/wordpress/wp-content/uploads/2022/12/umi_amemnwmr_img01.jpg",
+  "descricaoJa": "セミロングリップによる切れの良いハイピッチタイトウォブリング。ミディアム〜ファストリトリーブが得意で、水面下1m程度を狙える。アジ・メバル用の枠に留まらず、ライトゲームのあらゆる魚種が対象。",
+  "busca": "海太郎 アメミノー 48MR",
+  "resumo": {
+   "tamanho": [
+    "48"
+   ],
+   "pesoG": [
+    "2.3",
+    "2.7"
+   ],
+   "anzol": [
+    "#16"
+   ],
+   "pecas": [
+    "micro minnow (SF e SS)"
+   ],
+   "precoMin": 1200,
+   "precoMax": 1200
+  }
+ },
+ {
+  "id": "ame-minnow-55sr",
+  "marca": "issei",
+  "tipo": "plug",
+  "nome": "ISSEI Umitaro Ame Minnow 55SR",
+  "nomeJa": "海太郎 アメミノー 55SR",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://issei.tv/umitaro/65595.html",
+  "fotoOrigem": "https://issei.tv/wordpress/wp-content/uploads/2024/10/c8ab2b44282bfaf813cc2ff5f9a1c593-1.jpg",
+  "descricaoJa": "SFは水面直下〜約50cmをデッドスローからミドルスピードで引き、水面を意識した魚を狙う。SSは飛距離が伸びてサーチエリアが広がり、カウントダウンで深いレンジも探れる。",
+  "busca": "海太郎 アメミノー 55SR",
+  "resumo": {
+   "tamanho": [
+    "55"
+   ],
+   "pesoG": [
+    "3.8",
+    "3.9"
+   ],
+   "anzol": [
+    "#14"
+   ],
+   "pecas": [
+    "micro minnow (SF e SS)"
+   ],
+   "precoMin": 1300,
+   "precoMax": 1300
+  }
+ },
+ {
+  "id": "ame-pen-55",
+  "marca": "issei",
+  "tipo": "plug",
+  "nome": "ISSEI Umitaro Ame Pen 55",
+  "nomeJa": "海太郎 アメペン55",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://issei.tv/umitaro/65356.html",
+  "fotoOrigem": "https://issei.tv/wordpress/wp-content/uploads/2024/10/a11b4bb3ba448d1fa402ac3dc62cc91f-2.jpg",
+  "descricaoJa": "ペンシルベイトとポッパーの特徴を併せ持つSWライトゲーム用トップウォータープラグ。フロントのカップで水飛沫を立て、ドッグウォークで逃げ惑うベイトを演出。ステイ時は頭を約70度上げて浮く。",
+  "busca": "海太郎 アメペン55",
+  "resumo": {
+   "tamanho": [
+    "55"
+   ],
+   "pesoG": [
+    "3"
+   ],
+   "anzol": [
+    "#14"
+   ],
+   "pecas": [
+    "micro pencil-popper"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ }
+]
