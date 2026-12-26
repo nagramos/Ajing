@@ -1,0 +1,187 @@
+[
+ {
+  "id": "meba-minnow",
+  "marca": "rudies",
+  "tipo": "plug",
+  "nome": "Rudie's Meba Minnow",
+  "nomeJa": "ルーディーズ メバミノー",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://rudies.co.jp/?product=%e3%83%a1%e3%83%90%e3%83%9f%e3%83%8e%e3%83%bc",
+  "fotoOrigem": "https://rudies.co.jp/wp-content/uploads/2018/01/mebaminnow1.jpg",
+  "descricaoJa": "重心移動でぶっ飛び!! 今までミノーでは届かなかったあのポイントへ大胆アプローチ。タダ巻きでゆらゆらウォブリング、浮き上がり時の浮力もギリギリまで抑え、いずれのアクションでもバイトを誘える専用設計。メバルの食性を利用した特化型ミノー。",
+  "busca": "メバミノー",
+  "resumo": {
+   "tamanho": [
+    "46"
+   ],
+   "pesoG": [
+    "3.6",
+    "4.2"
+   ],
+   "anzol": [],
+   "pecas": [
+    "minnow flutuante e semiafundante"
+   ],
+   "precoMin": 1400,
+   "precoMax": 1400
+  }
+ },
+ {
+  "id": "meba-minnow-jt",
+  "marca": "rudies",
+  "tipo": "plug",
+  "nome": "Rudie's Meba Minnow JT",
+  "nomeJa": "ルーディーズ メバミノーJT",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://rudies.co.jp/?product=%e3%83%a1%e3%83%90%e3%83%9f%e3%83%8e%e3%83%bcjt",
+  "fotoOrigem": "https://rudies.co.jp/wp-content/uploads/2026/03/97ca3c3eb640a0b28add5bf75c40b178.png",
+  "descricaoJa": "メバミノーが大幅な進化を遂げて帰ってきた。ボディに「ジョイントシステム」を採用したことでベイトを彷彿させるリアルなスイムアクションを実現。スレたメバルの捕食本能にスイッチを入れる釣獲力を追求したジョイント式小型プラグ。",
+  "busca": "メバミノーJT",
+  "resumo": {
+   "tamanho": [
+    "50"
+   ],
+   "pesoG": [
+    "4.6",
+    "5.4"
+   ],
+   "anzol": [
+    "#12"
+   ],
+   "pecas": [
+    "minnow articulado (flutuante e afundante)"
+   ],
+   "precoMin": 1050,
+   "precoMax": 1050
+  }
+ },
+ {
+  "id": "meba-popper-z",
+  "marca": "rudies",
+  "tipo": "plug",
+  "nome": "Rudie's Meba Popper Z",
+  "nomeJa": "ルーディーズ メバポッパーZ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://rudies.co.jp/?product=%e3%83%a1%e3%83%90%e3%83%9d%e3%83%83%e3%83%91%e3%83%bc%ef%bd%9a",
+  "fotoOrigem": "https://rudies.co.jp/wp-content/uploads/2019/12/d0b14b07b43b4d916557d13c50a324fd.jpg",
+  "descricaoJa": "ロッドを下げ、ハンドルを半~1回転リーリングするだけでメバルが好む「ポップ音」と「スプラッシュ」が発生。アクションが見えるグローカップ＆ステルス効果の高いレッドフック＆バイトポイントとなるグローティンセルを標準搭載。",
+  "busca": "メバポッパーZ",
+  "resumo": {
+   "tamanho": [
+    "35"
+   ],
+   "pesoG": [
+    "3.5"
+   ],
+   "anzol": [
+    "#16"
+   ],
+   "pecas": [
+    "popper de superfície"
+   ],
+   "precoMin": 1050,
+   "precoMax": 1050
+  }
+ },
+ {
+  "id": "gyoshi-metal",
+  "marca": "rudies",
+  "tipo": "metal",
+  "nome": "Rudie's Gyoshi Metal",
+  "nomeJa": "ルーディーズ 魚子メタル",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://rudies.co.jp/?product=%e9%ad%9a%e5%ad%90%e3%83%a1%e3%82%bf%e3%83%ab%ef%bc%88%e3%82%ae%e3%83%a7%e3%82%b7%e3%83%a1%e3%82%bf%e3%83%ab%ef%bc%89",
+  "fotoOrigem": "https://rudies.co.jp/wp-content/uploads/2018/10/88ceea8462bc1072a6789784409fe480.jpg",
+  "descricaoJa": "スーパーライトショアスロージギング専用モデル。エステルラインや極細PEでそのままキャスト。ジグヘッドでは届かない竿抜けエリアを狙え、アジをメインターゲットに様々なターゲットをキャッチ。",
+  "busca": "魚子メタル",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "0.6",
+    "10"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro metal jig (slow jigging super leve)"
+   ],
+   "precoMin": 620,
+   "precoMax": 620
+  }
+ },
+ {
+  "id": "gyoshi-vibe",
+  "marca": "rudies",
+  "tipo": "metal",
+  "nome": "Rudie's Gyoshi Vibe",
+  "nomeJa": "ルーディーズ 魚子バイブ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://rudies.co.jp/?product=%e9%ad%9a%e5%ad%90%e3%83%90%e3%82%a4%e3%83%96",
+  "fotoOrigem": "https://rudies.co.jp/wp-content/uploads/2019/09/9e1b64086f269c7caaa1f8f82e97783c.jpg",
+  "descricaoJa": "アジ・メバルをメインとし、何でも釣れるマイクロメタルゲーム。圧倒的な使用感と強波動による集魚効果は絶大。堤防にいるほぼ全ての魚がターゲット。",
+  "busca": "魚子バイブ",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1.0",
+    "2.5"
+   ],
+   "anzol": [
+    "#10-#12"
+   ],
+   "pecas": [
+    "micro metal vibe"
+   ],
+   "precoMin": 620,
+   "precoMax": 620
+  }
+ },
+ {
+  "id": "meba-vibe-head",
+  "marca": "rudies",
+  "tipo": "jighead",
+  "nome": "Rudie's Meba Vibe Head",
+  "nomeJa": "ルーディーズ メババイブヘッド",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://rudies.co.jp/?product=mebaru",
+  "fotoOrigem": "https://rudies.co.jp/wp-content/uploads/2016/11/16144397_769008323256889_1660232894_n.jpg",
+  "descricaoJa": "メバVIBE HEADはスナップを入れ替えるだけで「静」・「動」のアクションを切り替えられる。スイミングポイントにセットでウォブリング、ノンスイムポイントでI字系。低重心でフックは常に上向き。",
+  "busca": "メババイブヘッド",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1.0",
+    "1.3",
+    "1.5",
+    "1.8",
+    "2.0",
+    "2.3"
+   ],
+   "anzol": [
+    "オリジナル (open gape)"
+   ],
+   "pecas": [
+    "jighead com snap (2 ações)"
+   ],
+   "precoMin": 450,
+   "precoMax": 450
+  }
+ }
+]

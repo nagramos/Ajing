@@ -5640,5 +5640,83 @@
   ],
   "copiadoEm": "2026-12-26",
   "r2": "https://fotos-ajing.jigpedia.com/megabass/terrier.webp"
+ },
+ "rudies/meba-minnow": {
+  "produto": "Rudie's Meba Minnow",
+  "origem": "https://rudies.co.jp/wp-content/uploads/2018/01/mebaminnow1.jpg",
+  "paginaFabricante": "https://rudies.co.jp/?product=%e3%83%a1%e3%83%90%e3%83%9f%e3%83%8e%e3%83%bc",
+  "sha256Original": "ebb939846a7e7ab82681844e926921d64c0d5d6f546fb4f6eae5ddddebf94a5e",
+  "bytesOriginal": 950492,
+  "larguraAltura": [
+   900,
+   420
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/rudies/meba-minnow.webp"
+ },
+ "rudies/meba-minnow-jt": {
+  "produto": "Rudie's Meba Minnow JT",
+  "origem": "https://rudies.co.jp/wp-content/uploads/2026/03/97ca3c3eb640a0b28add5bf75c40b178.png",
+  "paginaFabricante": "https://rudies.co.jp/?product=%e3%83%a1%e3%83%90%e3%83%9f%e3%83%8e%e3%83%bcjt",
+  "sha256Original": "1d28ec32b6449af96c0b16cb887fa3c10f813da583fb10db4de106981a694270",
+  "bytesOriginal": 1507420,
+  "larguraAltura": [
+   900,
+   867
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/rudies/meba-minnow-jt.webp"
+ },
+ "rudies/meba-popper-z": {
+  "produto": "Rudie's Meba Popper Z",
+  "origem": "https://rudies.co.jp/wp-content/uploads/2019/12/d0b14b07b43b4d916557d13c50a324fd.jpg",
+  "paginaFabricante": "https://rudies.co.jp/?product=%e3%83%a1%e3%83%90%e3%83%9d%e3%83%83%e3%83%91%e3%83%bc%ef%bd%9a",
+  "sha256Original": "e5461afc36fda89a9976283798840f208677a662e033000bfacdbff23725ad99",
+  "bytesOriginal": 197772,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/rudies/meba-popper-z.webp"
+ },
+ "rudies/gyoshi-metal": {
+  "produto": "Rudie's Gyoshi Metal",
+  "origem": "https://rudies.co.jp/wp-content/uploads/2018/10/88ceea8462bc1072a6789784409fe480.jpg",
+  "paginaFabricante": "https://rudies.co.jp/?product=%e9%ad%9a%e5%ad%90%e3%83%a1%e3%82%bf%e3%83%ab%ef%bc%88%e3%82%ae%e3%83%a7%e3%82%b7%e3%83%a1%e3%82%bf%e3%83%ab%ef%bc%89",
+  "sha256Original": "cc7a6fb22769c2b53b343512ee2c27ab20463259d01a88fe0119e1b6263ac3ac",
+  "bytesOriginal": 240992,
+  "larguraAltura": [
+   900,
+   599
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/rudies/gyoshi-metal.webp"
+ },
+ "rudies/gyoshi-vibe": {
+  "produto": "Rudie's Gyoshi Vibe",
+  "origem": "https://rudies.co.jp/wp-content/uploads/2019/09/9e1b64086f269c7caaa1f8f82e97783c.jpg",
+  "paginaFabricante": "https://rudies.co.jp/?product=%e9%ad%9a%e5%ad%90%e3%83%90%e3%82%a4%e3%83%96",
+  "sha256Original": "1a49093e2071d0157e92ad23a9a8213b4d84a75ee5ccd36ba26df7b6e0583bd3",
+  "bytesOriginal": 246578,
+  "larguraAltura": [
+   900,
+   508
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/rudies/gyoshi-vibe.webp"
+ },
+ "rudies/meba-vibe-head": {
+  "produto": "Rudie's Meba Vibe Head",
+  "origem": "https://rudies.co.jp/wp-content/uploads/2016/11/16144397_769008323256889_1660232894_n.jpg",
+  "paginaFabricante": "https://rudies.co.jp/?product=mebaru",
+  "sha256Original": "fba434396e4b8f6d0fc15bc44954e56f5875d73ef350c119c1b608d37dd589b6",
+  "bytesOriginal": 71162,
+  "larguraAltura": [
+   661,
+   313
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/rudies/meba-vibe-head.webp"
  }
 }
