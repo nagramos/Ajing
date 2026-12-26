@@ -1,0 +1,24 @@
+---
+// Página de marca ou de tipo: lista estática com todas as iscas (boa para busca e sem JavaScript).
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { textos, rota, TIPOS } from '../lib/i18n.js';
+const { lang = 'pt', titulo, desc, caminho, ativo = 'iscas', lista, cabeca = '', extra = null, jsonld = null } = Astro.props;
+const T = textos(lang);
+---
+<Base lang={lang} title={titulo} description={desc} caminho={caminho} ativo={ativo} jsonld={jsonld}>
+  <div class="faixa-topo" slot="head"><div class="wrap page-head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{T.nomeSite}</a> › {cabeca || titulo}</div>
+    <h1>{titulo}</h1>
+    <p>{desc}</p>
+  </div></div>
+  <main class="wrap" id="conteudo">
+    <div class="chips-nav" aria-label={T.tipo}>
+      {TIPOS.map(x => <a class="chip" href={rota(lang, `/tipo/${x.slug}/`)}>{lang === 'ja' ? x.ja : x.pt}</a>)}
+      <a class="chip" href={rota(lang, '/marcas/')}>{T.verMarcas}</a>
+    </div>
+    <p class="contagem"><b>{lista.length}</b> {lang === 'ja' ? T.iscasPl : (lista.length === 1 ? T.isca : T.iscasPl)}</p>
+    <div class="grid">{lista.map((i, n) => <Card isca={i} lang={lang} prioridade={n < 4} />)}</div>
+    {extra && <div class="venda" style="margin-top:28px"><h3>{T.buscaMarca}</h3><div class="lojas">{extra.map(([n, u]) => <a class="btn ghost" href={u} target="_blank" rel="noopener">{n}</a>)}</div></div>}
+  </main>
+</Base>

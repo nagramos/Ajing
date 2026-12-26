@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import { textos, rota } from '../lib/i18n.js';
+const { lang = 'pt' } = Astro.props;
+const T = textos(lang);
+---
+<Base lang={lang} title={T.notFoundT} description={T.notFoundD} caminho="/404/" noindex={true} alternar={false}>
+  <div class="faixa-topo" slot="head"><div class="wrap page-head"><h1>{T.notFoundT}</h1><p>{T.notFoundD}</p></div></div>
+  <main class="wrap" id="conteudo"><p><a class="btn" style="display:inline-flex" href={rota(lang, '/')}>{T.verIscas}</a></p></main>
+</Base>

@@ -3,3 +3,6 @@ ferramentas/brutos/
 fotos/
 entrada/
 __pycache__/
+node_modules/
+dist/
+.astro/

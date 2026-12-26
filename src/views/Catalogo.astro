@@ -1,0 +1,137 @@
+---
+// Home do Light Game: filtros por tipo, marca e busca. Os 30 primeiros cards já vêm no HTML (SEO e carga rápida); o resto vem do índice leve.
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { iscas, marcas, marcaJa } from '../lib/dados.js';
+import { textos, rota, TIPOS } from '../lib/i18n.js';
+const { lang = 'pt' } = Astro.props;
+const T = textos(lang);
+const ja = lang === 'ja';
+const cfg = {
+  lang, indice: rota(lang, '/indice.json'), passo: 30, topo: 10,
+  tipos: TIPOS.map(x => [x.t, ja ? x.ja : x.pt]),
+  marcasNomes: Object.fromEntries(marcas.map(m => [m.slug, m.nome])),
+  marcasJa: marcaJa,
+  T: { todos: T.todos, todas: T.todas, todasMarcas: T.todasMarcas, tipo: T.tipo, marca: T.marca, verMenos: T.verMenos, isca: T.isca, iscasPl: T.iscasPl, de: T.de, vazioT: T.vazioT, vazioD: T.vazioD, apagarBusca: T.apagarBusca, verTodas: T.verTodas,
+    maisUm: ja ? 'ほか1ブランド' : 'Mais 1 marca', maisN: ja ? 'ほか#ブランド' : 'Mais # marcas', carregar: ja ? 'さらに#点を表示（残り&点）' : 'Carregar mais # (faltam &)',
+    tirarMarca: ja ? 'ブランド「#」を外す' : 'Tirar a marca #', tirarTipo: ja ? 'タイプ「#」を外す' : 'Tirar o tipo #', tirarFiltro: ja ? '絞り込み「#」を外す' : 'Tirar filtro #', fav: ja ? 'お気に入りに追加' : 'Salvar nos favoritos', todasLabel: ja ? 'すべてのブランド' : 'Todas as marcas' },
+};
+const ordem = iscas; // ordem do consolidado (marca, depois isca)
+const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Light Game · Jigpedia', url: 'https://ajing.jigpedia.com' + rota(lang, '/'), inLanguage: ja ? 'ja' : 'pt-BR' };
+---
+<Base lang={lang} title={T.nomeSite} description={T.homeSeo} caminho="/" ativo="iscas" jsonld={jsonld}>
+  <div class="faixa-topo" slot="head"><div class="wrap page-head">
+    <div class="crumbs"><a href="https://jigpedia.com/">Jigpedia</a> / {T.nomeSite}</div>
+    <h1>{T.homeTitulo}</h1>
+    <p>{T.homeDesc}</p>
+  </div></div>
+
+  <main class="wrap" id="conteudo">
+    <form class="filtros" role="search" id="form">
+      <input class="input" id="q" type="search" placeholder={T.buscar} aria-label={T.buscar} autocomplete="off" enterkeyhint="search">
+      <div><span class="rot" id="rot-tipo">{T.tipo}</span><div class="linha tipos" id="tipos" role="group" aria-labelledby="rot-tipo">
+        <span class="chip" aria-pressed="true">{T.todos}<small>{iscas.length}</small></span>
+        {TIPOS.map(x => <a class="chip" href={rota(lang, `/tipo/${x.slug}/`)}>{ja ? x.ja : x.pt}<small>{iscas.filter(i => i.tipo === x.t).length}</small></a>)}
+      </div></div>
+      <div class="marca-sel"><label class="rot" for="sel">{T.marca}</label><select id="sel"><option value="">{T.todasMarcas} ({iscas.length})</option></select></div>
+      <div class="marcas-chips"><span class="rot" id="rot-marca">{T.marca}</span><div class="linha" id="marcas" role="group" aria-labelledby="rot-marca"></div></div>
+    </form>
+    <div class="barra"><p class="contagem" id="cont" role="status"><b>{iscas.length}</b> {ja ? T.iscasPl : T.iscasPl}</p><span id="tags" class="linha" hidden></span><button type="button" class="limpar" id="limpar" hidden>{T.limpar}</button></div>
+    <h2 class="so-leitor" id="resultados" tabindex="-1">{T.resultados}</h2>
+    <div class="grid" id="grid">
+      {ordem.slice(0, 30).map((i, n) => <Card isca={i} lang={lang} prioridade={n < 4} />)}
+    </div>
+    <div id="vazio"></div>
+    <button type="button" class="vmais" id="mais">{T.carregarMais(30, iscas.length - 30)}</button>
+    <noscript><p class="aviso">{ja ? '絞り込みにはJavaScriptが必要です。ブランドとタイプのページから一覧をご覧ください。' : 'Os filtros precisam do JavaScript. Use as páginas de marcas e de tipos para ver a lista.'}</p></noscript>
+    <p class="lista-sec" style="margin-top:28px"><a class="btn ghost" href={rota(lang, '/marcas/')} style="display:inline-flex">{T.verMarcas}</a></p>
+  </main>
+  <script type="application/json" id="cat-cfg" set:html={JSON.stringify(cfg)}></script>
+  <script>
+    const C = JSON.parse(document.getElementById('cat-cfg').textContent), T = C.T, ja = C.lang === 'ja';
+    const $ = id => document.getElementById(id);
+    const E = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const norm = s => s.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const pre = ja ? '/ja' : '';
+    let D = [], tipo = '', marca = '', q = '', lim = C.passo, aberto = false, pronto = false;
+    const tNome = Object.fromEntries(C.tipos);
+    const rotM = s => (ja ? C.marcasJa[s] : C.marcasNomes[s]);
+    const casa = (p, semT, semM) => (semT || !tipo || p.t === tipo) && (semM || !marca || p.s === marca) && q.split(/\s+/).every(w => p.k.includes(w));
+    const cont = (l, c) => l.reduce((o, p) => (o[p[c]] = (o[p[c]] || 0) + 1, o), {});
+    const chip = (attr, v, rot, n, on) => `<button type="button" class="chip" ${attr}="${E(v)}" aria-pressed="${on}"${!n && !on ? ' disabled' : ''}>${E(rot)}<small>${n}</small></button>`;
+
+    function filtros() {
+      const semT = D.filter(p => casa(p, true, false)), semM = D.filter(p => casa(p, false, true));
+      const ct = cont(semT, 't'), cm = cont(semM, 's');
+      const slugs = Object.keys(C.marcasNomes), total = cont(D, 's');
+      const AZ = slugs.sort((a, b) => C.marcasNomes[a].localeCompare(C.marcasNomes[b], 'pt', { sensitivity: 'base' }));
+      const TOP = [...AZ].sort((a, b) => (total[b] || 0) - (total[a] || 0));
+      $('tipos').innerHTML = chip('data-t', '', T.todos, semT.length, !tipo) + C.tipos.map(t => chip('data-t', t[0], t[1], ct[t[0]] || 0, tipo === t[0])).join('');
+      let ms = aberto ? AZ : TOP.filter(m => cm[m]).slice(0, C.topo);
+      if (marca && !ms.includes(marca)) ms = [marca, ...ms];
+      const resto = AZ.filter(m => cm[m] && !ms.includes(m)).length;
+      $('marcas').innerHTML = chip('data-m', '', T.todas, semM.length, !marca) + ms.map(m => chip('data-m', m, C.marcasNomes[m], cm[m] || 0, marca === m)).join('') +
+        (aberto || resto ? `<button type="button" class="chip outros" id="outros" aria-expanded="${aberto}">${aberto ? T.verMenos : (resto === 1 ? T.maisUm : T.maisN.replace('#', resto))}</button>` : '');
+      $('sel').innerHTML = `<option value="">${T.todasLabel} (${semM.length})</option>` + AZ.map(m => `<option value="${E(m)}"${m === marca ? ' selected' : ''}${!cm[m] && m !== marca ? ' disabled' : ''}>${E(C.marcasNomes[m])} (${cm[m] || 0})</option>`).join('');
+    }
+    const card = p => {
+      const nome = ja ? (p.nj || p.n) : p.n, sub = !ja && p.nj && p.nj !== p.n ? `<span class="ja" lang="ja">${E(p.nj)}</span>` : '';
+      return `<article class="card"><a class="abrir" href="${pre}/iscas/${E(p.c)}/"><span class="img${p.fd ? ' escuro' : ''}"${p.fd ? ` style="background:${E(p.fd)}"` : ''}><img src="${E(p.f)}" alt="${E(p.m + ' ' + p.n)}" loading="lazy" decoding="async"></span><span class="body"><span class="mk">${E(p.m)}</span><h3${ja ? ' lang="ja"' : ''}>${E(nome)}</h3>${sub}<span class="w">${E(p.r) || '&nbsp;'}</span></span></a><button type="button" class="fav" data-fav="${E(p.c)}" aria-pressed="false" aria-label="${T.fav}" title="${T.fav}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 5 6 5c2 0 3.3 1 4 2.2h4C14.7 6 16 5 18 5c3.3 0 5.1 3.4 3.6 6.8C19.5 16.4 12 21 12 21z"/></svg></button></article>`;
+    };
+    function vazio() {
+      const n = (t, m, s) => D.filter(p => (!t || p.t === t) && (!m || p.s === m) && s.split(/\s+/).every(w => p.k.includes(w))).length;
+      const sai = [];
+      if (q) sai.push(['q', T.apagarBusca, n(tipo, marca, '')]);
+      if (marca) sai.push(['m', T.tirarMarca.replace('#', rotM(marca)), n(tipo, '', q)]);
+      if (tipo) sai.push(['t', T.tirarTipo.replace('#', tNome[tipo]), n('', marca, q)]);
+      return `<div class="vazio-box"><strong>${T.vazioT}</strong>${T.vazioD}<div class="linha">${sai.filter(s => s[2]).map(s => `<button type="button" class="chip" data-tira="${s[0]}">${E(s[1])}<small>${s[2]}</small></button>`).join('')}<button type="button" class="chip" data-tira="tudo">${T.verTodas}<small>${D.length}</small></button></div></div>`;
+    }
+    function lista() {
+      const l = D.filter(p => casa(p));
+      const nome = ja ? T.iscasPl : (l.length === 1 ? T.isca : T.iscasPl);
+      $('cont').innerHTML = ja ? `<b>${l.length}</b>${T.iscasPl}${l.length === D.length ? '' : ` ${T.de} ${D.length}${T.iscasPl}`}` : `<b>${l.length}</b> ${nome}${l.length === D.length ? '' : ` ${T.de} ${D.length}`}`;
+      const tg = [marca && ['m', rotM(marca)], tipo && ['t', tNome[tipo]], q && ['q', '“' + $('q').value.trim() + '”']].filter(Boolean);
+      $('tags').innerHTML = tg.map(x => `<button type="button" class="tag" data-tira="${x[0]}" aria-label="${E(T.tirarFiltro.replace('#', x[1]))}"><span>${E(x[1])}</span><i aria-hidden="true">×</i></button>`).join('');
+      $('tags').hidden = $('limpar').hidden = !tg.length;
+      $('grid').innerHTML = l.slice(0, lim).map(card).join('');
+      $('vazio').innerHTML = l.length ? '' : vazio();
+      const falta = l.length - lim;
+      $('mais').hidden = falta <= 0;
+      if (falta > 0) $('mais').textContent = T.carregar.replace('#', Math.min(C.passo, falta)).replace('&', falta);
+      document.dispatchEvent(new Event('ajrender'));
+    }
+    const tudo = () => { filtros(); lista(); };
+    const muda = () => { lim = C.passo; tudo(); };
+    const tira = o => { if (o === 'q' || o === 'tudo') { q = ''; $('q').value = ''; } if (o === 'm' || o === 'tudo') marca = ''; if (o === 't' || o === 'tudo') tipo = ''; muda(); };
+    const foca = sel => { const e = document.querySelector(sel); if (e && !e.disabled) e.focus({ preventScroll: true }); };
+
+    // carrega o índice só quando a pessoa mexe nos filtros
+    async function carrega() {
+      if (pronto) return true;
+      try {
+        const r = await fetch(C.indice); D = await r.json();
+        D.forEach(p => p.k = norm([p.n, p.nj, p.m, p.b].join(' ')));
+        pronto = true; return true;
+      } catch (e) { return false; }
+    }
+    const ativa = async fn => { if (!(await carrega())) return; fn(); };
+    $('form').addEventListener('submit', e => { e.preventDefault(); $('q').blur(); });
+    $('form').addEventListener('focusin', () => carrega().then(ok => { if (ok && !$('marcas').children.length) filtros(); }), { once: true });
+    $('q').addEventListener('input', e => ativa(() => { q = norm(e.target.value.trim()); muda(); }));
+    $('tipos').addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (!b) return; ativa(() => { const v = b.dataset.t; tipo = tipo === v ? '' : v; muda(); foca(`[data-t="${v}"]`); }); });
+    $('marcas').addEventListener('click', e => {
+      if (e.target.closest('#outros')) { ativa(() => { aberto = !aberto; filtros(); foca('#outros'); }); return; }
+      const b = e.target.closest('[data-m]'); if (!b) return;
+      ativa(() => { const v = b.dataset.m; marca = marca === v ? '' : v; muda(); foca(`[data-m="${CSS.escape(v)}"]`); });
+    });
+    $('sel').addEventListener('change', e => ativa(() => { marca = e.target.value; muda(); foca('#sel'); }));
+    $('sel').addEventListener('focus', () => carrega().then(ok => ok && filtros()), { once: true });
+    $('limpar').addEventListener('click', () => ativa(() => { tira('tudo'); foca('#q'); }));
+    for (const id of ['tags', 'vazio']) $(id).addEventListener('click', e => { const b = e.target.closest('[data-tira]'); if (b) { tira(b.dataset.tira); foca('#resultados'); } });
+    $('mais').addEventListener('click', () => ativa(() => { const antes = lim; lim += C.passo; lista(); const n = $('grid').children[antes]; if (n) n.querySelector('.abrir').focus({ preventScroll: true }); }));
+
+    // monta os chips de marca assim que o índice chega (sem esperar clique): pré-carrega em ociosidade
+    const cedo = () => carrega().then(ok => { if (ok) { filtros(); lista(); } });
+    if ('requestIdleCallback' in window) requestIdleCallback(cedo, { timeout: 2500 }); else setTimeout(cedo, 1200);
+  </script>
+</Base>

@@ -1,1 +1,17 @@
-{"type":"module"}
+{
+  "name": "ajing-light-game",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Light Game — catálogo de iscas japonesas para light game (ajing.jigpedia.com)",
+  "scripts": {
+    "dados": "python3 -I ferramentas/consolidar.py",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "validar": "python3 -I ferramentas/consolidar.py --validar"
+  },
+  "dependencies": {
+    "astro": "7.4.1"
+  }
+}

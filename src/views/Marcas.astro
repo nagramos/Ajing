@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { marcas, marcaJa } from '../lib/dados.js';
+import { textos, rota } from '../lib/i18n.js';
+const { lang = 'pt' } = Astro.props;
+const T = textos(lang), ja = lang === 'ja';
+const lista = marcas.slice().sort((a, b) => a.nome.localeCompare(b.nome, 'pt', { sensitivity: 'base' }));
+---
+<Base lang={lang} title={T.marcasTitulo} description={T.marcasDesc} caminho="/marcas/" ativo="marcas">
+  <div class="faixa-topo" slot="head"><div class="wrap page-head">
+    <div class="crumbs"><a href={rota(lang, '/')}>{T.nomeSite}</a> › {T.marcas}</div>
+    <h1>{T.marcasTitulo}</h1><p>{T.marcasDesc}</p>
+  </div></div>
+  <main class="wrap" id="conteudo">
+    <ul class="marcas-grid">
+      {lista.map(m => <li><a href={rota(lang, `/marcas/${m.slug}/`)}><b>{m.nome}</b>{ja && <small lang="ja">{marcaJa[m.slug]}</small>}<small>{T.nIscas(m.total)}</small></a></li>)}
+    </ul>
+  </main>
+</Base>

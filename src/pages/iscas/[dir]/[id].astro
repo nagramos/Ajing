@@ -1,0 +1,7 @@
+---
+import Ficha from '../../../views/Ficha.astro';
+import { iscas } from '../../../lib/dados.js';
+export function getStaticPaths() { return iscas.map(i => ({ params: { dir: i.marcaDir, id: i.id }, props: { isca: i } })); }
+const { isca } = Astro.props;
+---
+<Ficha lang="pt" isca={isca} />

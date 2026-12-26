@@ -1,0 +1,88 @@
+---
+import '../styles/site.css';
+import { textos, rota } from '../lib/i18n.js';
+const { lang = 'pt', title, description = '', caminho = '/', noindex = false, ativo = '', imagem = '', jsonld = null, alternar = true } = Astro.props;
+const T = textos(lang);
+const base = 'https://ajing.jigpedia.com';
+const canon = base + rota(lang, caminho);
+const outro = lang === 'ja' ? 'pt' : 'ja';
+const urlOutro = rota(outro, caminho);
+const titulo = title === T.nomeSite ? `${T.nomeSite} · Jigpedia` : `${title} · ${T.nomeSite}`;
+const cfg = { lang, k: 'ajing:favs', base: rota(lang, '/favoritos/'), rotulos: { salvar: T.favCoracao, tirar: T.favTirar } };
+---
+<!doctype html>
+<html lang={T.htmlLang}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{titulo}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canon}>
+{noindex && <meta name="robots" content="noindex,follow">}
+{alternar && <link rel="alternate" hreflang="pt-BR" href={base + caminho}>}
+{alternar && <link rel="alternate" hreflang="ja" href={base + '/ja' + caminho}>}
+{alternar && <link rel="alternate" hreflang="x-default" href={base + caminho}>}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Light Game · Jigpedia">
+<meta property="og:title" content={titulo}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canon}>
+<meta property="og:locale" content={lang === 'ja' ? 'ja_JP' : 'pt_BR'}>
+{imagem && <meta property="og:image" content={imagem}>}
+<meta name="twitter:card" content={imagem ? 'summary_large_image' : 'summary'}>
+<link rel="preload" href="/fontes/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f1f3d">
+{jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+</head>
+<body>
+<a class="pular" href="#conteudo">{T.pular}</a>
+<header class="top"><div class="wrap"><nav class="main" aria-label={T.menu}>
+  <a class="logo" href={rota(lang, '/')}><svg class="marca" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#0f1f3d"/><path d="M7 21c3-4 5-4 8 0s5 4 8 0 5-4 6 0" fill="none" stroke="#6fb3bf" stroke-width="2.4" stroke-linecap="round"/><circle cx="25" cy="12" r="3" fill="#d4432a"/></svg>{T.nomeSite} <small>{T.porJigpedia}</small></a>
+  <div class="nav-links">
+    <a href={rota(lang, '/')} aria-current={ativo === 'iscas' ? 'page' : undefined}>{T.iscas}</a>
+    <a href={rota(lang, '/marcas/')} aria-current={ativo === 'marcas' ? 'page' : undefined}>{T.marcas}</a>
+  </div>
+  <div class="nav-dir">
+    {alternar && <a class="idioma" href={urlOutro} hreflang={outro === 'ja' ? 'ja' : 'pt-BR'} lang={outro === 'ja' ? 'ja' : 'pt-BR'} aria-label={T.idiomaOutroLabel}>{T.idiomaOutro}</a>}
+    <a class="fav-topo" href={rota(lang, '/favoritos/')} aria-label={T.favoritos} aria-current={ativo === 'favoritos' ? 'page' : undefined}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 5 6 5c2 0 3.3 1 4 2.2h4C14.7 6 16 5 18 5c3.3 0 5.1 3.4 3.6 6.8C19.5 16.4 12 21 12 21z"/></svg><b id="fav-n" hidden></b></a>
+    <a class="voltar" href="https://jigpedia.com/">{T.jigpedia}</a>
+  </div>
+</nav></div></header>
+<slot name="head" />
+<slot />
+<div class="ondas-rodape" aria-hidden="true"></div>
+<footer class="site"><div class="wrap">
+  <a class="logo" href="https://jigpedia.com/">Jigpedia</a>
+  <a class="ig" href="https://www.instagram.com/macrojig/" target="_blank" rel="noopener">@macrojig</a>
+  <span>{T.rodape1}</span>
+  <span>{T.rodape2}</span>
+</div></footer>
+<script type="application/json" id="aj-cfg" set:html={JSON.stringify(cfg)} />
+<script is:inline>
+/* Favoritos: guardados só neste navegador (localStorage "ajing:favs"). Nada vai para servidor. */
+(function(){
+  var C=JSON.parse(document.getElementById('aj-cfg').textContent),K=C.k,OK=/^[a-z0-9][A-Za-z0-9_\-.]{0,60}\/[A-Za-z0-9_\-.]{1,60}$/;
+  function ler(){try{var v=JSON.parse(localStorage.getItem(K)||'[]');return Array.isArray(v)?v.filter(function(x){return typeof x==='string'&&OK.test(x)}):[]}catch(e){return[]}}
+  function gravar(l){try{localStorage.setItem(K,JSON.stringify(l))}catch(e){}}
+  function tem(id){return ler().indexOf(id)>-1}
+  function pinta(){
+    var l=ler(),n=document.getElementById('fav-n');
+    if(n){n.hidden=!l.length;n.textContent=l.length}
+    document.querySelectorAll('[data-fav]').forEach(function(b){
+      var on=l.indexOf(b.dataset.fav)>-1;b.setAttribute('aria-pressed',on);
+      var r=on?C.rotulos.tirar:C.rotulos.salvar;
+      if(b.classList.contains('fav-btn')){var s=b.querySelector('span');if(s)s.textContent=on?b.dataset.on:b.dataset.off}
+      else{b.setAttribute('aria-label',r);b.title=r}
+    });
+  }
+  function alterna(id){var l=ler(),i=l.indexOf(id);if(i>-1)l.splice(i,1);else l.push(id);gravar(l);pinta();document.dispatchEvent(new CustomEvent('ajfav',{detail:{id:id,salvo:i<0}}))}
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-fav]');if(!b)return;e.preventDefault();e.stopPropagation();alterna(b.dataset.fav)});
+  window.ajFav={ler:ler,gravar:gravar,tem:tem,alterna:alterna,pinta:pinta,ok:function(x){return OK.test(x)}};
+  window.addEventListener('storage',function(e){if(e.key===K)pinta()});
+  pinta();
+  document.addEventListener('ajrender',pinta);
+})();
+</script>
+</body>
+</html>
