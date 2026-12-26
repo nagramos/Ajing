@@ -1,0 +1,722 @@
+[
+ {
+  "id": "daiwa-prisoner",
+  "marca": "metal2",
+  "marcaNome": "DAIWA",
+  "tipo": "metal",
+  "nome": "DAIWA Gekkabijin Prisoner",
+  "nomeJa": "ダイワ 月下美人 プリズナー",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.daiwa.com/jp/product/teuc0l0",
+  "fotoOrigem": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/gekka_prisoner_21/tuika/21GEKKABIJIN_PRISONER7g_KEIMURA_MAIWASHI_4550133543128.jpg",
+  "descricaoJa": "アジやメバルなどライトソルトゲーム専用の月下美人シリーズの鉛製ライトゲーム用メタルジグ。",
+  "busca": "ダイワ 月下美人 プリズナー",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [
+    "29",
+    "35",
+    "41",
+    "46",
+    "50"
+   ],
+   "pesoG": [
+    "3",
+    "5",
+    "7",
+    "10",
+    "13"
+   ],
+   "anzol": [],
+   "pecas": [
+    "metal jig de chumbo"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "daiwa-crusader-gekiatsu",
+  "marca": "metal2",
+  "marcaNome": "DAIWA",
+  "tipo": "metal",
+  "nome": "DAIWA Crusader Geki-Atsu Salt",
+  "nomeJa": "ダイワ クルセイダー 激アツソルト",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.daiwa.com/jp/product/u4amr1h",
+  "fotoOrigem": "https://390386bd-1bf0-4900-aa10-cac1793c9a23-afd-dqdkdpcqgcc6hahm.z01.azurefd.net/-/media/Project/globeride/daiwa_com_jp/resources/fishing/item/lure/salt_le/crusader_gekiatsu/__icsFiles/afieldfile/2019/01/07/CrusaderGekiatsuSalt_CandyPink.jpg",
+  "descricaoJa": "鉛より比重が軽いのでフォールが遅く、肉厚コンパクト設計で一般的なスプーンより飛距離が伸びる。小型回遊魚から根魚まで狙える。",
+  "busca": "ダイワ クルセイダー 激アツソルト",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [
+    "35",
+    "40"
+   ],
+   "pesoG": [
+    "7",
+    "10"
+   ],
+   "anzol": [],
+   "pecas": [
+    "colher grossa (casting spoon)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "mc-jigpara-micro",
+  "marca": "metal2",
+  "marcaNome": "MAJOR CRAFT",
+  "tipo": "metal",
+  "nome": "Major Craft Jigpara Micro",
+  "nomeJa": "メジャークラフト ジグパラ マイクロ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.majorcraft.co.jp/lure/jpm/",
+  "fotoOrigem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPM_2.png",
+  "descricaoJa": "ライトゲームにマイクロジグのブームを起こしたシリーズ。幅広ボディのスローアクション。3・5gはリアトレブル、7・10gはフロントとリアのトレブル。",
+  "busca": "メジャークラフト ジグパラ マイクロ",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1.5",
+    "3",
+    "5",
+    "7",
+    "10",
+    "15"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro jig (casting)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "mc-jigpara-micro-swim",
+  "marca": "metal2",
+  "marcaNome": "MAJOR CRAFT",
+  "tipo": "metal",
+  "nome": "Major Craft Jigpara Micro Swim",
+  "nomeJa": "メジャークラフト ジグパラ マイクロ スイム",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.majorcraft.co.jp/lure/jpmsw/",
+  "fotoOrigem": "https://www.majorcraft.co.jp/wp-content/uploads/2025/01/JPMSW-main-1.png",
+  "descricaoJa": "遠投に優れたリア重視フォルムで、巻くだけでウォブレイングアクション。確実フッキングのダブルフック仕様。スーパーライトショアジギングにも。",
+  "busca": "メジャークラフト ジグパラ マイクロ スイム",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "3",
+    "5",
+    "7",
+    "10",
+    "15"
+   ],
+   "anzol": [],
+   "pecas": [
+    "jig de nado (rear balance); descontinuado"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "mc-makijig-micro",
+  "marca": "metal2",
+  "marcaNome": "MAJOR CRAFT",
+  "tipo": "metal",
+  "nome": "Major Craft Makijig Micro",
+  "nomeJa": "メジャークラフト マキジグ マイクロ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.majorcraft.co.jp/lure/maki-mic/",
+  "fotoOrigem": "https://www.majorcraft.co.jp/wp-content/uploads/2024/10/MAKI-MICRO-1-1.png",
+  "descricaoJa": "専用ブレードを標準装備し、ただ巻き、ワンピッチ、フォールのどれでもアピール。巻くだけ簡単のスーパーライトショアジギング用。",
+  "busca": "メジャークラフト マキジグ マイクロ",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "3",
+    "5",
+    "7",
+    "10",
+    "15"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro jig com lâmina"
+   ],
+   "precoMin": 540,
+   "precoMax": 540
+  }
+ },
+ {
+  "id": "jackson-gallop-baby",
+  "marca": "metal2",
+  "marcaNome": "Jackson",
+  "tipo": "metal",
+  "nome": "Jackson Gallop Baby",
+  "nomeJa": "ジャクソン ギャロップベイビー",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://jackson.jp/products/gallop-baby",
+  "fotoOrigem": "https://jackson.jp/wp-content/uploads/2019/03/gallopbaby_eyecatch.jpg",
+  "descricaoJa": "アジ・メバル・メッキ・カマスなどライトソルト全般に対応。ヒラヒラとしたフォールアクションが特徴。",
+  "busca": "ジャクソン ギャロップベイビー",
+  "precoTxt": "¥605 a ¥770 (com imposto)",
+  "resumo": {
+   "tamanho": [
+    "31",
+    "36",
+    "41",
+    "46"
+   ],
+   "pesoG": [
+    "3",
+    "5",
+    "7",
+    "10"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro jig (flutter fall)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "duo-tetrajig",
+  "marca": "metal2",
+  "marcaNome": "DUO · TETRA WORKS",
+  "tipo": "metal",
+  "nome": "DUO Tetra Works Tetrajig",
+  "nomeJa": "DUO テトラワークス テトラジグ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.duo-inc.co.jp/product/12",
+  "fotoOrigem": "https://duo-assets.s3.ap-northeast-1.amazonaws.com/img/2018/10/TW_tetrajig.jpg",
+  "descricaoJa": "ワームやプラグにスレたターゲットを攻略するマイクロジグ。センターバランスでライントラブルが少ないフィッシュライクなデザイン。",
+  "busca": "DUO テトラジグ",
+  "precoTxt": "¥770 a ¥825 (com imposto)",
+  "resumo": {
+   "tamanho": [
+    "32",
+    "37",
+    "41",
+    "46"
+   ],
+   "pesoG": [
+    "3",
+    "5",
+    "7",
+    "10"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro jig (center balance)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "palms-miniature-dax",
+  "marca": "metal2",
+  "marcaNome": "PALMS",
+  "tipo": "metal",
+  "nome": "PALMS BitArts Miniature Dax",
+  "nomeJa": "パームス ビットアーツ ミニチュアダックス",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.palmsjapan.com/lures/product/?name=bitarts-miniature-dax",
+  "fotoOrigem": "https://www.palmsjapan.com/lures/product/bitarts-miniature-dax/img/product.jpg",
+  "descricaoJa": "ライトジギングで実績のあるダックスのフィネス版。シルエットとウエイトバランスを再設計し、ロッドワークへの反応とフォール姿勢の安定を両立。",
+  "busca": "パームス ミニチュアダックス",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [
+    "18",
+    "23",
+    "28",
+    "34",
+    "37",
+    "42",
+    "47"
+   ],
+   "pesoG": [
+    "0.9",
+    "1.5",
+    "3",
+    "5",
+    "7",
+    "10",
+    "14"
+   ],
+   "anzol": [],
+   "pecas": [
+    "metal jig fino"
+   ],
+   "precoMin": 580,
+   "precoMax": 580
+  }
+ },
+ {
+  "id": "palms-smelt-tg",
+  "marca": "metal2",
+  "marcaNome": "PALMS",
+  "tipo": "metal",
+  "nome": "PALMS Smelt TG",
+  "nomeJa": "パームス スメルトTG",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.palmsjapan.com/lures/product/?name=smelt-tg",
+  "fotoOrigem": "https://www.palmsjapan.com/lures/product/smelt-tg/img/product.jpg",
+  "descricaoJa": "タングステンによる圧倒的な飛距離とコンパクトなサイズ。スクエアボディがロッドワークに反応し、フラッシングも発生する。",
+  "busca": "パームス スメルトTG",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [
+    "21",
+    "25",
+    "28",
+    "31",
+    "35"
+   ],
+   "pesoG": [
+    "3",
+    "5",
+    "7",
+    "10",
+    "14"
+   ],
+   "anzol": [],
+   "pecas": [
+    "metal jig de tungstênio"
+   ],
+   "precoMin": 850,
+   "precoMax": 850
+  }
+ },
+ {
+  "id": "palms-miniature-gig",
+  "marca": "metal2",
+  "marcaNome": "PALMS",
+  "tipo": "metal",
+  "nome": "PALMS BitArts Miniature GIG",
+  "nomeJa": "パームス ビットアーツ ミニチュアギグ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.palmsjapan.com/lures/product/?name=bitarts-miniature-gig",
+  "fotoOrigem": "https://www.palmsjapan.com/lures/product/bitarts-miniature-gig/img/product.jpg",
+  "descricaoJa": "リアルシェイプのミノースタイルジグ「ギグ」のフィネス版。48mmのスリムボディで6.5g、安定した飛行姿勢でクラストップクラスの飛距離。",
+  "busca": "パームス ミニチュアギグ",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [
+    "48"
+   ],
+   "pesoG": [
+    "6.5"
+   ],
+   "anzol": [],
+   "pecas": [
+    "jig estilo minnow"
+   ],
+   "precoMin": 1320,
+   "precoMax": 1320
+  }
+ },
+ {
+  "id": "hayabusa-hirarin",
+  "marca": "metal2",
+  "marcaNome": "Hayabusa",
+  "tipo": "metal",
+  "nome": "Hayabusa Jack Eye Hirarin",
+  "nomeJa": "ハヤブサ ジャックアイ ヒラリン",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.hayabusa.co.jp/hayabusa/products/FS435/",
+  "fotoOrigem": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS435_1.png",
+  "descricaoJa": "アジ・メバルから小型青物まで狙えるライトスロージグ。極小ボディのスローフォールが根魚や低活性の青物に効く。左右で色が異なる。",
+  "busca": "ハヤブサ ジャックアイ ヒラリン",
+  "precoTxt": "¥715 a ¥737 (com imposto)",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "5",
+    "7",
+    "10"
+   ],
+   "anzol": [],
+   "pecas": [
+    "slow jig"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "hayabusa-mame-hirarin",
+  "marca": "metal2",
+  "marcaNome": "Hayabusa",
+  "tipo": "metal",
+  "nome": "Hayabusa Jack Eye Mame Hirarin",
+  "nomeJa": "ハヤブサ ジャックアイ 豆ヒラリン",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.hayabusa.co.jp/hayabusa/products/FS436/",
+  "fotoOrigem": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS436_1.png",
+  "descricaoJa": "鉛より軽いすず合金で超スローフォールを実現。表裏で異なるカラーによる視覚変化でバイトを誘う。",
+  "busca": "ハヤブサ ジャックアイ 豆ヒラリン",
+  "precoTxt": "¥627 (com imposto)",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1",
+    "1.5"
+   ],
+   "anzol": [],
+   "pecas": [
+    "slow jig (liga de estanho)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "hayabusa-mame-kunekune",
+  "marca": "metal2",
+  "marcaNome": "Hayabusa",
+  "tipo": "metal",
+  "nome": "Hayabusa Jack Eye Mame Kune Kune",
+  "nomeJa": "ハヤブサ ジャックアイ 豆クネクネ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.hayabusa.co.jp/hayabusa/products/FS442/",
+  "fotoOrigem": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS442_1.png",
+  "descricaoJa": "根魚に有効なネクタイを装備。ただ巻きだけでクネクネとしたアクションが出る。",
+  "busca": "ハヤブサ ジャックアイ 豆クネクネ",
+  "precoTxt": "¥770 a ¥792 (com imposto)",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "3",
+    "5",
+    "7",
+    "10",
+    "15"
+   ],
+   "anzol": [],
+   "pecas": [
+    "jig com neckties"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "hayabusa-mame-makimaki",
+  "marca": "metal2",
+  "marcaNome": "Hayabusa",
+  "tipo": "metal",
+  "nome": "Hayabusa Jack Eye Mame Maki Maki",
+  "nomeJa": "ハヤブサ ジャックアイ 豆マキマキ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.hayabusa.co.jp/hayabusa/products/FS434/",
+  "fotoOrigem": "https://www.hayabusa.co.jp/wp/wp-content/themes/hayabusa2019/web_img/him_img/FS434_1.png",
+  "descricaoJa": "巻くだけで釣れる要素はそのままに、メバル・アジ・カマスまでをカバーするジャックアイ マキマキのダウンサイジングモデル。",
+  "busca": "ハヤブサ ジャックアイ 豆マキマキ",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "3",
+    "5",
+    "7",
+    "10"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro jig com lâmina"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "megabass-makippa",
+  "marca": "metal2",
+  "marcaNome": "Megabass",
+  "tipo": "metal",
+  "nome": "Megabass Makippa",
+  "nomeJa": "メガバス マキッパ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.megabass.co.jp/site/products/makippa/",
+  "fotoOrigem": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/main_001_makippa.jpg",
+  "descricaoJa": "投げて巻くだけの新感覚キャスティング・ブレードジグ。着水後すぐ巻けば表層、沈めてから巻けば中層やボトム付近をレンジキープできる。",
+  "busca": "メガバス マキッパ",
+  "precoTxt": "¥700 a ¥860 (por tamanho; sem imposto)",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "3",
+    "5",
+    "7",
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "anzol": [],
+   "pecas": [
+    "blade jig de arremesso"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "tict-maetel-mini",
+  "marca": "metal2",
+  "marcaNome": "TICT",
+  "tipo": "metal",
+  "nome": "TICT Maetel Mini",
+  "nomeJa": "ティクト メーテル ミニ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://tict-net.com/product/maetelmini.html",
+  "fotoOrigem": "https://tict-net.com/product/s_images/b_maetel_mini2.jpg",
+  "descricaoJa": "ライトゲーム用メタルジグ。土佐カブラまたはシングルフックを装備。",
+  "busca": "ティクト メーテル ミニ",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1.5",
+    "3.5",
+    "5",
+    "7",
+    "14"
+   ],
+   "anzol": [],
+   "pecas": [
+    "metal jig leve"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "tackle-house-shores-jig",
+  "marca": "metal2",
+  "marcaNome": "Tackle House",
+  "tipo": "metal",
+  "nome": "Tackle House Shores Jig",
+  "nomeJa": "タックルハウス ショアーズジグ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://www.tacklehouse.co.jp/product/sj.html",
+  "fotoOrigem": "https://www.tacklehouse.co.jp/productphoto/SJ_30_18g.jpg",
+  "descricaoJa": "特徴的な尾翼とブレードの抵抗で、巻く速さに関わらずミノーのようなウォブリング。水平フォールでユラユラ沈み、着水直後からアピール。",
+  "busca": "タックルハウス ショアーズジグ",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [
+    "32",
+    "40",
+    "57",
+    "68"
+   ],
+   "pesoG": [
+    "3",
+    "6",
+    "18",
+    "30"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro jig com cauda"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "issei-neko-metal",
+  "marca": "metal2",
+  "marcaNome": "Issei Umitaro",
+  "tipo": "metal",
+  "nome": "Issei Umitaro Neko Metal",
+  "nomeJa": "海太郎 ネコメタル",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://issei.tv/umitaro/49504.html",
+  "fotoOrigem": "https://issei.tv/wordpress/wp-content/uploads/2022/11/umi_2020nekometal7g_img01.jpg",
+  "descricaoJa": "バイトの多くがフォール中に起きることに着目し、魚が反応するフォール姿勢を研究。ワンピッチ、リフト＆フォール、高速巻きなどに対応。",
+  "busca": "海太郎 ネコメタル",
+  "precoTxt": "¥700 a ¥790 (por peso)",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1.2",
+    "2",
+    "3",
+    "5",
+    "7"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro metal reversível"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "rudies-gyoshi-metal-hirari",
+  "marca": "metal2",
+  "marcaNome": "Rudie's",
+  "tipo": "metal",
+  "nome": "Rudie's Gyoshi Metal Hirari",
+  "nomeJa": "ルーディーズ 魚子メタル～ひらり～",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://rudies.co.jp/?product=1226",
+  "fotoOrigem": "https://rudies.co.jp/wp-content/uploads/2020/04/06.jpg",
+  "descricaoJa": "フィッシュイーターの捕食ポイントであるフォールアクションを突き詰めたマイクロメタル。幅広S字ボディ、縦アイ、グローティンセル。",
+  "busca": "ルーディーズ 魚子メタル ひらり",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1",
+    "1.5",
+    "2",
+    "2.5",
+    "3"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro metal (flutter fall)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "rudies-gyoshi-metal-tsuranuki",
+  "marca": "metal2",
+  "marcaNome": "Rudie's",
+  "tipo": "metal",
+  "nome": "Rudie's Gyoshi Metal Tsuranuki",
+  "nomeJa": "ルーディーズ 魚子メタル貫き",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://rudies.co.jp/?product=%e9%ad%9a%e5%ad%90%e3%83%a1%e3%82%bf%e3%83%ab%e8%b2%ab%e3%81%8d",
+  "fotoOrigem": "https://rudies.co.jp/wp-content/uploads/2022/04/turanuki005.jpg",
+  "descricaoJa": "フック上向き構造で根掛かりを大幅に軽減したマイクロメタル。超マイクロブレードとグローラメで、ボトムも攻められる。",
+  "busca": "ルーディーズ 魚子メタル貫き",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1.5",
+    "2",
+    "2.5",
+    "3",
+    "5"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro metal com lâmina (anzol para cima)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "junglegym-jacoichi",
+  "marca": "metal2",
+  "marcaNome": "Jungle Gym",
+  "tipo": "metal",
+  "nome": "Jungle Gym Jacoichi",
+  "nomeJa": "ジャングルジム ジャコイチ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://junglegym-world.net/1137/",
+  "fotoOrigem": "https://junglegym-world.net/wp-content/uploads/2018/08/JGG026.jpg",
+  "descricaoJa": "アジング・メバリングの極細ライン（エステル）でも投げられる、1gから始まるウルトラライトジグ。",
+  "busca": "ジャングルジム ジャコイチ",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "1",
+    "1.5",
+    "2"
+   ],
+   "anzol": [],
+   "pecas": [
+    "metal jig ultraleve"
+   ],
+   "precoMin": 570,
+   "precoMax": 570
+  }
+ }
+]
