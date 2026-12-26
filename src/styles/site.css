@@ -169,7 +169,10 @@ dl.spec dd{margin:0;font-weight:700;overflow-wrap:anywhere}
 .fv-banner{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#fff;border:1px solid var(--ai);border-radius:12px;padding:12px 16px;margin-bottom:16px}
 .fv-banner p{margin:0;font-weight:700}
 .fv-acoes{margin:20px 0 0}
-.idioma{display:inline-flex;align-items:center;min-height:var(--alvo);padding:0 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px;font-weight:700}
+.idiomas{display:flex;border:1px solid var(--line);border-radius:999px;background:#fff;overflow:hidden}
+.idioma{display:inline-flex;align-items:center;justify-content:center;min-height:calc(var(--alvo) - 2px);min-width:42px;padding:0 10px;font-size:13px;font-weight:700;color:var(--muted)}
+.idioma:hover{color:var(--indigo)}
+.idioma[aria-current=true]{background:var(--indigo);color:#fff}
 .crumbs a{text-decoration:underline;text-underline-offset:3px}
 .aviso{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px}
 :lang(ja){font-family:'Plus Jakarta Sans','Noto Sans JP','Hiragino Sans','Yu Gothic',Meiryo,sans-serif}
@@ -183,5 +186,6 @@ dl.spec dd{margin:0;font-weight:700;overflow-wrap:anywhere}
 @media(max-width:560px){
   .f2{padding:16px}.f2 h1{font-size:22px}
   .nav-dir .voltar{display:none}
-  .idioma{padding:0 12px}
+  .idioma{min-width:36px;padding:0 8px}
+  .nav-dir{gap:6px}.logo small{display:none}
 }

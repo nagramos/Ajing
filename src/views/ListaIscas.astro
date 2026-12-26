@@ -2,7 +2,7 @@
 // Página de marca ou de tipo: lista estática com todas as iscas (boa para busca e sem JavaScript).
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
-import { textos, rota, TIPOS } from '../lib/i18n.js';
+import { textos, rota, TIPOS, nomeTipo } from '../lib/i18n.js';
 const { lang = 'pt', titulo, desc, caminho, ativo = 'iscas', lista, cabeca = '', extra = null, jsonld = null } = Astro.props;
 const T = textos(lang);
 ---
@@ -14,7 +14,7 @@ const T = textos(lang);
   </div></div>
   <main class="wrap" id="conteudo">
     <div class="chips-nav" aria-label={T.tipo}>
-      {TIPOS.map(x => <a class="chip" href={rota(lang, `/tipo/${x.slug}/`)}>{lang === 'ja' ? x.ja : x.pt}</a>)}
+      {TIPOS.map(x => <a class="chip" href={rota(lang, `/tipo/${x.slug}/`)}>{nomeTipo(lang, x)}</a>)}
       <a class="chip" href={rota(lang, '/marcas/')}>{T.verMarcas}</a>
     </div>
     <p class="contagem"><b>{lista.length}</b> {lang === 'ja' ? T.iscasPl : (lista.length === 1 ? T.isca : T.iscasPl)}</p>

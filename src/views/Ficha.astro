@@ -1,25 +1,27 @@
 ---
 import Base from '../layouts/Base.astro';
 import { buscasJapao, marcaJa, urlIsca } from '../lib/dados.js';
-import { textos, rota, rotuloTipo, chaveJa, valorJa } from '../lib/i18n.js';
+import { textos, rota, rotuloTipo, chaveL, valorL, alvoEn } from '../lib/i18n.js';
 const { lang = 'pt', isca: i } = Astro.props;
 const T = textos(lang), ja = lang === 'ja';
 const nome = ja ? (i.nomeJa || i.nomeCurto) : i.nomeCurto;
 const marcaLabel = ja ? marcaJa[i.marcaSlug] : i.marcaNome;
-const specs = i.spec.map(([k, v]) => ja ? [chaveJa(k), valorJa(v)] : [k, v]);
-const preco = i.preco ? (ja ? valorJa(i.preco) : i.preco) : (i.precoAberto ? T.precoAberto : T.naoInformado);
-const alvo = ja ? (i.alvoJa || '') : (i.alvo || '');
-const texto = ja ? '' : i.pt;
+const en = lang === 'en';
+const specs = i.spec.map(([k, v]) => [chaveL(lang, k), valorL(lang, v)]);
+const preco = i.preco ? valorL(lang, i.preco) : (i.precoAberto ? T.precoAberto : T.naoInformado);
+const alvo = ja ? (i.alvoJa || '') : en ? alvoEn(i.alvo || '') : (i.alvo || '');
+const texto = ja || en ? '' : i.pt;
 const original = i.ja || '';
 const lojas = buscasJapao(i.busca);
 const titulo = `${i.marca} ${nome}`;
-const medida = i.resumoCard ? ` ${ja ? valorJa(i.resumoCard) : i.resumoCard}.` : '';
+const medida = i.resumoCard ? ` ${valorL(lang, i.resumoCard)}.` : '';
 const desc = ja
   ? `${i.marca} ${nome}（${rotuloTipo('ja', i.tipo, true)}）のスペックとメーカーサイト。${medida}`.trim()
+  : en ? `${i.marca} ${nome}: ${rotuloTipo('en', i.tipo, true).toLowerCase()} for light game.${medida} Specs, list price, the maker link and a ready-made Japanese search term.`.trim()
   : `${i.marca} ${nome}: ${rotuloTipo('pt', i.tipo, true).toLowerCase()} para light game.${medida} Ficha com medidas, preço de tabela, resumo em português e busca pronta em japonês.`.trim();
 const jsonld = {
   '@context': 'https://schema.org', '@type': 'Product', name: titulo, brand: { '@type': 'Brand', name: i.marca }, image: i.foto,
-  category: rotuloTipo(lang, i.tipo, true), url: i.url, inLanguage: ja ? 'ja' : 'pt-BR',
+  category: rotuloTipo(lang, i.tipo, true), url: i.url, inLanguage: ja ? 'ja' : en ? 'en' : 'pt-BR',
 };
 const caminho = i.rota;
 const escuro = !!i.fundoEscuro;
@@ -44,6 +46,7 @@ const escuro = !!i.fundoEscuro;
         <div class="txt">
           {texto && <p>{texto}</p>}
           {texto && <p class="fonte">{T.resumoNota}</p>}
+          {en && original && <p class="fonte">{T.semTrad}</p>}
           {original && (ja ? <p class="orig" lang="ja">{original}</p> : <details open={!texto}><summary>{T.textoOriginal}</summary><p class="orig" lang="ja">{original}</p></details>)}
         </div>
         <button type="button" class="btn fav-btn" data-fav={i.chave} data-on={T.salvoFav} data-off={T.salvarFav} aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 5 6 5c2 0 3.3 1 4 2.2h4C14.7 6 16 5 18 5c3.3 0 5.1 3.4 3.6 6.8C19.5 16.4 12 21 12 21z"/></svg><span>{T.salvarFav}</span></button>

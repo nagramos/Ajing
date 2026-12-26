@@ -1,10 +1,10 @@
 // Worker próprio do Light Game (NÃO é o Jigpedia nem o Ajing Lab).
-// Sem "routes": o endereço ajing.jigpedia.com é ligado no painel da Cloudflare como Custom domain EXATO.
-// Nunca criar rota *.jigpedia.com/* nem domínio no apex jigpedia.com.
+// O Custom domain é EXATO (ajing.jigpedia.com), no mesmo padrão do ajing-lab. Nunca criar rota *.jigpedia.com/* nem domínio no apex jigpedia.com.
 {
   "name": "ajing",
   "compatibility_date": "2026-10-01",
   "build": { "command": "npm run build" },
+  "routes": [{ "pattern": "ajing.jigpedia.com", "custom_domain": true }],
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"

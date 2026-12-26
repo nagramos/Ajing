@@ -1,17 +1,17 @@
 ---
-// Card limpo: foto, marca, nome, nome em japonês e uma linha de medida. Abre direto a ficha (sem links externos aqui).
-import { urlIsca } from '../lib/dados.js';
-import { valorJa } from '../lib/i18n.js';
+// Card limpo: foto (miniatura), marca, nome, nome em japonês e uma linha de medida. Abre direto a ficha (sem links externos aqui).
+import { urlIsca, miniIsca } from '../lib/dados.js';
+import { valorL, textos } from '../lib/i18n.js';
 const { isca, lang = 'pt', prioridade = false } = Astro.props;
-const ja = lang === 'ja';
-const resumo = ja ? valorJa(isca.resumoCard) : isca.resumoCard;
+const T = textos(lang), ja = lang === 'ja';
+const resumo = valorL(lang, isca.resumoCard);
 const nome = ja ? (isca.nomeJa || isca.nomeCurto) : isca.nomeCurto;
 const sub = !ja && isca.nomeJa && isca.nomeJa !== isca.nomeCurto ? isca.nomeJa : '';
 ---
 <article class="card">
   <a class="abrir" href={urlIsca(lang, isca)}>
-    <span class={'img' + (isca.fundoEscuro ? ' escuro' : '')} style={isca.fundoCor ? `background:${isca.fundoCor}` : undefined}><img src={isca.foto} alt={`${isca.marca} ${isca.nomeCurto}`} loading={prioridade ? 'eager' : 'lazy'} decoding="async"></span>
+    <span class={'img' + (isca.fundoEscuro ? ' escuro' : '')} style={isca.fundoCor ? `background:${isca.fundoCor}` : undefined}><img src={miniIsca(isca)} alt={`${isca.marca} ${isca.nomeCurto}`} loading={prioridade ? 'eager' : 'lazy'} decoding="async"></span>
     <span class="body"><span class="mk">{isca.marca}</span><h3 lang={ja ? 'ja' : undefined}>{nome}</h3>{sub && <span class="ja" lang="ja">{sub}</span>}<span class="w">{resumo || '\u00a0'}</span></span>
   </a>
-  <button type="button" class="fav" data-fav={isca.chave} aria-pressed="false" aria-label={ja ? 'お気に入りに追加' : 'Salvar nos favoritos'} title={ja ? 'お気に入りに追加' : 'Salvar nos favoritos'}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 5 6 5c2 0 3.3 1 4 2.2h4C14.7 6 16 5 18 5c3.3 0 5.1 3.4 3.6 6.8C19.5 16.4 12 21 12 21z"/></svg></button>
+  <button type="button" class="fav" data-fav={isca.chave} aria-pressed="false" aria-label={T.favCoracao} title={T.favCoracao}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 5 6 5c2 0 3.3 1 4 2.2h4C14.7 6 16 5 18 5c3.3 0 5.1 3.4 3.6 6.8C19.5 16.4 12 21 12 21z"/></svg></button>
 </article>
