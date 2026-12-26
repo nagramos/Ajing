@@ -58,3 +58,6 @@ Prévia criada (artefato "Light Game — prévia da home"), gerada de `ferrament
 
 ### Home v2 (25/12/2026, pedido do Nik)
 Removidos: seção Aprender, peixes, números e passos. Home simples: tipos de isca, marcas, cards com link do fabricante e das lojas do Japão (Rakuten, Amazon, Yahoo!), busca. Fonte: `ferramentas/home-lightgame.html`.
+
+### Home aprovada (26/12/2026, Nik)
+Home v3 (busca, tipos, marcas, cards com links, ficha flutuante) aprovada pelo Nik. Próximo: montar o site real (Astro, PT na raiz, /en/ e /ja/), com todas as 415 iscas. Análise de UI/UX do Antigravity pendente (docs/PROMPT-ANTIGRAVITY-HOME.md).
