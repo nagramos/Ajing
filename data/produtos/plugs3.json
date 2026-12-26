@@ -1,0 +1,218 @@
+[
+ {
+  "id": "aw-little-magic",
+  "marca": "plugs3",
+  "marcaNome": "Aqua Wave",
+  "tipo": "plug",
+  "nome": "Aqua Wave Little Magic",
+  "nomeJa": "アクアウェーブ リトルマジック",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://vivanet.co.jp/aquawave/little-magic/",
+  "fotoOrigem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2023/04/mv_littlemagic.jpg",
+  "descricaoJa": "小さめのプラグを使いたいが飛距離が出ない悩みを解消するマイクロシンキングペンシル。空気抵抗の少ない流線形で、若干厚みを持たせた自重アップで抜群の飛距離。",
+  "busca": "アクアウェーブ リトルマジック",
+  "precoTxt": "¥1.300 (preço do fabricante)",
+  "resumo": {
+   "tamanho": [
+    "38"
+   ],
+   "pesoG": [
+    "3.1"
+   ],
+   "anzol": [],
+   "pecas": [
+    "sinking pencil micro"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "aw-mid-magic",
+  "marca": "plugs3",
+  "marcaNome": "Aqua Wave",
+  "tipo": "plug",
+  "nome": "Aqua Wave Mid Magic",
+  "nomeJa": "アクアウェーブ ミッドマジック",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://vivanet.co.jp/aquawave/mid-magic/",
+  "fotoOrigem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/mv_midmagic.jpg",
+  "descricaoJa": "潜行深度は最大40cm。シャローマジックよりもう少し潜る「食わせのマイクロダイバー」。スローシンキングで、デッドスローからミディアムまで対応。",
+  "busca": "アクアウェーブ ミッドマジック",
+  "precoTxt": "¥1.450 (preço do fabricante)",
+  "resumo": {
+   "tamanho": [
+    "50"
+   ],
+   "pesoG": [
+    "3.0"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro diver (slow sinking)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "aw-minnow-magic",
+  "marca": "plugs3",
+  "marcaNome": "Aqua Wave",
+  "tipo": "plug",
+  "nome": "Aqua Wave Minnow Magic",
+  "nomeJa": "アクアウェーブ ミノーマジック",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://vivanet.co.jp/aquawave/minnow-magic/",
+  "fotoOrigem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/08/mv_minnowmagic.jpg",
+  "descricaoJa": "35mmの小粒ボディにマグネット式重心移動をセット。飛行姿勢を崩さず高いキャスタビリティ。ロール寄りのウォブンロールで直進安定性が高い。",
+  "busca": "アクアウェーブ ミノーマジック",
+  "precoTxt": "¥1.250 (preço do fabricante)",
+  "resumo": {
+   "tamanho": [
+    "35"
+   ],
+   "pesoG": [
+    "2.6",
+    "2.8"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro minnow (F e S)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "aw-s-magic",
+  "marca": "plugs3",
+  "marcaNome": "Aqua Wave",
+  "tipo": "plug",
+  "nome": "Aqua Wave S Magic",
+  "nomeJa": "アクアウェーブ Sマジック",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://vivanet.co.jp/aquawave/s-magic/",
+  "fotoOrigem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/mv_smagic.jpg",
+  "descricaoJa": "独自のボディデザインが作る滑らかなS字軌道。ハイアピール×ローインパクトのライトソルト用シンキングペンシル。",
+  "busca": "アクアウェーブ Sマジック",
+  "precoTxt": "¥1.400 (preço do fabricante)",
+  "resumo": {
+   "tamanho": [
+    "45"
+   ],
+   "pesoG": [
+    "3.0"
+   ],
+   "anzol": [],
+   "pecas": [
+    "sinking pencil"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "aw-shallow-magic",
+  "marca": "plugs3",
+  "marcaNome": "Aqua Wave",
+  "tipo": "plug",
+  "nome": "Aqua Wave Shallow Magic 45",
+  "nomeJa": "アクアウェーブ シャローマジック",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://vivanet.co.jp/aquawave/shallow-magic/",
+  "fotoOrigem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/mv_shallow.jpg",
+  "descricaoJa": "水深20cmまでを狙うマイクロ・シャローミノー。低比重のシンキングで、投げて巻くだけで広範囲のシャローを探れる。",
+  "busca": "アクアウェーブ シャローマジック",
+  "precoTxt": "¥1.400 (preço do fabricante)",
+  "resumo": {
+   "tamanho": [
+    "45"
+   ],
+   "pesoG": [
+    "1.8"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro shallow minnow (sinking)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "tict-flopper-38",
+  "marca": "plugs3",
+  "marcaNome": "TICT",
+  "tipo": "plug",
+  "nome": "TICT Flopper 38",
+  "nomeJa": "ティクト フロッパー38",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://tict-net.com/product/flopper38.html",
+  "fotoOrigem": "https://tict-net.com/product/hardlure/b_flopper1.jpg",
+  "descricaoJa": "ライトゲーム用の38mmソリッドのマイクロシンキングペンシル。",
+  "busca": "ティクト フロッパー38",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [
+    "38"
+   ],
+   "pesoG": [
+    "2.5"
+   ],
+   "anzol": [],
+   "pecas": [
+    "sinking pencil micro (solid)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "aw-metalmagic-mini",
+  "marca": "plugs3",
+  "marcaNome": "Aqua Wave",
+  "tipo": "metal",
+  "nome": "Aqua Wave Metal Magic Mini (7 g)",
+  "nomeJa": "アクアウェーブ メタルマジックミニ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://vivanet.co.jp/aquawave/metalmagic-mini/",
+  "fotoOrigem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2024/07/mv_matalmagic_mini_redeye.jpg",
+  "descricaoJa": "身近な堤防のアジやメバル、サバ・メッキ・カマスなど小型回遊魚や根魚まで、投げて巻くだけ。お尻のブレードがくるくる回って魚を誘うミニサイズ。",
+  "busca": "アクアウェーブ メタルマジックミニ",
+  "precoTxt": "¥900 (preço do fabricante)",
+  "resumo": {
+   "tamanho": [],
+   "pesoG": [
+    "7"
+   ],
+   "anzol": [],
+   "pecas": [
+    "jig com lâmina"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ }
+]

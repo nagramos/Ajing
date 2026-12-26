@@ -6251,5 +6251,96 @@
   ],
   "copiadoEm": "2026-12-26",
   "r2": "https://fotos-ajing.jigpedia.com/metal2/ima-gun-kichi.webp"
+ },
+ "plugs3/aw-little-magic": {
+  "produto": "Aqua Wave Little Magic",
+  "origem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2023/04/mv_littlemagic.jpg",
+  "paginaFabricante": "https://vivanet.co.jp/aquawave/little-magic/",
+  "sha256Original": "9360adbe668fe976cf7f9830188a8e8766ebf993ab1d34957c4c84c4ab30cb80",
+  "bytesOriginal": 125830,
+  "larguraAltura": [
+   900,
+   570
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/plugs3/aw-little-magic.webp"
+ },
+ "plugs3/aw-mid-magic": {
+  "produto": "Aqua Wave Mid Magic",
+  "origem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/mv_midmagic.jpg",
+  "paginaFabricante": "https://vivanet.co.jp/aquawave/mid-magic/",
+  "sha256Original": "aaa665a0f802984f974af69a528c0c45cac9d831ffba6e3d3e061c17e825b316",
+  "bytesOriginal": 88248,
+  "larguraAltura": [
+   900,
+   435
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/plugs3/aw-mid-magic.webp"
+ },
+ "plugs3/aw-minnow-magic": {
+  "produto": "Aqua Wave Minnow Magic",
+  "origem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/08/mv_minnowmagic.jpg",
+  "paginaFabricante": "https://vivanet.co.jp/aquawave/minnow-magic/",
+  "sha256Original": "1f92d1395c536e41a21c4012c786d68252f4b0fb48f4f07a173de58d61e23ae0",
+  "bytesOriginal": 134136,
+  "larguraAltura": [
+   900,
+   450
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/plugs3/aw-minnow-magic.webp"
+ },
+ "plugs3/aw-s-magic": {
+  "produto": "Aqua Wave S Magic",
+  "origem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/mv_smagic.jpg",
+  "paginaFabricante": "https://vivanet.co.jp/aquawave/s-magic/",
+  "sha256Original": "c98c6c481b8859d279cf7fc310546dc50c80b82be7f40ce183bc726e25e9e61c",
+  "bytesOriginal": 90721,
+  "larguraAltura": [
+   900,
+   435
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/plugs3/aw-s-magic.webp"
+ },
+ "plugs3/aw-shallow-magic": {
+  "produto": "Aqua Wave Shallow Magic 45",
+  "origem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2022/09/mv_shallow.jpg",
+  "paginaFabricante": "https://vivanet.co.jp/aquawave/shallow-magic/",
+  "sha256Original": "d4440207488a4a28070a94cce5041243dc5444fe1479587888ecac625771bf97",
+  "bytesOriginal": 79312,
+  "larguraAltura": [
+   900,
+   383
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/plugs3/aw-shallow-magic.webp"
+ },
+ "plugs3/tict-flopper-38": {
+  "produto": "TICT Flopper 38",
+  "origem": "https://tict-net.com/product/hardlure/b_flopper1.jpg",
+  "paginaFabricante": "https://tict-net.com/product/flopper38.html",
+  "sha256Original": "70a6f5db20960b886a6c5f0189986d2ca30b363bfff0ef4381bfa8a86352f466",
+  "bytesOriginal": 173002,
+  "larguraAltura": [
+   700,
+   400
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/plugs3/tict-flopper-38.webp"
+ },
+ "plugs3/aw-metalmagic-mini": {
+  "produto": "Aqua Wave Metal Magic Mini (7 g)",
+  "origem": "https://vivanet.co.jp/wordpress/wp-content/uploads/2024/07/mv_matalmagic_mini_redeye.jpg",
+  "paginaFabricante": "https://vivanet.co.jp/aquawave/metalmagic-mini/",
+  "sha256Original": "4569aa4e4c9120a9239fe2c54548d3d62de461055a3f3570b2fed91ecbcb31e5",
+  "bytesOriginal": 109599,
+  "larguraAltura": [
+   900,
+   420
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/plugs3/aw-metalmagic-mini.webp"
  }
 }
