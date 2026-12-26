@@ -6,7 +6,7 @@ Saída (pasta escolhida): index.html, dados.js, fontes/, img/ e, com --baixar, f
 A prévia publicada usa --previa --baixar --pacotes (poucos arquivos; fotos carregadas por marca).
 
   python3 ferramentas/home-v4/montar.py SAIDA --previa --baixar   # prévia com fotos locais
-  python3 ferramentas/home-v4/montar.py SAIDA                     # site: fotos do R2
+  python3 ferramentas/home-v4/montar.py prototipo-home           # site: fotos do R2
 """
 import argparse, base64, json, pathlib, re, shutil, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -16,7 +16,7 @@ RAIZ = AQUI.parent.parent
 
 ap = argparse.ArgumentParser()
 ap.add_argument('saida')
-ap.add_argument('--previa', action='store_true', help='faixa de prévia e fotos em caminho relativo')
+ap.add_argument('--previa', action='store_true', help='fotos em caminho relativo (baixadas), para testar antes de publicar')
 ap.add_argument('--pacotes', action='store_true', help='fotos agrupadas por marca (só para publicar a prévia)')
 ap.add_argument('--baixar', action='store_true', help='baixa as fotos do R2 para SAIDA/fotos')
 a = ap.parse_args()
@@ -109,10 +109,7 @@ for p in out:
 MARCA = ('<svg class="marca" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#d4432a"/><g stroke-linecap="round">'
          '<path d="M9 30 L24 12" stroke="#fff" stroke-width="5"/><path d="M13 35 L30 16" stroke="#6fb3bf" stroke-width="5"/><path d="M19 38 L35 21" stroke="#0f1f3d" stroke-width="5"/></g>'
          '<g fill="#d4432a"><circle cx="24" cy="12" r="1.4"/><circle cx="30" cy="16" r="1.4"/><circle cx="35" cy="21" r="1.4"/></g></svg>')
-FAIXA = ('<div class="previa" id="pv"><div class="wrap"><strong>Prévia para aprovar.</strong><span>Card:</span>'
-         '<button type="button" class="chip" data-card="limpo" aria-pressed="true">limpo</button>'
-         '<button type="button" class="chip" data-card="links" aria-pressed="false">com links</button></div></div>')
-pag = (AQUI / 'modelo.html').read_text(encoding='utf8').replace('<!--MARCA-->', MARCA).replace('<!--PREVIA-->', FAIXA if a.previa else '')
+pag = (AQUI / 'modelo.html').read_text(encoding='utf8').replace('<!--MARCA-->', MARCA)
 if CARREGADOR:
     pag = pag.replace('</body>', f'<script>\n{CARREGADOR}</script>\n</body>')
 (saida / 'index.html').write_text(pag, encoding='utf8')

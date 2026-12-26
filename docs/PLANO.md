@@ -61,3 +61,6 @@ Removidos: seção Aprender, peixes, números e passos. Home simples: tipos de i
 
 ### Home aprovada (26/12/2026, Nik)
 Home v3 (busca, tipos, marcas, cards com links, ficha flutuante) aprovada pelo Nik. Próximo: montar o site real (Astro, PT na raiz, /en/ e /ja/), com todas as 415 iscas. Análise de UI/UX do Antigravity pendente (docs/PROMPT-ANTIGRAVITY-HOME.md).
+
+### Home v4 (26/12/2026, aprovada pelo Nik: card com links)
+Visual do Jigpedia atual, 419 iscas, contagens pelo filtro ativo, chips de tipo, seletor de marca no celular. Card mantém o link do fabricante e três lojas; a ficha tem também o YouTube. Fonte: `ferramentas/home-v4/` (substitui `ferramentas/home-lightgame.html`). Gerar com `python3 ferramentas/home-v4/montar.py prototipo-home` (fotos direto do R2). Auditoria: `docs/AUDITORIA-UI-HOME.md`.

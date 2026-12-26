@@ -122,11 +122,6 @@ footer.site .logo{background:var(--paper);color:var(--indigo);padding:0 16px 0 8
 footer.site .logo .marca{width:28px;height:28px}
 .ig{display:inline-flex;align-items:center;min-height:var(--alvo);font-weight:700;color:#f4f1ea}
 
-/* faixa só da prévia: não vai para o site */
-.previa{background:var(--shu-soft);border-bottom:1px solid var(--line);font-size:13px}
-.previa .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:6px;padding-bottom:6px}
-.previa .chip{font-size:13px}
-
 @media(max-width:1000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:860px){
   .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -153,7 +148,6 @@ footer.site .logo .marca{width:28px;height:28px}
 </head>
 <body>
 <a class="pular" href="#resultados">Ir para os resultados</a>
-<!--PREVIA-->
 <header class="top"><div class="wrap"><nav class="main" aria-label="Principal">
   <a class="logo" href="#"><!--MARCA-->Light Game <small>por Jigpedia</small></a>
   <a class="voltar" href="https://jigpedia.com/">Jigpedia</a>
@@ -200,7 +194,7 @@ D.forEach(p=>p.k=norm([p.n,p.nj,p.m,p.ml,p.b].join(' ')));
 const total={};D.forEach(p=>total[p.m]=(total[p.m]||0)+1);
 const AZ=Object.keys(total).sort((a,b)=>a.localeCompare(b,'pt',{sensitivity:'base'}));
 const POR_TOTAL=[...AZ].sort((a,b)=>total[b]-total[a]);
-let tipo='',marca='',q='',lim=PASSO,aberto=false,comLinks=false;
+let tipo='',marca='',q='',lim=PASSO,aberto=false;
 
 const casa=(p,semTipo,semMarca)=>(semTipo||!tipo||p.t===tipo)&&(semMarca||!marca||p.m===marca)&&q.split(/\s+/).every(w=>p.k.includes(w));
 const contar=(lista,campo)=>lista.reduce((o,p)=>(o[p[campo]]=(o[p[campo]]||0)+1,o),{});
@@ -224,7 +218,7 @@ function filtros(){
 function card(p,i){return `<article class="card"><button type="button" class="abrir" data-i="${i}" aria-haspopup="dialog">
 <span class="img"><img src="${p.f}" alt="${E(p.m)} ${E(p.n)}" loading="lazy" decoding="async"></span>
 <span class="body"><span class="mk">${E(p.m)}</span><h3>${E(p.n)}</h3>${p.nj&&p.nj!==p.n?`<span class="ja" lang="ja">${E(p.nj)}</span>`:''}<span class="w">${E(p.r)||'&nbsp;'}</span></span></button>
-${comLinks?`<div class="links"><a class="fab" href="${E(p.u)}" ${fora}>Fabricante</a>${lojas(p).slice(0,3).map(l=>`<a href="${l[1]}" ${fora}>${l[0].replace(' JP','')}</a>`).join('')}</div>`:''}</article>`}
+<div class="links"><a class="fab" href="${E(p.u)}" ${fora}>Fabricante</a>${lojas(p).slice(0,3).map(l=>`<a href="${l[1]}" ${fora}>${l[0].replace(' JP','')}</a>`).join('')}</div></article>`}
 
 function vazio(){
   const sai=[];
@@ -286,8 +280,6 @@ $('dlg').addEventListener('pointerdown',e=>noFundo=e.target===$('dlg'));
 $('dlg').addEventListener('click',e=>{if(e.target===$('dlg')&&noFundo)$('dlg').close()});
 $('dlg').addEventListener('close',()=>{if(voltar&&voltar.isConnected)voltar.focus({preventScroll:true})});
 
-const pv=document.getElementById('pv');
-if(pv)pv.addEventListener('click',e=>{const b=e.target.closest('[data-card]');if(!b)return;comLinks=b.dataset.card==='links';pv.querySelectorAll('[data-card]').forEach(x=>x.setAttribute('aria-pressed',x===b));lista()});
 tudo();
 </script>
 </body>
