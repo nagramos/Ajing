@@ -19,7 +19,7 @@ Segundo PR do plano (`docs/ANALISE-ANTIGRAVITY-SITE.md`, seção 0). O site lê 
 - Fotos de fundo escuro (71): o card e a ficha usam `fundoCor` do manifesto como fundo.
 - Favoritos: `localStorage` chave `ajing:favs`, lista de chaves `marca/id`; nada vai a servidor. Chaves inválidas são ignoradas ao ler e ao abrir link compartilhado (máx. 200).
 - Japonês: nome, alvo e descrição original do fabricante; medidas e embalagem convertidas por glossário (`src/lib/i18n.js`). O resumo em português não aparece em `/ja/`.
-- `/en/` fica para a Fase 2.
+- `/en/` e miniaturas entraram na Fase 2 (docs/FASE2-EN-MINIS.md).
 
 ## Publicação
 `wrangler.jsonc` define o Worker `ajing` (assets de `dist/`). O Custom domain exato `ajing.jigpedia.com` é ligado pelo Nik no painel da Cloudflare; nenhuma rota `*.jigpedia.com/*`.

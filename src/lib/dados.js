@@ -1,7 +1,7 @@
 // Dado único do site: data/consolidado/*.json (gerado por ferramentas/consolidar.py).
 import iscasJson from '../../data/consolidado/iscas.json';
 import marcasJson from '../../data/consolidado/marcas.json';
-import { valorJa, rotuloTipo } from './i18n.js';
+import { valorL, rotuloTipo, prefixo } from './i18n.js';
 
 export const iscas = iscasJson;
 export const marcas = marcasJson;
@@ -20,7 +20,8 @@ export const marcaJa = Object.fromEntries(marcas.map(m => {
   return [m.slug, w];
 }));
 
-export const urlIsca = (lang, i) => (lang === "ja" ? "/ja" : "") + i.rota;
+export const urlIsca = (lang, i) => prefixo(lang) + i.rota;
+export const miniIsca = i => `/mini/${i.chave}.webp`;
 
 export function buscasJapao(termo) {
   const j = encodeURIComponent(termo);
@@ -35,7 +36,7 @@ export function buscasJapao(termo) {
 // Índice leve (grade, busca, favoritos): só o que o card e a busca precisam.
 export function indiceLeve(lang) {
   return iscas.map(i => {
-    const o = { c: i.chave, m: i.marca, s: i.marcaSlug, n: i.nomeCurto, nj: i.nomeJa, t: i.tipo, r: lang === 'ja' ? valorJa(i.resumoCard) : i.resumoCard, f: i.foto, b: i.busca };
+    const o = { c: i.chave, m: i.marca, s: i.marcaSlug, n: i.nomeCurto, nj: i.nomeJa, t: i.tipo, r: valorL(lang, i.resumoCard), f: i.foto, mi: miniIsca(i), b: i.busca };
     if (i.fundoCor) o.fd = i.fundoCor;
     return o;
   });

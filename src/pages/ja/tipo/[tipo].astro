@@ -1,10 +1,10 @@
 ---
 import ListaIscas from '../../../views/ListaIscas.astro';
 import { iscasDoTipo } from '../../../lib/dados.js';
-import { textos, TIPOS } from '../../../lib/i18n.js';
+import { textos, TIPOS, nomeTipo } from '../../../lib/i18n.js';
 export function getStaticPaths() { return TIPOS.map(x => ({ params: { tipo: x.slug }, props: { x } })); }
 const { x } = Astro.props;
 const lang = 'ja', T = textos(lang);
-const nome = lang === 'ja' ? x.ja : x.pt;
+const nome = nomeTipo(lang, x);
 ---
 <ListaIscas lang={lang} titulo={T.tipoTitulo(nome)} desc={T.tipoDesc(nome)} caminho={`/tipo/${x.slug}/`} lista={iscasDoTipo(x.t)} cabeca={nome} />
