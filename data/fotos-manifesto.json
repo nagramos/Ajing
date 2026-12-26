@@ -5887,5 +5887,57 @@
   ],
   "copiadoEm": "2026-12-26",
   "r2": "https://fotos-ajing.jigpedia.com/issei/ame-pen-55.webp"
+ },
+ "q34plug/bm45": {
+  "produto": "34 B★M45",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/hardlure01.jpg",
+  "paginaFabricante": "https://34net.jp/products/hard-lure/",
+  "sha256Original": "6a937e07f6c95def11a9847570a5790a2a0c04e1f9c256f1f46855b9bd91bb3d",
+  "bytesOriginal": 46012,
+  "larguraAltura": [
+   900,
+   401
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/q34plug/bm45.webp"
+ },
+ "q34plug/link50": {
+  "produto": "34 LINK 50",
+  "origem": "https://34net.jp/wp-content/uploads/2020/10/hardlure10.jpg",
+  "paginaFabricante": "https://34net.jp/products/hard-lure/",
+  "sha256Original": "3e827c1f77300777e4f082bfab90f13e754d5e16680783981677d3c453accd23",
+  "bytesOriginal": 199822,
+  "larguraAltura": [
+   900,
+   432
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/q34plug/link50.webp"
+ },
+ "magbite-plug/baron-dor": {
+  "produto": "Magbite Baron d'Or",
+  "origem": "https://magbite.jp/wp-content/uploads/2021/10/MBL07.jpg",
+  "paginaFabricante": "https://magbite.jp/4205",
+  "sha256Original": "61b1cc32b5b7f70673a346e9d46b0f7074a9090b9ecddce09b9b90ee689bf106",
+  "bytesOriginal": 167264,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/magbite-plug/baron-dor.webp"
+ },
+ "magbite-plug/mimic": {
+  "produto": "Magbite Mimic",
+  "origem": "https://magbite.jp/wp-content/uploads/2021/10/MBL03.jpg",
+  "paginaFabricante": "https://magbite.jp/38",
+  "sha256Original": "88a9fa091927fadaac46a66fbaf7b362aa48ceca65dc9fdf725d0fe2b3a9be40",
+  "bytesOriginal": 150127,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/magbite-plug/mimic.webp"
  }
 }

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "baron-dor",
+  "marca": "magbite-plug",
+  "tipo": "plug",
+  "nome": "Magbite Baron d'Or",
+  "nomeJa": "マグバイト バロンドール",
+  "categoria": [
+   "メバリング",
+   "アジング"
+  ],
+  "url": "https://magbite.jp/4205",
+  "fotoOrigem": "https://magbite.jp/wp-content/uploads/2021/10/MBL07.jpg",
+  "descricaoJa": "リトリーブでヘッドを支点にゆらゆら左右に振るスイングアクションで小魚の泳ぎを演出。フォール中は腹面で水を受けて小刻みに揺れる「シミーフォール」でバイトを誘う。",
+  "busca": "マグバイト バロンドール",
+  "resumo": {
+   "tamanho": [
+    "55"
+   ],
+   "pesoG": [
+    "4.0"
+   ],
+   "anzol": [
+    "#14"
+   ],
+   "pecas": [
+    "swing (shimmy fall)"
+   ],
+   "precoMin": 1200,
+   "precoMax": 1200
+  }
+ },
+ {
+  "id": "mimic",
+  "marca": "magbite-plug",
+  "tipo": "plug",
+  "nome": "Magbite Mimic",
+  "nomeJa": "マグバイト ミミック",
+  "categoria": [
+   "メバリング",
+   "ライトゲーム"
+  ],
+  "url": "https://magbite.jp/38",
+  "fotoOrigem": "https://magbite.jp/wp-content/uploads/2021/10/MBL03.jpg",
+  "descricaoJa": "水面直下数十センチを狙える絶妙なスローフォールスピードと、クリアソリッドボディの圧倒的なクリア感でメバルなどライトゲームの魚を魅了するシンキングペンシル。",
+  "busca": "マグバイト ミミック",
+  "resumo": {
+   "tamanho": [
+    "42"
+   ],
+   "pesoG": [
+    "2.6"
+   ],
+   "anzol": [],
+   "pecas": [
+    "sinking pencil (clear solid)"
+   ],
+   "precoMin": 1000,
+   "precoMax": 1000
+  }
+ }
+]

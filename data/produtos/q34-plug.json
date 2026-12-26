@@ -1,0 +1,63 @@
+[
+ {
+  "id": "bm45",
+  "marca": "q34plug",
+  "tipo": "plug",
+  "nome": "34 B★M45",
+  "nomeJa": "サーティフォー B★M45",
+  "categoria": [
+   "メバリング"
+  ],
+  "url": "https://34net.jp/products/hard-lure/",
+  "fotoOrigem": "https://34net.jp/wp-content/uploads/2020/10/hardlure01.jpg",
+  "descricaoJa": "ターゲットは水面直下に浮いたメバル。ウォブリングで魚を寄せ、I字系に近いロールアクションで食わせる「可変アクション機能」を搭載。ファストとスローのリトリーブを使い分ける。",
+  "busca": "サーティフォー B★M45",
+  "resumo": {
+   "tamanho": [
+    "45"
+   ],
+   "pesoG": [
+    "2.1"
+   ],
+   "anzol": [
+    "#14"
+   ],
+   "pecas": [
+    "slow sinking (wobbling e rolling)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "link50",
+  "marca": "q34plug",
+  "tipo": "plug",
+  "nome": "34 LINK 50",
+  "nomeJa": "サーティフォー LINK 50",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://34net.jp/products/hard-lure/",
+  "fotoOrigem": "https://34net.jp/wp-content/uploads/2020/10/hardlure10.jpg",
+  "descricaoJa": "タイトロールアクションのシンキングプラグ。ライトソルトゲーム用。",
+  "busca": "サーティフォー LINK 50",
+  "resumo": {
+   "tamanho": [
+    "50"
+   ],
+   "pesoG": [
+    "2.7"
+   ],
+   "anzol": [
+    "ST-26TN #14"
+   ],
+   "pecas": [
+    "sinking (tight roll)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ }
+]

@@ -444,7 +444,7 @@ def rudies():
     return out
 def plugs2():
     out=[]
-    cfg=[('ima-plug','ima','ima','ima_','アイマ '),('palms-plug','palms','PALMS','pap_','パームス '),('zipbaits-plug','zipbaits','Zipbaits','zbp_','ジップベイツ '),('issei-plug','issei','Issei Umitaro','isp_','海太郎 ')]
+    cfg=[('ima-plug','ima','ima','ima_','アイマ '),('palms-plug','palms','PALMS','pap_','パームス '),('zipbaits-plug','zipbaits','Zipbaits','zbp_','ジップベイツ '),('issei-plug','issei','Issei Umitaro','isp_','海太郎 '),('q34-plug','q34plug','34','q3p_',''),('magbite-plug','magbite-plug','Magbite','mgp_','')]
     for fa,dirm,mn,pf,bp in cfg:
         for p in json.load(open(f'data/produtos/{fa}.json')):
             r=p['resumo']; i=p['id']; w=r['pesoG']
