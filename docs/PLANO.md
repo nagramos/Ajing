@@ -69,3 +69,5 @@ Visual do Jigpedia atual, 419 iscas, contagens pelo filtro ativo, chips de tipo,
 Rudie's (rudies.co.jp) entra no catálogo mesmo sendo marca menor. Relatórios do GPT (jigheads e micro plugs) servem como mapa de nomes e endereços; cada ficha é conferida na página oficial.
 
 - GPT relatório de metal jigs (26/12): 21 itens conferidos nas páginas oficiais entraram (metal-light.json). Faltam: APIA Seiryu Bits (navegador), Evergreen Chum Jig, Brassvy, Breaden Metalmaru, DAISO, Aqua Wave, Ocean Ruler, ima Gun Kichi, Jazz, Xesta, Lumica, Five Star, Runa Hisano, Dragon.
+
+- Regra do Nik (26/12): metal jigs entram só até 9 g (SeaRide Mini 3/6/9 g; After Burner Mini 3/5/7 g). Rigs e peças (snaps, sinkers, floats, líderes) fora do escopo por ora.
