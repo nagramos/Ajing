@@ -5575,5 +5575,70 @@
   ],
   "copiadoEm": "2026-12-26",
   "r2": "https://fotos-ajing.jigpedia.com/duo-plug/yurapen.webp"
+ },
+ "megabass/beagle": {
+  "produto": "Megabass Beagle",
+  "origem": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/main_001_beagle.jpg",
+  "paginaFabricante": "https://www.megabass.co.jp/site/products/beagle/",
+  "sha256Original": "017e2ed0b7b2c19488f0ee54b2298f3f7a804b86a2b149d4ca3c900beda55551",
+  "bytesOriginal": 71660,
+  "larguraAltura": [
+   900,
+   600
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/megabass/beagle.webp"
+ },
+ "megabass/collie": {
+  "produto": "Megabass Collie",
+  "origem": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/main_001_collie.jpg",
+  "paginaFabricante": "https://www.megabass.co.jp/site/products/collie/",
+  "sha256Original": "bb146dd5a3108887f8c67ba39b80aa6128b555746d5403e79893e01ae179d75b",
+  "bytesOriginal": 51738,
+  "larguraAltura": [
+   900,
+   600
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/megabass/collie.webp"
+ },
+ "megabass/fat-beagle": {
+  "produto": "Megabass Fat Beagle",
+  "origem": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/main_001_fat_beagle.jpg",
+  "paginaFabricante": "https://www.megabass.co.jp/site/products/fat_beagle/",
+  "sha256Original": "a7890b605fe658f508f18baf6f85d341695f6a6134eb655ce86bc734e5acf7b2",
+  "bytesOriginal": 101164,
+  "larguraAltura": [
+   900,
+   600
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/megabass/fat-beagle.webp"
+ },
+ "megabass/husky": {
+  "produto": "Megabass Husky",
+  "origem": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/main_001_husky.jpg",
+  "paginaFabricante": "https://www.megabass.co.jp/site/products/husky/",
+  "sha256Original": "c8252bde7c211a3c125c2d8e1e98dfb14016561450e29be055370a14d9a61120",
+  "bytesOriginal": 62434,
+  "larguraAltura": [
+   900,
+   600
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/megabass/husky.webp"
+ },
+ "megabass/terrier": {
+  "produto": "Megabass Terrier",
+  "origem": "https://www.megabass.co.jp/site/wp-content/uploads/2021/01/main_001_terrier.jpg",
+  "paginaFabricante": "https://www.megabass.co.jp/site/products/terrier/",
+  "sha256Original": "8eae1388cb03dc43298d7aaf3641a8e0ea089a3984d6c3a2f2fcd38a93d3ec94",
+  "bytesOriginal": 87278,
+  "larguraAltura": [
+   900,
+   600
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/megabass/terrier.webp"
  }
 }
