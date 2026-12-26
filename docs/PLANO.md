@@ -64,3 +64,6 @@ Home v3 (busca, tipos, marcas, cards com links, ficha flutuante) aprovada pelo N
 
 ### Home v4 (26/12/2026, aprovada pelo Nik: card com links)
 Visual do Jigpedia atual, 419 iscas, contagens pelo filtro ativo, chips de tipo, seletor de marca no celular. Card mantém o link do fabricante e três lojas; a ficha tem também o YouTube. Fonte: `ferramentas/home-v4/` (substitui `ferramentas/home-lightgame.html`). Gerar com `python3 ferramentas/home-v4/montar.py prototipo-home` (fotos direto do R2). Auditoria: `docs/AUDITORIA-UI-HOME.md`.
+
+### Regra do Nik (26/12/2026): Rudie's sempre entra
+Rudie's (rudies.co.jp) entra no catálogo mesmo sendo marca menor. Relatórios do GPT (jigheads e micro plugs) servem como mapa de nomes e endereços; cada ficha é conferida na página oficial.
