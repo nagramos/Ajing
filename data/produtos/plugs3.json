@@ -214,5 +214,99 @@
    "precoMin": null,
    "precoMax": null
   }
+ },
+ {
+  "id": "jackson-mijinko",
+  "marca": "plugs3",
+  "marcaNome": "Jackson",
+  "tipo": "plug",
+  "nome": "Jackson Mijinko",
+  "nomeJa": "ジャクソン ミジンコ",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://jackson.jp/products/mijinko",
+  "fotoOrigem": "https://jackson.jp/wp-content/uploads/2021/02/4511729664771.jpg",
+  "descricaoJa": "アジはマズメ以外はフォールに反応する。フォールスピードにこだわり、アジの好む速度を何度もテストして、2サイズとも同じフォールスピードに調整。",
+  "busca": "ジャクソン ミジンコ",
+  "precoTxt": "¥1.265 (com imposto)",
+  "resumo": {
+   "tamanho": [
+    "22"
+   ],
+   "pesoG": [
+    "1.8",
+    "2.5"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro sinking plug"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "jackson-athlete-45ll",
+  "marca": "plugs3",
+  "marcaNome": "Jackson",
+  "tipo": "plug",
+  "nome": "Jackson Athlete 45LL Mebaru Tune",
+  "nomeJa": "ジャクソン アスリート45LL メバルチューン",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://jackson.jp/products/athlete-45ll-mebaru-tune",
+  "fotoOrigem": "https://jackson.jp/wp-content/uploads/2022/10/Athlete45LLメバルTune_IGS_white_1200x1200-1.jpg",
+  "descricaoJa": "55LLのデッドスローでのレンジキープ力とスローフォールをそのままにダウンサイジング。ウエイトバランスをメバル専用にチューンした一つ下のレンジ設定。",
+  "busca": "ジャクソン アスリート45LL メバルチューン",
+  "precoTxt": "¥1.595 (com imposto)",
+  "resumo": {
+   "tamanho": [
+    "45"
+   ],
+   "pesoG": [
+    "3.5"
+   ],
+   "anzol": [],
+   "pecas": [
+    "minnow sem lábio (SS)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
+ },
+ {
+  "id": "clearblue-ajict-38",
+  "marca": "plugs3",
+  "marcaNome": "Clear Blue",
+  "tipo": "plug",
+  "nome": "Clear Blue AJICT 38",
+  "nomeJa": "クリアブルー アジクト38",
+  "categoria": [
+   "アジング",
+   "メバリング"
+  ],
+  "url": "https://clearbluejp.com/products/ajict",
+  "fotoOrigem": "https://clearbluejp.com/wordpress/wp/wp-content/uploads/slider28/ajict38-all.jpeg",
+  "descricaoJa": "常にテンションをかけた状態で使えるのでジグヘッド感覚で扱える。テンションの有無で沈下姿勢が大きく変わり、シミーフォールでアジを寄せる。",
+  "busca": "クリアブルー アジクト38",
+  "precoTxt": null,
+  "resumo": {
+   "tamanho": [
+    "38"
+   ],
+   "pesoG": [
+    "2.0"
+   ],
+   "anzol": [],
+   "pecas": [
+    "micro sinking pencil (shimmy fall)"
+   ],
+   "precoMin": null,
+   "precoMax": null
+  }
  }
 ]

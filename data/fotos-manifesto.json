@@ -6342,5 +6342,44 @@
   ],
   "copiadoEm": "2026-12-26",
   "r2": "https://fotos-ajing.jigpedia.com/plugs3/aw-metalmagic-mini.webp"
+ },
+ "plugs3/jackson-mijinko": {
+  "produto": "Jackson Mijinko",
+  "origem": "https://jackson.jp/wp-content/uploads/2021/02/4511729664771.jpg",
+  "paginaFabricante": "https://jackson.jp/products/mijinko",
+  "sha256Original": "25e74677f065c34f1fb4caa88d84a3da5c73bcd2a9bd81d01eb1f431de3da53a",
+  "bytesOriginal": 265961,
+  "larguraAltura": [
+   899,
+   900
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/plugs3/jackson-mijinko.webp"
+ },
+ "plugs3/jackson-athlete-45ll": {
+  "produto": "Jackson Athlete 45LL Mebaru Tune",
+  "origem": "https://jackson.jp/wp-content/uploads/2022/10/Athlete45LLメバルTune_IGS_white_1200x1200-1.jpg",
+  "paginaFabricante": "https://jackson.jp/products/athlete-45ll-mebaru-tune",
+  "sha256Original": "16f96bc8cf8ec19fcca2d96db514ec252b31b2e2b764bd5ce8e2ca69a7d1059d",
+  "bytesOriginal": 49731,
+  "larguraAltura": [
+   900,
+   900
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/plugs3/jackson-athlete-45ll.webp"
+ },
+ "plugs3/clearblue-ajict-38": {
+  "produto": "Clear Blue AJICT 38",
+  "origem": "https://clearbluejp.com/wordpress/wp/wp-content/uploads/slider28/ajict38-all.jpeg",
+  "paginaFabricante": "https://clearbluejp.com/products/ajict",
+  "sha256Original": "5e57e87bbe7a34e6902688fcf0c0e15107790a9038c50c270ed94e7f2f3cdc6d",
+  "bytesOriginal": 349736,
+  "larguraAltura": [
+   900,
+   477
+  ],
+  "copiadoEm": "2026-12-26",
+  "r2": "https://fotos-ajing.jigpedia.com/plugs3/clearblue-ajict-38.webp"
  }
 }
