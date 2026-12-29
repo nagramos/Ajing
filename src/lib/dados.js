@@ -29,7 +29,6 @@ export function buscasJapao(termo) {
     ['Rakuten', `https://search.rakuten.co.jp/search/mall/${j}/`],
     ['Amazon JP', `https://www.amazon.co.jp/s?k=${j}`],
     ['Yahoo! Shopping', `https://shopping.yahoo.co.jp/search?p=${j}`],
-    ['YouTube', `https://www.youtube.com/results?search_query=${j}`],
   ];
 }
 

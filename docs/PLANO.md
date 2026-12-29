@@ -5,7 +5,7 @@
 
 ## Escopo aprovado no relatório inicial
 - Worms e jigheads de Light Game japonês; lista única sem tiers, ordenada por volume de itens; descontinuados e de estoque com etiqueta.
-- Fichas técnicas, fotos de produto/embalagem, vídeos, link para o fabricante e buscas em japonês (Amazon JP, Rakuten, Yahoo! Shopping, YouTube).
+- Fichas técnicas, fotos de produto/embalagem, vídeos, link para o fabricante e buscas em japonês (Amazon JP, Rakuten, Yahoo! Shopping).
 - Expansão futura: micro metal jigs, plugs de light game, micro metal vibes/blades e rigs de arremesso longo.
 
 ## Decisões de 24/12/2026 (Nik)
@@ -14,7 +14,7 @@
 - **Fotos:** uma foto do produto (cor principal) e, quando houver, a embalagem. Não mostrar todas as cores: para ver as outras, o link "Ver no fabricante". Fonte preferida: página oficial do fabricante; API só se faltar foto e depois de conferir os termos de uso.
 - **Hospedagem das fotos:** bucket R2 próprio, com endereço de um nível só (por exemplo `fotos-ajing.jigpedia.com`); R2 não conta no limite de arquivos do site.
 - **Para que serve:** cada ficha traz alvo (aji, mebaru, light rock etc.), situação de uso e pareamento jighead + worm, **sempre com fonte**; sem fonte, "não informado".
-- **À venda no Japão:** primeiro, botões de busca em japonês (Rakuten, Amazon JP, Yahoo! Shopping, YouTube) montados a partir do nome em japonês; sem API, sem afiliado, sem preços. Depois, se o Nik quiser, busca ao vivo reaproveitando `src/lib/garimpo-core.js` do Jigpedia.
+- **À venda no Japão:** primeiro, botões de busca em japonês (Rakuten, Amazon JP, Yahoo! Shopping) montados a partir do nome em japonês; sem API, sem afiliado, sem preços. Depois, se o Nik quiser, busca ao vivo reaproveitando `src/lib/garimpo-core.js` do Jigpedia.
 
 ## Pontos em aberto (decidir com o Nik antes de construir)
 1. Nome de exibição do painel (o endereço está decidido; "Ajing Lab" já é o nome do jogo).
@@ -63,7 +63,7 @@ Removidos: seção Aprender, peixes, números e passos. Home simples: tipos de i
 Home v3 (busca, tipos, marcas, cards com links, ficha flutuante) aprovada pelo Nik. Próximo: montar o site real (Astro, PT na raiz, /en/ e /ja/), com todas as 415 iscas. Análise de UI/UX do Antigravity pendente (docs/PROMPT-ANTIGRAVITY-HOME.md).
 
 ### Home v4 (26/12/2026, aprovada pelo Nik: card com links)
-Visual do Jigpedia atual, 419 iscas, contagens pelo filtro ativo, chips de tipo, seletor de marca no celular. Card mantém o link do fabricante e três lojas; a ficha tem também o YouTube. Fonte: `ferramentas/home-v4/` (substitui `ferramentas/home-lightgame.html`). Gerar com `python3 ferramentas/home-v4/montar.py prototipo-home` (fotos direto do R2). Auditoria: `docs/AUDITORIA-UI-HOME.md`.
+Visual do Jigpedia atual, 419 iscas, contagens pelo filtro ativo, chips de tipo, seletor de marca no celular. Card mantém o link do fabricante e três lojas;. Fonte: `ferramentas/home-v4/` (substitui `ferramentas/home-lightgame.html`). Gerar com `python3 ferramentas/home-v4/montar.py prototipo-home` (fotos direto do R2). Auditoria: `docs/AUDITORIA-UI-HOME.md`.
 
 ### Regra do Nik (26/12/2026): Rudie's sempre entra
 Rudie's (rudies.co.jp) entra no catálogo mesmo sendo marca menor. Relatórios do GPT (jigheads e micro plugs) servem como mapa de nomes e endereços; cada ficha é conferida na página oficial.
